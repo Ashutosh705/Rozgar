@@ -145,6 +145,35 @@ def slugify(text):
     slug = re.sub(r'[^a-zA-Z0-9]+', '_', text.upper()).strip('_')
     return slug[:45]
 
+
+def infer_stage_and_vault_docs(qual_code, title, category, state):
+    """Map scraped item to Cradle-to-Career lifecycle stage and required Vault keys."""
+    t = title.upper()
+    stages = []
+    if qual_code in ("10TH", "ITI") or any(k in t for k in ["10TH", "MATRIC", "MTS", "GD CONSTABLE", "ITI"]):
+        stages.append("class_9_10")
+    if qual_code == "12TH" or any(k in t for k in ["12TH", "INTERMEDIATE", "CHSL", "NDA", "POLYTECHNIC", "JEE", "NEET", "CUET"]):
+        stages.append("class_11_12")
+    if any(k in t for k in ["B.TECH", "GATE", "ENGINEER", "ISRO", "DRDO", "BARC", "NIC", "SCIENTIST", "APPRENTICE", "INTERN"]):
+        if qual_code == "GRADUATE" or "B.TECH" in t or "GATE" in t:
+            stages.append("ug_btech")
+    if not stages or qual_code in ("GRADUATE", "PG") or category in ("Latest Jobs", "Admit Cards", "Results & Keys"):
+        stages.append("career_govt_tech")
+
+    # Deduplicate preserving order
+    seen = set()
+    ordered_stages = [s for s in stages if not (s in seen or seen.add(s))]
+
+    docs = ["m10", "id"]
+    if qual_code in ("12TH", "GRADUATE", "PG"):
+        docs.append("m12")
+    if qual_code in ("ITI", "GRADUATE", "PG") or any(k in t for k in ["ITI", "DIPLOMA", "B.TECH", "ENGINEER", "GATE"]):
+        docs.append("tech")
+    if state != "All-India":
+        docs.append("dom")
+    docs.append("caste")
+    return ordered_stages, docs
+
 # -------------------------------------------------------------
 # Portal Scrapers
 # -------------------------------------------------------------
@@ -314,18 +343,35 @@ def build_aggregated_entry(raw_entry):
         cat_slug = "schemes-admissions"
 
     preset_key = "BSSC_PHOTO" if state == "Bihar" else ("SSC_PHOTO" if "SSC" in organization else "GEN_PHOTO")
+    stages, vault_doc_keys = infer_stage_and_vault_docs(qual_code, title, category, state)
 
     return {
-        # Strict user-specified schema fields
+        # Unified Opportunity Schema fields
         "id": item_id,
         "title": title,
         "organization": organization,
         "category": category,
+        "stage": stages,
+        "state_scope": ["ALL_INDIA"] if is_central else [state.upper().replace(" ", "_")],
+        "audience_mode": ["student"],
         "qualification": qualification,
         "posts": posts,
         "last_date": last_date,
         "apply_link": url,
         "source": source,
+        "required_vault_docs": vault_doc_keys,
+        "timeline": {
+            "doc_prep_alert_days_before": 45,
+            "application_start": start_date,
+            "application_end": last_date,
+            "correction_window": "Check Official Notice",
+            "exam_date": "See Notification"
+        },
+        "verification": {
+            "official_url": url,
+            "last_verified": today.strftime("%Y-%m-%d"),
+            "status": "open_now" if cat_slug == "jobs" else "updated"
+        },
 
         # Frontend-compatible dual fields (preserving 100% existing UI stability)
         "org": organization,
@@ -432,6 +478,12 @@ def deduplicate_and_merge(existing_list, incoming_entries):
             sources = target.get("source", "")
             if inc["source"] not in sources:
                 target["source"] = f"{sources}, {inc['source']}".strip(", ")
+            # Enrich stage & verification metadata on existing entries
+            if not target.get("stage"):
+                target["stage"] = inc.get("stage", ["career_govt_tech"])
+            if not target.get("required_vault_docs"):
+                target["required_vault_docs"] = inc.get("required_vault_docs", ["m10", "id", "caste"])
+            target["verification"] = inc.get("verification")
             # Update dynamic links or dates if missing
             if not target.get("apply_link") and inc.get("apply_link"):
                 target["apply_link"] = inc["apply_link"]
@@ -461,24 +513,47 @@ def atomic_save(data):
         f.write(json_str)
     os.replace(tmp2, ROOT_FILE)
 
-    # 3. Sync embedded fallback in index.html
+    # 3. Sync embedded fallback in index.html using explicit boundary markers
     index_html = os.path.join(REPO_ROOT, "index.html")
     if os.path.exists(index_html):
         try:
             with open(index_html, "r", encoding="utf-8") as f:
                 content = f.read()
-            s_token = "let VACANCIES_DATA = ["
-            s_idx = content.find(s_token)
-            if s_idx != -1:
-                e_token = "];"
-                e_idx = content.find(e_token, s_idx)
-                if e_idx != -1:
-                    min_json = json.dumps(data, ensure_ascii=False)
-                    new_content = content[:s_idx] + f"let VACANCIES_DATA = {min_json};" + content[e_idx + len(e_token):]
-                    with open(index_html, "w", encoding="utf-8") as f:
-                        f.write(new_content)
+            start_marker = "/* VACANCIES_DATA_START */"
+            end_marker = "/* VACANCIES_DATA_END */"
+            if start_marker in content and end_marker in content:
+                s_idx = content.find(start_marker) + len(start_marker)
+                e_idx = content.find(end_marker, s_idx)
+                min_json = json.dumps(data, ensure_ascii=False)
+                new_content = content[:s_idx] + f"\nlet VACANCIES_DATA = {min_json};\n" + content[e_idx:]
+                with open(index_html, "w", encoding="utf-8") as f:
+                    f.write(new_content)
         except Exception as e:
             print(f"[AGGREGATOR] Note: index.html fallback update skipped: {e}")
+
+def sync_compass_calendar():
+    """Refresh curated Cradle-to-Career seasonal calendar dataset and embedded seed."""
+    try:
+        script_dir = os.path.dirname(os.path.abspath(__file__))
+        if script_dir not in sys.path:
+            sys.path.insert(0, script_dir)
+        from compass_calendar import save_compass_dataset
+        compass_entries = save_compass_dataset()
+        index_html = os.path.join(REPO_ROOT, "index.html")
+        if os.path.exists(index_html) and compass_entries:
+            with open(index_html, "r", encoding="utf-8") as f:
+                content = f.read()
+            c_start = "/* COMPASS_SEED_DATA_START */"
+            c_end = "/* COMPASS_SEED_DATA_END */"
+            if c_start in content and c_end in content:
+                s_idx = content.find(c_start) + len(c_start)
+                e_idx = content.find(c_end, s_idx)
+                min_c = json.dumps(compass_entries, ensure_ascii=False)
+                content = content[:s_idx] + f"\nconst COMPASS_SEED_DATA = {min_c};\n" + content[e_idx:]
+                with open(index_html, "w", encoding="utf-8") as f:
+                    f.write(content)
+    except Exception as e:
+        print(f"[AGGREGATOR] Note: compass calendar sync skipped: {e}", file=sys.stderr)
 
 def main():
     print("=" * 70)
@@ -488,28 +563,31 @@ def main():
     existing_data = load_existing()
     print(f"[AGGREGATOR] Existing dataset loaded: {len(existing_data)} vacancies.")
 
-    scrapers = [
-        ("SarkariResult", scrape_sarkari_result),
-        ("FreeJobAlert", scrape_free_job_alert),
-        ("ResultBharat", scrape_result_bharat),
-        ("SarkariExam", scrape_sarkari_exam),
-        ("RojgarResult", scrape_rojgar_result),
-        ("JagranJosh", scrape_jagran_josh)
-    ]
-
+    normalize_only = "--normalize-only" in sys.argv
     all_raw_items = []
-    with ThreadPoolExecutor(max_workers=6) as executor:
-        future_to_source = {executor.submit(func): name for name, func in scrapers}
-        for future in as_completed(future_to_source):
-            src_name = future_to_source[future]
-            try:
-                items = future.result()
-                print(f"[SOURCE] {src_name}: Extracted {len(items)} items")
-                all_raw_items.extend(items)
-            except Exception as e:
-                print(f"[SOURCE] {src_name} failed: {e}", file=sys.stderr)
 
-    print(f"[AGGREGATOR] Total raw extracted listings across 6 portals: {len(all_raw_items)}")
+    if not normalize_only:
+        scrapers = [
+            ("SarkariResult", scrape_sarkari_result),
+            ("FreeJobAlert", scrape_free_job_alert),
+            ("ResultBharat", scrape_result_bharat),
+            ("SarkariExam", scrape_sarkari_exam),
+            ("RojgarResult", scrape_rojgar_result),
+            ("JagranJosh", scrape_jagran_josh)
+        ]
+
+        with ThreadPoolExecutor(max_workers=6) as executor:
+            future_to_source = {executor.submit(func): name for name, func in scrapers}
+            for future in as_completed(future_to_source):
+                src_name = future_to_source[future]
+                try:
+                    items = future.result()
+                    print(f"[SOURCE] {src_name}: Extracted {len(items)} items")
+                    all_raw_items.extend(items)
+                except Exception as e:
+                    print(f"[SOURCE] {src_name} failed: {e}", file=sys.stderr)
+
+    print(f"[AGGREGATOR] Total raw extracted listings across portals: {len(all_raw_items)}")
 
     # Standardize & build schema objects
     structured_entries = []
@@ -520,6 +598,22 @@ def main():
     # Cross-portal deduplication & merge
     merged_data, added_count, updated_count = deduplicate_and_merge(existing_data, structured_entries)
 
+    # Ensure every item has normalized stage and vault readiness fields
+    for item in merged_data:
+        if not item.get("stage") or not item.get("required_vault_docs"):
+            q_code = item.get("minEducation") or "GRADUATE"
+            title_val = item.get("title", "")
+            cat_val = item.get("category", "Latest Jobs")
+            state_val = item.get("state", "All-India")
+            stgs, vdocs = infer_stage_and_vault_docs(q_code, title_val, cat_val, state_val)
+            if not item.get("stage"):
+                item["stage"] = stgs
+            if not item.get("required_vault_docs"):
+                item["required_vault_docs"] = vdocs
+            if not item.get("audience_mode"):
+                item["audience_mode"] = ["student"]
+
+    sync_compass_calendar()
     atomic_save(merged_data)
 
     # Category and source breakdown

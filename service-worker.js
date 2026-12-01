@@ -1,7 +1,8 @@
 // Rozgar Offline & Cache Service Worker
-const CACHE_NAME = 'rozgar-v7';
+const CACHE_NAME = 'rozgar-v8';
 const STATIC_ASSETS = [
   './manifest.json',
+  './data/compass_opportunities.json',
   './data/vacancies.json',
   './vacancies.json'
 ];
@@ -50,8 +51,8 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // 2. Vacancies JSON feeds: Network-First with cache fallback
-  if (url.pathname.endsWith('vacancies.json')) {
+  // 2. Dynamic Opportunity JSON feeds: Network-First with cache fallback
+  if (url.pathname.endsWith('vacancies.json') || url.pathname.endsWith('compass_opportunities.json')) {
     event.respondWith(
       fetch(req)
         .then((networkResponse) => {
@@ -61,7 +62,7 @@ self.addEventListener('fetch', (event) => {
           }
           return networkResponse;
         })
-        .catch(() => caches.match(req).then((cached) => cached || caches.match('./data/vacancies.json')))
+        .catch(() => caches.match(req).then((cached) => cached || caches.match(url.pathname.endsWith('compass_opportunities.json') ? './data/compass_opportunities.json' : './data/vacancies.json')))
     );
     return;
   }

@@ -85,8 +85,9 @@ cd Rozgar
 # Option A: Run lightweight Python server
 python -m http.server 8000
 
-# Option B: Run the scraper manually
-python scraper.py
+# Option B: Refresh datasets manually
+python scripts/compass_calendar.py
+python scripts/aggregator.py --normalize-only
 ```
 
 Open `http://localhost:8000` in your web browser.
@@ -99,26 +100,31 @@ Open `http://localhost:8000` in your web browser.
 Rozgar/
 ├── .github/
 │   └── workflows/
-│       └── sync_jobs.yml        # GitHub Actions cron workflow (every 6 hours)
+│       └── sync_jobs.yml               # GitHub Actions cron workflow (every 6 hours)
 ├── data/
-│   └── vacancies.json           # Central normalized JSON vacancy feed
+│   ├── compass_opportunities.json      # Curated Cradle-to-Career admissions, scholarships & tech roles
+│   └── vacancies.json                  # Central normalized JSON vacancy & exam feed
 ├── scrapers/
 │   ├── __init__.py
-│   ├── base_scraper.py          # Base scraper with HTTP, SSL, retries & schema normalizer
-│   ├── ssc_scraper.py           # SSC Board scraper (CGL, CHSL, GD, MTS, CPO)
-│   ├── upsc_scraper.py          # UPSC Portal scraper (Civil Services, NDA, CDS)
-│   ├── rrb_scraper.py           # Railway RRB scraper (NTPC, ALP, Tech, RPF)
-│   ├── ibps_scraper.py          # Banking & IBPS scraper (PO, Clerk, SO, RRB)
-│   └── state_psc_scraper.py     # State PSCs & Police scraper (BPSC, UPPSC, DSSSB, etc.)
+│   ├── base_scraper.py                 # Base scraper with HTTP, SSL, retries & schema normalizer
+│   ├── ssc_scraper.py                  # SSC Board scraper (CGL, CHSL, GD, MTS, CPO)
+│   ├── upsc_scraper.py                 # UPSC Portal scraper (Civil Services, NDA, CDS)
+│   ├── rrb_scraper.py                  # Railway RRB scraper (NTPC, ALP, Tech, RPF)
+│   ├── ibps_scraper.py                 # Banking & IBPS scraper (PO, Clerk, SO, RRB)
+│   └── state_psc_scraper.py            # State PSCs & Police scraper (BPSC, UPPSC, DSSSB, etc.)
 ├── scripts/
-│   └── fetch_all.py             # Master orchestrator & deduplication engine
-├── fetch_all.py                 # Root CLI runner delegating to scripts/fetch_all.py
-├── requirements.txt             # Pipeline Python dependencies
-├── index.html                   # Main Web Application (Studio, Vault, Hub, i18n, Feed)
-├── vacancies.json               # Root alias dataset (synced with data/vacancies.json)
-├── eligibility.html             # Route redirect helper
-├── .gitignore                   # Staging exclusions
-└── README.md                    # Project documentation & architecture guide
+│   ├── compass_calendar.py             # Cradle-to-Career academic/scholarship seasonal dataset builder
+│   ├── aggregator.py                   # Multi-source pipeline, stage tagging & atomic updater
+│   └── fetch_all.py                    # Scraper orchestrator & deduplication engine
+├── fetch_all.py                        # Root CLI runner delegating to scripts/fetch_all.py
+├── requirements.txt                    # Pipeline Python dependencies
+├── index.html                          # Main Web Application (Compass, Simulator, Studio, Vault, Practice)
+├── service-worker.js                   # Offline-first PWA Service Worker cache
+├── vacancies.json                      # Root alias dataset (synced with data/vacancies.json)
+├── eligibility.html                    # Route redirect helper
+├── 404.html                            # Case-insensitive GitHub Pages redirect fallback
+├── .gitignore                          # Staging exclusions
+└── README.md                           # Project documentation & architecture guide
 ```
 
 ---
