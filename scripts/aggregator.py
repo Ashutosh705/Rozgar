@@ -58,31 +58,107 @@ def clean_text(raw):
     text = re.sub(r'Click Here.*$', '', text, flags=re.I)
     return text.strip(" -|:")
 
+NOISE_TITLE_RE = re.compile(
+    r'^(?:terms?\s*(?:and|&)\s*conditions?|privacy\s*policy|disclaimer|about\s*us|contact\s*us|cookie\s*policy|sitemap|admission\s*forms?|interview\s*results?)$'
+    r'|\b(?:election\s+results?|mlc\s+election|zilla\s+parishad\s+election|bypoll\s+election|midterm\s+election|vote\s+counting|t20i\s+match\s+result|ipl\s+match|news\s+headlines|samvaad\s+app)\b',
+    re.I,
+)
+SCHOOL_EXAM_RE = re.compile(
+    r'\b(?:navodaya|jnvst|nvs\b|sainik\s*school|aissee|rashtriya\s*military|rms\b|rimc|rimcee|sav\s+(?:bihar|jamui)|simultala|vidyagyan|atal\s+awasiya|balvatika|swami\s+atmanand|nmms[se]?|cbse|bseb|hbse|bbose|nios|jkbose|cgbse|wbchse|up\s*board|mp\s*board|bihar\s*board|pre[-\s]*matric|post[-\s]*matric|protsahan|dummy\s*admit|date\s*sheet|time\s*table)\b',
+    re.I,
+)
+PAY_GRADE_RE = re.compile(r'\bclass[-\s]*(?:i{1,3}|1st|2nd|3rd|[1-3])\b(?!\s*(?:admit|admission|exam|board|result|time|dummy))', re.I)
+
+def is_noise_entry(title, url=""):
+    if not title or len(title.strip()) < 10:
+        return True
+    if NOISE_TITLE_RE.search(title.strip()):
+        return True
+    return False
+
 def infer_category(title, url=""):
     combined = f"{title} {url}".lower()
-    if any(k in combined for k in ["admit card", "admit-card", "hall ticket", "call letter"]):
+    if any(k in combined for k in ["admit card", "admit-card", "hall ticket", "call letter", "dummy admit"]):
         return "Admit Cards"
     if any(k in combined for k in ["answer key", "ans key", "ans-key", "key challenge"]):
         return "Results & Keys"
     if any(k in combined for k in ["result", "marks", "scorecard", "merit list", "cutoff"]):
         return "Results & Keys"
-    if any(k in combined for k in ["admission", "counseling", "counselling", "entrance"]):
+    if any(k in combined for k in ["admission", "counseling", "counselling", "entrance", "scholarship", "protsahan"]):
         return "Admission"
-    if any(k in combined for k in ["syllabus", "exam pattern"]):
+    if any(k in combined for k in ["syllabus", "exam pattern", "time table", "date sheet", "model set"]):
         return "Syllabus"
     return "Latest Jobs"
 
+def _mentions_class_num(t, num):
+    roman = {1: "I", 5: "V", 6: "VI", 7: "VII", 8: "VIII", 9: "IX", 10: "X", 11: "XI", 12: "XII"}.get(num, "")
+    rom_alt = f"|{roman}" if roman else ""
+    return bool(re.search(rf'\bclass[-\s]*(?:{num}(?:st|nd|rd|th)?{rom_alt})\b', t, re.I))
+
 def infer_qualification(title):
     t = title.upper()
-    if any(k in t for k in ["10TH", "MATRIC", "HIGH SCHOOL", "MTS", "GROUP D", "DRIVER", "SWEEPER"]):
-        return "10th Pass", "10TH"
-    if any(k in t for k in ["ITI", "APPRENTICE", "TRADE CERTIFICATE"]):
-        return "ITI", "ITI"
-    if any(k in t for k in ["12TH", "INTERMEDIATE", "10+2", "CHSL", "CONSTABLE", "NAVIK", "NDA"]):
+    t_no_grade = PAY_GRADE_RE.sub(" ", t)
+    is_school = bool(SCHOOL_EXAM_RE.search(t))
+
+    # 1. Explicit School Primary (Class 1-5 & Class 6 School Admissions)
+    is_govt_class4 = bool(re.search(r'\bCLASS[-\s]*(?:4|IV)\b', t) and re.search(r'\b(?:JKSSB|MTS|PEON|GROUP[-\s]*D|RECRUITMENT|VACANCY|CONSTABLE)\b', t))
+    if not is_govt_class4 and re.search(r'\b(BALVATIKA|RTE\s+25%|CLASS\s*1\b|CLASS\s*[1-5](?:ST|ND|RD|TH)?\b)', t_no_grade):
+        if "BALVATIKA" in t or _mentions_class_num(t_no_grade, 1):
+            return "Class 1–5", "CLASS_1"
+        return "Class 5 / 6th Entry", "CLASS_5"
+
+    if (any(k in t for k in ["NAVODAYA", "JNVST", "NVS", "SAINIK SCHOOL", "AISSEE", "RMS ", "SAV BIHAR", "SAV JAMUI", "SIMULTALA", "VIDYAGYAN", "ATAL AWASIYA", "SWAMI ATMANAND"])
+            and (_mentions_class_num(t, 6) or re.search(r'\b6TH\b', t) or ("SAINIK SCHOOL" in t and not _mentions_class_num(t, 9) and "9TH" not in t) or ("SWAMI ATMANAND" in t and not re.search(r'\b(?:TEACHER|RECRUITMENT|VACANCY|LECTURER|CLERK|PEON|PRINCIPAL)\b', t)))):
+        return "Class 5 / 6th Entry", "CLASS_5"
+
+    # 2. Explicit Middle School (Class 6-8, NMMS/NMMSS/NMMSE, RIMCEE, 8th Pass)
+    if re.search(r'\b(NMMS[SE]?|RIMC|RIMCEE|8TH)\b', t) or _mentions_class_num(t_no_grade, 7) or _mentions_class_num(t_no_grade, 8):
+        return "Class 6–8", "CLASS_8"
+
+    # 3. Class 9 / Combined 6 & 9 or 9 & 11 NVS/Atal Awasiya
+    if _mentions_class_num(t_no_grade, 9) or re.search(r'\b9TH\b', t):
+        if _mentions_class_num(t_no_grade, 11) or re.search(r'\b11TH\b', t):
+            return "Class 9 & 11", "CLASS_8"
+        return "Class 8 / Class 9", "CLASS_8"
+
+    # 4. School Boards / Combined Class 10 & 12 (explicit check before single-class checks)
+    has_10_board = bool(re.search(r'\b10TH\b|\bCLASS\s*10\b', t))
+    has_12_board = bool(re.search(r'\b12TH\b|\bCLASS\s*12\b', t))
+    if is_school and (re.search(r'\bCLASS\s*10\s*[,&/-]+\s*(?:11\s*[,&/-]+\s*)?12\b|\b10TH\s*[,&/–-]+\s*12TH\b', t) or (has_10_board and has_12_board)):
+        return "10th & 12th", "10TH"
+
+    # 5. Post-Matric / College / JEE / NEET UG / Inter / DElEd / B.Pharm (after 10th -> 12th/Higher)
+    if re.search(r'\bPOST[\s-]*MATRIC\b|\bJEE\b|\bNEET\s*UG\b|\bCUET\b|\bD\.?EL\.?ED\b|\bDELED\b|\bB\.?\s*PHARM(?:ACY)?\b|\bPHARM\.?\s*D\b|\bD\.?\s*PHARM\b|\bCLAT\b', t) or (re.search(r'\bNEET\b', t) and not re.search(r'\bNEET\s*PG\b', t)):
         return "12th Pass", "12TH"
-    if any(k in t for k in ["GRADUATE", "DEGREE", "BACHELOR", "CGL", "OFFICER", "INSPECTOR", "SI ", "DAROGA", "PO ", "CLERK", "B.TECH", "B.E"]):
+
+    # 6. Explicit Graduate / PG / Engineering / Officer / Teacher Exams (BEFORE checking 11th Result editions)
+    grad_re = re.compile(
+        r'\b(?:GRADUATE|BACHELOR|DEGREE|NEET\s*PG|POST[\s-]*GRADUATE|B\.?\s*TECH|B\.?\s*E\.?|M\.?\s*TECH|M\.?\s*C\.?\s*A|M\.?\s*SC|B\.?\s*SC|B\.?\s*A\b|B\.?\s*COM|BBA|BCA|MBBS|B\.?\s*ED|LL\.?B|CA/CMA|MBA|PGDM|M\.?\s*PHARM|GATE\s*\d{4}|IIT\s*GATE|NIMCET|CAT\b|UPSC(?!\s*NDA)|BPSC|UPPSC|RPSC|JPSC|MPPSC|CGL|IBPS|SBI|RBI|SEBI|NABARD|NORCET|NURSING\s*OFFICER|ISRO\s*SCIENTIST|DRDO\s*(?:SCIENTIST|RAC)|NIC\s*SCIENTIST|BARC|C-DAC|STET|CTET|\bTET\b|TGT|PGT|ASSISTANT\s*PROFESSOR|PROFESSOR|LECTURER|SCIENTIST|ENGINEER|INSPECTOR|SUB[\s-]*INSPECTOR|DAROGA|MAGISTRATE|CIVIL\s*JUDGE|PROSECUTION\s*OFFICER|STATISTICAL\s*OFFICER|RESEARCH\s*OFFICER|PROBATIONARY\s*OFFICER|SPECIALIST\s*OFFICER|MANAGEMENT\s*TRAINEE|AUDIT(?:OR)?)\b',
+        re.I,
+    )
+    if grad_re.search(t):
         return "Graduate", "GRADUATE"
-    return "Other", "GRADUATE"
+
+    # 7. Explicit ITI / Trade Apprentice (strict word boundary; avoids "COMPETITIVE", "UNIVERSITIES")
+    if (re.search(r'\bI\.?T\.?I\.?\b|\bNCVT\b|\bSCVT\b|\bTRADESMAN\b', t)
+            or (re.search(r'\bAPPRENTICE\b', t) and not re.search(r'\b(?:GRADUATE|DIPLOMA|DEGREE|B\.?\s*TECH|ENGINEER)\b', t))):
+        return "ITI", "ITI"
+
+    # 8. Polytechnic / Diploma (non-PG)
+    if re.search(r'\b(?:POLYTECHNIC|JEECUP|DCECE|DIPLOMA)\b', t):
+        return "Diploma / 12th", "DIPLOMA_ITI"
+
+    # 9. Explicit 10th / SSC GD / MTS / Group D / GDS / Class IV
+    if re.search(r'\b(?:SSC\s*GD|GD\s*CONSTABLE|10TH|CLASS\s*10|MATRIC(?:ULATION)?|MTS|MULTI\s*TASKING|GROUP[\s-]*D|GDS|GRAMIN\s*DAK\s*SEVAK|CLASS[\s-]*(?:IV|4)|PEON|PROTSAHAN\s+YOJANA\s+10TH)\b', t):
+        return "10th Pass", "10TH"
+    if re.search(r'\bDRIVER\b', t) and not re.search(r'\bGRADUATE\b', t):
+        return "10th Pass", "10TH"
+
+    # 10. Class 12th / Intermediate / 10+2 (guard against "11th Result / 11th Stage")
+    if re.search(r'\b(?:12TH|CLASS\s*12|INTER(?:MEDIATE)?|10\+2|CHSL|NDA|CONSTABLE|NAVIK|AGNIVEER|SENIOR\s*SECONDARY)\b', t):
+        return "12th Pass", "12TH"
+
+    return "Other", "OTHER"
 
 def infer_organization(title):
     t = title.upper()
@@ -149,15 +225,48 @@ def slugify(text):
 def infer_stage_and_vault_docs(qual_code, title, category, state):
     """Map scraped item to Cradle-to-Career lifecycle stage and required Vault keys."""
     t = title.upper()
+    is_school = bool(SCHOOL_EXAM_RE.search(t)) or qual_code in ("CLASS_1", "CLASS_5", "CLASS_8")
     stages = []
-    if qual_code in ("10TH", "ITI") or any(k in t for k in ["10TH", "MATRIC", "MTS", "GD CONSTABLE", "ITI"]):
+
+    if qual_code == "CLASS_1":
+        stages.append("class_1_5")
+    elif qual_code == "CLASS_5":
+        stages.extend(["class_1_5", "class_6_8"])
+        if _mentions_class_num(t, 9) or "9TH" in t:
+            stages.append("class_9_10")
+    elif qual_code == "CLASS_8":
+        stages.append("class_6_8")
+        if _mentions_class_num(t, 9) or "9TH" in t or re.search(r'\bNMMS', t):
+            stages.append("class_9_10")
+        if _mentions_class_num(t, 11) or "11TH" in t:
+            stages.append("class_11_12")
+    elif qual_code in ("10TH", "ITI"):
         stages.append("class_9_10")
-    if qual_code == "12TH" or any(k in t for k in ["12TH", "INTERMEDIATE", "CHSL", "NDA", "POLYTECHNIC", "JEE", "NEET", "CUET"]):
+        if re.search(r'\b12TH\b|\bCLASS\s*12\b|10TH\s*[,&/–-]+\s*12TH', t):
+            stages.append("class_11_12")
+        if not is_school and category in ("Latest Jobs", "Admit Cards", "Results & Keys"):
+            stages.append("career_govt_tech")
+    elif qual_code in ("12TH", "DIPLOMA_ITI"):
         stages.append("class_11_12")
-    if any(k in t for k in ["B.TECH", "GATE", "ENGINEER", "ISRO", "DRDO", "BARC", "NIC", "SCIENTIST", "APPRENTICE", "INTERN"]):
-        if qual_code == "GRADUATE" or "B.TECH" in t or "GATE" in t:
+        if re.search(r'POST[\s-]*MATRIC|DIPLOMA|POLYTECHNIC|JEE|NEET|CUET|PHARM|CLAT', t) or category == "Admission":
             stages.append("ug_btech")
-    if not stages or qual_code in ("GRADUATE", "PG") or category in ("Latest Jobs", "Admit Cards", "Results & Keys"):
+        if not is_school and category != "Admission" and not re.search(r'\b(JEE|NEET|CUET|D\.?EL\.?ED|DELED|FREE COACHING|PHARM|CLAT)\b', t):
+            stages.append("career_govt_tech")
+    elif qual_code == "GRADUATE" or qual_code == "PG":
+        if re.search(r'\b(B\.?\s*TECH|B\.?\s*E\.?|GATE|NIMCET|INTERN|SEMESTER|APPRENTICE|ISRO|DRDO|NIC|BARC)\b', t):
+            stages.append("ug_btech")
+        if not re.search(r'\bSEMESTER\s*RESULT\b', t):
+            stages.append("career_govt_tech")
+    else:
+        # "OTHER" unknown school/generic recruitment or admission
+        if is_school:
+            stages.append("class_9_10")
+        elif category == "Admission":
+            stages.append("ug_btech")
+        else:
+            stages.append("career_govt_tech")
+
+    if not stages:
         stages.append("career_govt_tech")
 
     # Deduplicate preserving order
@@ -165,14 +274,32 @@ def infer_stage_and_vault_docs(qual_code, title, category, state):
     ordered_stages = [s for s in stages if not (s in seen or seen.add(s))]
 
     docs = ["m10", "id"]
-    if qual_code in ("12TH", "GRADUATE", "PG"):
+    if qual_code in ("CLASS_1", "CLASS_5", "CLASS_8"):
+        docs = ["birth", "dom", "bonafide", "caste", "id"]
+    elif qual_code in ("12TH", "DIPLOMA_ITI", "GRADUATE", "PG"):
         docs.append("m12")
-    if qual_code in ("ITI", "GRADUATE", "PG") or any(k in t for k in ["ITI", "DIPLOMA", "B.TECH", "ENGINEER", "GATE"]):
-        docs.append("tech")
-    if state != "All-India":
+    if qual_code in ("ITI", "DIPLOMA_ITI", "GRADUATE", "PG") or re.search(r'\b(I\.?T\.?I|DIPLOMA|B\.?\s*TECH|ENGINEER|GATE)\b', t):
+        if "tech" not in docs:
+            docs.append("tech")
+    if state != "All-India" and "dom" not in docs:
         docs.append("dom")
-    docs.append("caste")
+    if "caste" not in docs:
+        docs.append("caste")
     return ordered_stages, docs
+
+def infer_audience_modes(stages, category, qual_code, title):
+    if qual_code == "CLASS_1":
+        return ["parent"]
+    if qual_code in ("CLASS_5", "CLASS_8"):
+        return ["parent", "student"]
+    if qual_code in ("GRADUATE", "PG") or "career_govt_tech" in stages:
+        # Teacher/officer/govt jobs (even at NVS/KVS/Atal Awasiya) belong to Student & Career mode
+        return ["student"]
+    if SCHOOL_EXAM_RE.search(title):
+        return ["parent", "student"]
+    if category == "Admission" and any(s in stages for s in ("class_1_5", "class_6_8", "class_9_10", "class_11_12")):
+        return ["parent", "student"]
+    return ["student"]
 
 # -------------------------------------------------------------
 # Portal Scrapers
@@ -344,6 +471,7 @@ def build_aggregated_entry(raw_entry):
 
     preset_key = "BSSC_PHOTO" if state == "Bihar" else ("SSC_PHOTO" if "SSC" in organization else "GEN_PHOTO")
     stages, vault_doc_keys = infer_stage_and_vault_docs(qual_code, title, category, state)
+    audience_modes = infer_audience_modes(stages, category, qual_code, title)
 
     return {
         # Unified Opportunity Schema fields
@@ -353,7 +481,7 @@ def build_aggregated_entry(raw_entry):
         "category": category,
         "stage": stages,
         "state_scope": ["ALL_INDIA"] if is_central else [state.upper().replace(" ", "_")],
-        "audience_mode": ["student"],
+        "audience_mode": audience_modes,
         "qualification": qualification,
         "posts": posts,
         "last_date": last_date,
@@ -592,26 +720,41 @@ def main():
     # Standardize & build schema objects
     structured_entries = []
     for raw in all_raw_items:
+        raw_t = clean_text(raw.get("raw_title", ""))
+        if is_noise_entry(raw_t, raw.get("url", "")):
+            continue
         entry = build_aggregated_entry(raw)
         structured_entries.append(entry)
 
-    # Cross-portal deduplication & merge
-    merged_data, added_count, updated_count = deduplicate_and_merge(existing_data, structured_entries)
+    # Prune noise entries and re-normalize stage, qualification & audience metadata cleanly
+    cleaned_existing = [item for item in existing_data if not is_noise_entry(item.get("title", ""), item.get("apply_link", ""))]
+    merged_data, added_count, updated_count = deduplicate_and_merge(cleaned_existing, structured_entries)
 
-    # Ensure every item has normalized stage and vault readiness fields
     for item in merged_data:
-        if not item.get("stage") or not item.get("required_vault_docs"):
-            q_code = item.get("minEducation") or "GRADUATE"
-            title_val = item.get("title", "")
-            cat_val = item.get("category", "Latest Jobs")
-            state_val = item.get("state", "All-India")
-            stgs, vdocs = infer_stage_and_vault_docs(q_code, title_val, cat_val, state_val)
-            if not item.get("stage"):
-                item["stage"] = stgs
-            if not item.get("required_vault_docs"):
-                item["required_vault_docs"] = vdocs
-            if not item.get("audience_mode"):
-                item["audience_mode"] = ["student"]
+        title_val = item.get("title", "")
+        cat_val = item.get("category", "Latest Jobs")
+        state_val = item.get("state", "All-India")
+        qual_lbl, qual_code = infer_qualification(title_val)
+        prev_q = item.get("qualification")
+        prev_min = item.get("minEducation")
+        if qual_code == "OTHER" and prev_min in ("10TH", "12TH", "GRADUATE", "PG") and prev_q != "Other":
+            qual_code = prev_min
+            qual_lbl = {"10TH": "10th Pass", "12TH": "12th Pass", "GRADUATE": "Graduate", "PG": "Post Graduate"}[qual_code]
+        stgs, vdocs = infer_stage_and_vault_docs(qual_code, title_val, cat_val, state_val)
+        item["qualification"] = qual_lbl
+        item["minEducation"] = qual_code
+        item["categoryTag"] = qual_lbl.lower().replace(" ", "")
+        item["stage"] = stgs
+        item["required_vault_docs"] = vdocs
+        item["audience_mode"] = infer_audience_modes(stgs, cat_val, qual_code, title_val)
+        if qual_lbl == "Other":
+            item["minEduLabel"] = "As per official notification"
+            item["minEduLabel_hi"] = "आधिकारिक अधिसूचना के अनुसार"
+            item["minEduLabel_hinglish"] = "Official notice ke hisaab se"
+        else:
+            item["minEduLabel"] = f"{qual_lbl} from recognized board/university"
+            item["minEduLabel_hi"] = f"मान्यता प्राप्त संस्थान से {qual_lbl}"
+            item["minEduLabel_hinglish"] = f"{qual_lbl} pass"
 
     sync_compass_calendar()
     atomic_save(merged_data)

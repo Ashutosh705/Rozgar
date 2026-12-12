@@ -236,7 +236,7 @@ def build_core_dataset():
         make_entry(
             "rte-class-1-admission-2027",
             "school_admission",
-            ["class_1_8"],
+            ["class_1_5"],
             "Class 1",
             "RTE 25% Free Private School Admission (Class 1)",
             "RTE 25% निःशुल्क निजी विद्यालय प्रवेश (कक्षा 1)",
@@ -274,7 +274,7 @@ def build_core_dataset():
         make_entry(
             "kvs-balvatika-class-1-2027",
             "school_admission",
-            ["class_1_8"],
+            ["class_1_5"],
             "Class 1–3",
             "Kendriya Vidyalaya Sangathan (KVS) Class 1 & Balvatika Admission",
             "केंद्रीय विद्यालय (KVS) कक्षा 1 एवं बालवाटिका प्रवेश",
@@ -308,7 +308,7 @@ def build_core_dataset():
         make_entry(
             "jnvst-class-6-2027",
             "school_admission",
-            ["class_1_8"],
+            ["class_1_5", "class_6_8"],
             "Class 5–6",
             "Navodaya Vidyalaya Selection Test (JNVST) — Class 6",
             "जवाहर नवोदय विद्यालय प्रवेश परीक्षा (JNVST) — कक्षा 6",
@@ -343,7 +343,7 @@ def build_core_dataset():
         make_entry(
             "aissee-class-6-2027",
             "school_admission",
-            ["class_1_8"],
+            ["class_1_5", "class_6_8"],
             "Class 5–6",
             "All India Sainik Schools Entrance Exam (AISSEE) — Class 6",
             "अखिल भारतीय सैनिक स्कूल प्रवेश परीक्षा (AISSEE) — कक्षा 6",
@@ -377,7 +377,7 @@ def build_core_dataset():
         make_entry(
             "rms-cet-class-6-2027",
             "school_admission",
-            ["class_1_8"],
+            ["class_1_5", "class_6_8"],
             "Class 5–6",
             "Rashtriya Military Schools (RMS) CET — Class 6",
             "राष्ट्रीय मिलिट्री स्कूल (RMS) CET प्रवेश परीक्षा — कक्षा 6",
@@ -407,7 +407,7 @@ def build_core_dataset():
         make_entry(
             "pre-matric-scholarship-sc-st-obc-2026",
             "scholarship",
-            ["class_1_8", "class_9_10"],
+            ["class_1_5", "class_6_8", "class_9_10"],
             "Class 1–10",
             "National & State Pre-Matric Scholarship (Class 1–10)",
             "राष्ट्रीय एवं राज्य प्री-मैट्रिक छात्रवृत्ति (कक्षा 1–10)",
@@ -440,7 +440,7 @@ def build_core_dataset():
         make_entry(
             "nsp-olympiad-vidyadhan-junior-2026",
             "scholarship",
-            ["class_1_8"],
+            ["class_6_8"],
             "Class 6–8",
             "NCERT Rashtriya Avishkar / Junior Science & Math Olympiads",
             "NCERT राष्ट्रीय आविष्कार एवं जूनियर विज्ञान-गणित ओलंपियाड",
@@ -471,7 +471,7 @@ def build_core_dataset():
         make_entry(
             "nmms-scholarship-class-8-2026",
             "scholarship",
-            ["class_9_10"],
+            ["class_6_8", "class_9_10"],
             "Class 8→9–12",
             "National Means-cum-Merit Scholarship (NMMSS / NMMS) — ₹12,000/yr",
             "राष्ट्रीय आय सह मेधा छात्रवृत्ति (NMMSS / NMMS) — ₹12,000/वर्ष",
@@ -504,7 +504,7 @@ def build_core_dataset():
         make_entry(
             "jnvst-class-9-lateral-2027",
             "school_admission",
-            ["class_9_10"],
+            ["class_6_8", "class_9_10"],
             "Class 8→9",
             "Navodaya Vidyalaya Class 9 Lateral Entry Selection Test",
             "नवोदय विद्यालय कक्षा 9 लेटरल एंट्री प्रवेश परीक्षा",
@@ -533,7 +533,7 @@ def build_core_dataset():
         make_entry(
             "aissee-class-9-2027",
             "school_admission",
-            ["class_9_10"],
+            ["class_6_8", "class_9_10"],
             "Class 8→9",
             "All India Sainik Schools Entrance Exam (AISSEE) — Class 9",
             "अखिल भारतीय सैनिक स्कूल प्रवेश परीक्षा (AISSEE) — कक्षा 9",
@@ -590,7 +590,7 @@ def build_core_dataset():
         make_entry(
             "bihar-medhasoft-matric-protsahan-2026",
             "scholarship",
-            ["class_9_10", "class_11_12"],
+            ["class_9_10"],
             "10th Pass DBT",
             "Bihar Mukhyamantri Balak/Balika Protsahan Yojana (10th 1st Div ₹10,000)",
             "बिहार मुख्यमंत्री बालक/बालिका प्रोत्साहन योजना (10वीं 1st Div ₹10,000)",
@@ -1431,7 +1431,7 @@ def build_core_dataset():
         make_entry(
             "vidyagyan-class-6-up-rural-2027",
             "school_admission",
-            ["class_1_8"],
+            ["class_1_5", "class_6_8"],
             "Class 5–6 Rural",
             "VidyaGyan Residential Leadership Academy Admission (UP Rural Class 6)",
             "विद्याज्ञान आवासीय नेतृत्व अकादमी प्रवेश परीक्षा (ग्रामीण कक्षा 6)",
@@ -1667,7 +1667,7 @@ def build_core_dataset():
         make_entry(
             "chs-bhu-set-class-6-9-11-2027",
             "school_admission",
-            ["class_1_8", "class_9_10", "class_11_12"],
+            ["class_1_5", "class_6_8", "class_9_10", "class_11_12"],
             "Class 6, 9 & 11",
             "BHU Central Hindu School (CHS) SET Admission (Class 6, 9 & 11)",
             "BHU सेंट्रल हिंदू स्कूल (CHS) प्रवेश परीक्षा SET — कक्षा 6, 9 व 11",

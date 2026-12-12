@@ -64,12 +64,17 @@ def infer_scope_and_state(title, org=""):
 def infer_education(title):
     """Infer minimum educational criteria and category tag."""
     t = title.upper()
-    if any(k in t for k in ["10TH", "MATRIC", "GD CONSTABLE", "MTS", "GROUP D"]):
+    if re.search(r'\b(NAVODAYA|JNVST|SAINIK\s*SCHOOL|AISSEE|SAV\s+BIHAR|SIMULTALA)\b', t) and re.search(r'\bCLASS\s*(?:6|VI|6TH|5|V|5TH)\b', t):
+        return "Class 5 / 6th Entry", "CLASS_5", "कक्षा 5 / 6ठीं प्रवेश", "1st-6th", "GEN_PHOTO"
+    if re.search(r'\b(NMMS|NMMSS|RIMCEE|CLASS\s*(?:7|8|VII|VIII|7TH|8TH))\b', t):
+        return "Class 6–8", "CLASS_8", "कक्षा 6–8", "class-6-8", "GEN_PHOTO"
+    if re.search(r'\b(?:10TH|CLASS\s*10|MATRIC(?:ULATION)?|GD\s*CONSTABLE|MTS|GROUP[\s-]*D|GDS)\b', t) and not re.search(r'\bPOST[\s-]*MATRIC\b', t):
         return "10TH", "10th Standard (Matriculation)", "10वीं कक्षा (मैट्रिक) उत्तीर्ण", "10th", "GEN_PHOTO"
-    if any(k in t for k in ["12TH", "INTER", "CHSL", "CONSTABLE", "NAVIK", "NDA"]):
+    if re.search(r'\b(?:12TH|INTER(?:MEDIATE)?|10\+2|CHSL|CONSTABLE|NAVIK|NDA)\b', t):
         return "12TH", "12th Standard (Intermediate)", "12वीं कक्षा (इंटरमीडिएट) उत्तीर्ण", "12th", "GEN_PHOTO"
-    # Default: Graduate level
-    return "GRADUATE", "Bachelor's Degree in Any Stream", "किसी भी विषय में स्नातक डिग्री उत्तीर्ण", "graduate", "GEN_PHOTO"
+    if re.search(r'\b(?:GRADUATE|DEGREE|B\.?\s*TECH|B\.?\s*E\.?|CGL|UPSC|BPSC|IBPS|SBI|RBI|ISRO|DRDO|OFFICER|INSPECTOR)\b', t):
+        return "GRADUATE", "Bachelor's Degree in Any Stream", "किसी भी विषय में स्नातक डिग्री उत्तीर्ण", "graduate", "GEN_PHOTO"
+    return "OTHER", "As per official notification", "आधिकारिक अधिसूचना के अनुसार", "other", "GEN_PHOTO"
 
 def clean_title(raw_text):
     """Clean title text by removing date stamps, trailing tags, and clutter."""
