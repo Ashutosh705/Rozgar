@@ -383,13 +383,13 @@
     .sarkari-hub-container {
       display: flex;
       flex-direction: column;
-      gap: 7px;
-      margin-top: 8px;
+      gap: 6px;
+      margin-top: 6px;
     }
     .sarkari-hub-tabs {
       display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 5px;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 4px;
       background: var(--bg-card-subtle);
       padding: 4px;
       border-radius: var(--radius-xl);
@@ -400,17 +400,18 @@
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      padding: 7px 2px;
+      padding: 6px 2px;
       background: transparent;
       border: none;
       border-radius: var(--radius-lg);
       cursor: pointer;
       color: var(--text-muted);
       font-weight: 700;
-      transition: all 0.18s ease;
+      transition: all 0.16s ease;
       position: relative;
       text-align: center;
       gap: 2px;
+      min-width: 0;
     }
     .hub-tab:hover {
       color: var(--text-main);
@@ -427,13 +428,17 @@
       border-color: #334155;
     }
     .hub-tab-icon {
-      font-size: 15px;
+      font-size: 14px;
       line-height: 1;
     }
     .hub-tab-label {
-      font-size: 10.5px;
+      font-size: 9.5px;
       font-weight: 800;
       line-height: 1.15;
+      max-width: 100%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .hub-tab-badge {
       font-size: 9px;
@@ -453,11 +458,12 @@
 
     .vac-filter-bar {
       display: flex;
-      gap: 6px;
+      gap: 5px;
       overflow-x: auto;
-      padding: 3px 2px 7px;
+      padding: 2px 1px 4px;
       scrollbar-width: none;
       -webkit-overflow-scrolling: touch;
+      align-items: center;
     }
     .vac-filter-bar::-webkit-scrollbar { display: none; }
     .vac-filter-btn {
@@ -465,7 +471,7 @@
       border: 1.5px solid var(--border-color);
       color: var(--text-muted);
       border-radius: 9999px;
-      padding: 4px 11px;
+      padding: 4px 10px;
       font-size: 10.5px;
       font-weight: 700;
       white-space: nowrap;
@@ -474,6 +480,11 @@
       display: inline-flex;
       align-items: center;
       gap: 4px;
+      flex-shrink: 0;
+    }
+    .vac-filter-btn:hover {
+      border-color: var(--primary);
+      color: var(--text-main);
     }
     .vac-filter-btn.active {
       background: var(--primary);
@@ -568,12 +579,20 @@
       border: 1px solid var(--border-color);
       color: var(--text-muted);
       border-radius: var(--radius-md);
-      padding: 3px 7px;
+      padding: 4px 9px;
       font-size: 10.5px;
       font-weight: 700;
       cursor: pointer;
       flex-shrink: 0;
-      transition: all 0.15s;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .btn-track-pin:hover {
+      border-color: var(--primary);
+      color: var(--text-main);
     }
     .btn-track-pin.pinned {
       background: #fef3c7;
@@ -1452,14 +1471,23 @@
     .modal-overlay {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.65);
+      background: rgba(15, 23, 42, 0.62);
       z-index: 600;
-      display: none;
+      display: flex;
       align-items: flex-end;
       justify-content: center;
       backdrop-filter: blur(4px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.11s ease, visibility 0s linear 0.11s;
     }
-    .modal-overlay.show { display: flex; animation: fadeIn 0.15s ease-out; }
+    .modal-overlay.show {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+      transition: opacity 0.16s ease, visibility 0s linear 0s;
+    }
     .modal-sheet {
       background: var(--bg-card);
       border-top-left-radius: 24px;
@@ -1467,15 +1495,23 @@
       width: 100%;
       max-width: 440px;
       max-height: 90vh;
+      max-height: 90dvh;
       overflow-y: auto;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
       padding: 16px;
       box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.3);
       display: flex;
       flex-direction: column;
       gap: 12px;
-      animation: slideUp 0.22s ease-out;
+      transform: translateY(24px);
+      opacity: 0;
+      transition: transform 0.16s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.11s ease;
     }
-    @keyframes slideUp { from { transform: translateY(100%); } to { transform: translateY(0); } }
+    .modal-overlay.show .modal-sheet {
+      transform: translateY(0);
+      opacity: 1;
+    }
     .modal-header {
       display: flex;
       align-items: center;
@@ -1697,40 +1733,36 @@
         display: none !important;
       }
       .main-content {
-        padding: 16px 20px;
-        gap: 16px;
+        padding: 14px 20px;
+        gap: 12px;
       }
-      .sarkari-hub-tabs {
-        grid-template-columns: repeat(4, 1fr);
-        padding: 6px;
-        gap: 8px;
+      .sarkari-hub-tabs,
+      .sarkari-hub-tabs.hub-5-cols {
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        padding: 5px;
+        gap: 6px;
+        overflow-x: visible;
       }
       .hub-tab {
-        padding: 9px 8px;
+        padding: 8px 8px;
         flex-direction: row;
-        gap: 8px;
+        gap: 7px;
       }
       .hub-tab-label {
-        font-size: 12.5px;
+        font-size: 12px;
       }
-      .vacancies-feed {
-        display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(460px, 1fr));
-        gap: 14px;
-        align-items: start;
+      .vac-filter-bar,
+      .compass-stage-pills {
+        flex-wrap: wrap;
+        overflow-x: visible;
+        padding: 2px 0 4px;
+        gap: 6px;
       }
       .vc-title {
         font-size: 15px;
       }
       .vc-details-grid {
         grid-template-columns: repeat(3, 1fr);
-      }
-    }
-
-    @media (min-width: 1200px) {
-      .vacancies-feed {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 16px;
       }
     }
 
@@ -1810,152 +1842,20 @@
       .modal-sheet {
         max-width: 560px;
         border-radius: var(--radius-2xl);
-        max-height: 85vh;
+        max-height: 86vh;
         box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
-        animation: modalPopIn 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+        transform: scale(0.96) translateY(8px);
       }
-      @keyframes modalPopIn {
-        from { opacity: 0; transform: scale(0.94) translateY(10px); }
-        to { opacity: 1; transform: scale(1) translateY(0); }
+      .modal-overlay.show .modal-sheet {
+        transform: scale(1) translateY(0);
       }
-    }
-  
-    /* ====================================================
-       HIGH-DENSITY COMPACT JOB CARDS & MODAL ARCHITECTURE
-    ==================================================== */
-    .vacancies-feed {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-    @media (min-width: 860px) {
-      .vacancies-feed {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 10px;
-      }
-    }
-
-    /* Compact Sleek Card */
-    .vacancy-card.compact {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: var(--radius-xl);
-      padding: 10px 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
-      transition: all 0.16s ease;
-      cursor: pointer;
-      position: relative;
-    }
-    .vacancy-card.compact:hover {
-      border-color: var(--primary);
-      box-shadow: 0 4px 14px rgba(30, 58, 138, 0.1);
-      transform: translateY(-1px);
-    }
-    .vc-compact-header {
-      display: flex;
-      align-items: flex-start;
-      gap: 8px;
-    }
-    .vc-compact-icon {
-      font-size: 16px;
-      width: 30px;
-      height: 30px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: var(--bg-card-subtle);
-      border-radius: var(--radius-md);
-      border: 1px solid var(--border-color);
-      flex-shrink: 0;
-      line-height: 1;
-    }
-    .vc-compact-heading {
-      flex: 1;
-      min-width: 0;
-    }
-    .vc-compact-title-row {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
-    .vc-compact-title {
-      font-size: 13.5px;
-      font-weight: 800;
-      color: var(--text-main);
-      line-height: 1.25;
-      margin: 0;
-      display: -webkit-box;
-      -webkit-line-clamp: 1;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-    .vc-compact-org {
-      font-size: 11px;
-      font-weight: 600;
-      color: var(--text-dim);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      margin-top: 1px;
-    }
-    .vc-compact-meta {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 4px;
-    }
-    .vc-compact-meta .vc-chip {
-      font-size: 10px;
-      font-weight: 700;
-      padding: 2px 6px;
-      border-radius: var(--radius-sm);
-    }
-    .vc-compact-footer {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-top: 5px;
-      border-top: 1px dashed var(--border-color);
-      gap: 6px;
-    }
-    .vc-compact-edu {
-      font-size: 10.5px;
-      font-weight: 600;
-      color: var(--text-muted);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      max-width: 60%;
-    }
-    .btn-view-details-compact {
-      background: var(--bg-card-subtle);
-      border: 1px solid rgba(30, 58, 138, 0.25);
-      color: var(--primary);
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: var(--radius-md);
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      cursor: pointer;
-      transition: all 0.15s ease;
-    }
-    .btn-view-details-compact:hover {
-      background: var(--primary);
-      color: #ffffff;
     }
 
     /* Modern Job Details Modal */
     .job-modal-sheet {
       max-width: 680px;
       max-height: 88vh;
+      max-height: 88dvh;
       padding: 0 !important;
       border-radius: var(--radius-2xl) !important;
       display: flex;
@@ -1996,9 +1896,13 @@
     .job-modal-body {
       padding: 16px 18px;
       overflow-y: auto;
+      overscroll-behavior: contain;
+      -webkit-overflow-scrolling: touch;
       display: flex;
       flex-direction: column;
       gap: 14px;
+      flex: 1;
+      min-height: 0;
     }
     .jm-highlights-bar {
       display: grid;
@@ -2180,15 +2084,20 @@
        UNIFORM JOB CARDS & VIEW DETAILS MODAL OVERHAUL
     ==================================================== */
     .vacancies-feed {
-      display: flex;
-      flex-direction: column;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr);
       gap: 10px;
     }
-    @media (min-width: 860px) {
+    @media (min-width: 820px) {
       .vacancies-feed {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
+        align-items: stretch;
+      }
+    }
+    @media (min-width: 1200px) {
+      .vacancies-feed {
+        gap: 14px;
       }
     }
 
@@ -2197,17 +2106,18 @@
       background: var(--bg-card);
       border: 1px solid var(--border-color);
       border-radius: var(--radius-xl);
-      padding: 10px 12px;
+      padding: 12px 14px;
       display: flex !important;
       flex-direction: column !important;
       justify-content: space-between !important;
-      min-height: 115px;
+      min-height: 142px;
       height: 100%;
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
       transition: all 0.16s ease;
       cursor: pointer;
       position: relative;
       box-sizing: border-box;
+      gap: 8px;
     }
     .vacancy-card.compact:hover {
       border-color: var(--primary);
@@ -2217,17 +2127,19 @@
     .vc-top-block {
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 7px;
+      flex: 1;
+      min-width: 0;
     }
     .vc-compact-header {
       display: flex;
       align-items: flex-start;
-      gap: 8px;
+      gap: 9px;
     }
     .vc-compact-icon {
       font-size: 16px;
-      width: 28px;
-      height: 28px;
+      width: 30px;
+      height: 30px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -2243,7 +2155,7 @@
     }
     .vc-compact-title-row {
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       justify-content: space-between;
       gap: 6px;
     }
@@ -2251,10 +2163,10 @@
       font-size: 13.5px;
       font-weight: 800;
       color: var(--text-main);
-      line-height: 1.25;
+      line-height: 1.3;
       margin: 0;
       display: -webkit-box;
-      -webkit-line-clamp: 1;
+      -webkit-line-clamp: 2;
       -webkit-box-orient: vertical;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -2266,20 +2178,56 @@
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
-      margin-top: 1px;
+      margin-top: 2px;
     }
     .vc-compact-meta {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      gap: 4px;
+      gap: 5px;
     }
     .vc-compact-meta .vc-chip {
       font-size: 10px;
       font-weight: 700;
-      padding: 2px 6px;
+      padding: 2px 7px;
       border-radius: var(--radius-sm);
       white-space: nowrap;
+    }
+    .vc-compact-facts {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 4px 8px;
+      font-size: 10.5px;
+      color: var(--text-dim);
+      line-height: 1.3;
+    }
+    .vc-fact-plain {
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+      white-space: nowrap;
+      font-weight: 600;
+    }
+    .vc-compact-facts .vc-chip {
+      font-size: 9.5px;
+      font-weight: 700;
+      padding: 1.5px 6px;
+      border-radius: var(--radius-sm);
+    }
+
+    @media (max-width: 639px) {
+      .vacancy-card.compact {
+        padding: 10px 11px;
+        gap: 6px;
+        min-height: 124px;
+      }
+      .vc-top-block { gap: 5px; }
+      .vc-compact-title { -webkit-line-clamp: 2; font-size: 13px; }
+      .vc-bottom-block { padding-top: 6px; gap: 6px; }
+      .privacy-card { padding: 6px 10px; font-size: 11px; }
+      .mode-seg-btn { padding: 4px 8px; font-size: 10.5px; }
+      .btn-whatif-launch { padding: 4px 10px; font-size: 10.5px; }
     }
 
     /* Fixed Bottom Action Row */
@@ -2287,10 +2235,10 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding-top: 6px;
-      margin-top: 6px;
+      padding-top: 8px;
+      margin-top: auto;
       border-top: 1px dashed var(--border-color);
-      gap: 6px;
+      gap: 8px;
     }
     .vc-compact-edu {
       font-size: 10.5px;
@@ -2299,12 +2247,14 @@
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
-      max-width: 58%;
+      flex: 1;
+      min-width: 0;
     }
     .vc-card-actions-group {
       display: flex;
       align-items: center;
-      gap: 5px;
+      gap: 6px;
+      flex-shrink: 0;
       margin-left: auto;
     }
     .btn-view-details-compact {
@@ -2313,7 +2263,7 @@
       color: var(--primary);
       font-size: 11px;
       font-weight: 700;
-      padding: 3px 8px;
+      padding: 4px 10px;
       border-radius: var(--radius-md);
       display: inline-flex;
       align-items: center;
@@ -2713,11 +2663,11 @@
       background: var(--bg-card);
       border: 1.5px solid var(--border-color);
       border-radius: var(--radius-xl);
-      padding: 10px 12px;
+      padding: 8px 10px;
       display: flex;
       flex-direction: column;
-      gap: 8px;
-      margin-top: 6px;
+      gap: 6px;
+      margin-top: 4px;
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
     }
     .compass-mode-strip {
@@ -2811,11 +2761,9 @@
     /* 5-Column Responsive Hub Tabs */
     .sarkari-hub-tabs.hub-5-cols {
       display: grid;
-      grid-template-columns: repeat(5, minmax(84px, 1fr));
-      overflow-x: auto;
-      scrollbar-width: none;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      overflow-x: visible;
     }
-    .sarkari-hub-tabs.hub-5-cols::-webkit-scrollbar { display: none; }
 
     /* Enhanced Opportunity Badges */
     .vc-chip.vac-stage {
@@ -3130,7 +3078,7 @@
           </div>
         </div>
         <!-- Sync metadata details -->
-        <div id="live-sync-meta-bar" style="display:flex;justify-content:space-between;align-items:center;font-size:10.5px;color:var(--text-muted);margin:4px 0 8px;padding:0 2px;">
+        <div id="live-sync-meta-bar" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:2px 10px;font-size:10.5px;color:var(--text-muted);margin:2px 0 6px;padding:0 2px;">
           <span>
             <span id="txt-lbl-last-synced">अंतिम अपडेट:</span> 
             <strong id="live-sync-timestamp" style="color:var(--text-color);">जाँच जारी...</strong>
@@ -7202,9 +7150,6 @@ function renderVacanciesFeed() {
             <div class="vc-compact-heading">
               <div class="vc-compact-title-row">
                 <h3 class="vc-compact-title" title="${title}">${title}</h3>
-                <button class="btn-track-pin ${isPinned ? 'pinned' : ''}" onclick="toggleJobTracking('${vac.id}', event)" title="${isPinned ? d.pinTracked : d.pinTrack}">
-                  ${isPinned ? '★' : '☆'}
-                </button>
               </div>
               <div class="vc-compact-org">${org}</div>
             </div>
@@ -7215,9 +7160,12 @@ function renderVacanciesFeed() {
             <span class="vc-chip vac-scope ${isCentral ? 'central' : 'state'}">
               ${isCentral ? '🏛️ ' + (d.lblScopeCentral || 'Central') : '📍 ' + getStateShort(vac.state || 'State')}
             </span>
-            <span class="vc-chip vac-posts">👥 ${postsStr}</span>
-            <span class="vc-chip vac-dates">📅 <strong>${formatDateDisplay(lastDateStr)}</strong></span>
             <span class="vc-chip vac-days ${isUrgent ? 'urgent' : ''} ${isPast ? 'closed' : ''}">⏳ ${daysLeftBadge}</span>
+          </div>
+
+          <div class="vc-compact-facts">
+            <span class="vc-fact-plain vac-posts">👥 ${postsStr}</span>
+            <span class="vc-fact-plain vac-dates">📅 <strong>${formatDateDisplay(lastDateStr)}</strong></span>
             <span class="vc-chip vac-eligibility ${evalResult.statusClass}">${evalResult.icon} ${evalResult.compactBadge}</span>
             <span class="vc-chip ${vaultEval.badgeClass}">${vaultEval.badgeText}</span>
           </div>
@@ -7225,9 +7173,12 @@ function renderVacanciesFeed() {
         </div>
 
         <div class="vc-bottom-block">
-          <span class="vc-compact-edu">📚 ${eduStr}</span>
+          <span class="vc-compact-edu" title="${eduStr}">📚 ${eduStr}</span>
           <div class="vc-card-actions-group">
-            <button class="btn-view-details-compact" onclick="openJobDetailsModal('${vac.id}'); event.stopPropagation();">
+            <button type="button" class="btn-track-pin ${isPinned ? 'pinned' : ''}" onclick="toggleJobTracking('${vac.id}', event)" title="${isPinned ? d.pinTracked : d.pinTrack}">
+              ${isPinned ? d.pinTracked : d.pinTrack}
+            </button>
+            <button type="button" class="btn-view-details-compact" onclick="openJobDetailsModal('${vac.id}'); event.stopPropagation();">
               <span>${d.btnDetails || 'Details'}</span>
               <span style="font-size:12px;">→</span>
             </button>
@@ -8372,7 +8323,7 @@ const VAULT_EDIT_FIELDS = {
   ]
 };
 
-function openVaultEditModal(docKey) {
+function openVaultEditModal(docKey, skipHistoryPush = false) {
   currentEditVaultDocKey = docKey;
   const meta = VAULT_DOC_META[docKey] || { labelHi: docKey, labelEn: docKey };
   const titleEl = document.getElementById('ve-modal-title');
@@ -8397,10 +8348,7 @@ function openVaultEditModal(docKey) {
     }).join('');
   }
 
-  pushModalHistory('vaultEdit');
-  const m = document.getElementById('vault-edit-modal');
-  if (m) m.classList.add('show');
-  document.body.style.overflow = 'hidden';
+  openModalOverlay('vaultEdit', 'vault-edit-modal', skipHistoryPush);
 }
 
 function closeVaultEditModal() {
@@ -8408,9 +8356,7 @@ function closeVaultEditModal() {
 }
 
 function closeVaultEditModalSilently() {
-  const m = document.getElementById('vault-edit-modal');
-  if (m) m.classList.remove('show');
-  document.body.style.overflow = '';
+  hideModalOverlay('vault-edit-modal');
 }
 
 function triggerVaultEditPhotoUpload() {
@@ -8452,10 +8398,7 @@ function openAddCustomDocModal() {
   if (cdExt) cdExt.value = "";
   const st = document.getElementById('cd-photo-status');
   if (st) st.style.display = "none";
-  pushModalHistory('customDoc');
-  const m = document.getElementById('custom-doc-modal');
-  if (m) m.classList.add('show');
-  document.body.style.overflow = 'hidden';
+  openModalOverlay('customDoc', 'custom-doc-modal');
 }
 
 function closeAddCustomDocModal() {
@@ -8463,9 +8406,7 @@ function closeAddCustomDocModal() {
 }
 
 function closeAddCustomDocModalSilently() {
-  const m = document.getElementById('custom-doc-modal');
-  if (m) m.classList.remove('show');
-  document.body.style.overflow = '';
+  hideModalOverlay('custom-doc-modal');
 }
 
 function onCustomDocPresetChange(val) {
@@ -8612,10 +8553,7 @@ function viewFullDocumentImage(docKey, docName) {
     if (noImgEl) noImgEl.style.display = 'block';
   }
 
-  pushModalHistory('docViewer');
-  const m = document.getElementById('doc-viewer-modal');
-  if (m) m.classList.add('show');
-  document.body.style.overflow = 'hidden';
+  openModalOverlay('docViewer', 'doc-viewer-modal');
 }
 
 function viewFullCustomDocImage(idx) {
@@ -8629,9 +8567,8 @@ function closeDocViewerModal() {
 }
 
 function closeDocViewerModalSilently() {
-  const m = document.getElementById('doc-viewer-modal');
-  if (m) m.classList.remove('show');
-  document.body.style.overflow = '';
+  isDocViewerModalOpen = false;
+  hideModalOverlay('doc-viewer-modal');
 }
 
 function handleDocViewerUpload(event) {
@@ -9224,12 +9161,7 @@ function startPracticeSet(setId) {
   if (scView) scView.style.display = 'none';
 
   loadQuizModalQuestion(0);
-
-  pushModalHistory('quiz');
-
-  const qModal = document.getElementById('practice-quiz-modal');
-  if (qModal) qModal.classList.add('show');
-  document.body.style.overflow = 'hidden';
+  openModalOverlay('quiz', 'practice-quiz-modal');
 }
 
 function loadQuizModalQuestion(qIdx) {
@@ -9374,9 +9306,7 @@ function closeQuizModal() {
 
 function closeQuizModalSilently() {
   isQuizModalOpen = false;
-  const m = document.getElementById('practice-quiz-modal');
-  if (m) m.classList.remove('show');
-  document.body.style.overflow = '';
+  hideModalOverlay('practice-quiz-modal');
 }
 
 
@@ -9458,11 +9388,15 @@ function renderCommunityPosts() {
 function openNewPostModal() {
   document.getElementById('post-title').value = "";
   document.getElementById('post-desc').value = "";
-  document.getElementById('new-post-modal').classList.add('show');
+  openModalOverlay('newPost', 'new-post-modal');
 }
 
 function closeNewPostModal() {
-  document.getElementById('new-post-modal').classList.remove('show');
+  closeModalWithHistory('newPost', closeNewPostModalSilently);
+}
+
+function closeNewPostModalSilently() {
+  hideModalOverlay('new-post-modal');
 }
 
 function submitCommunityPost() {
@@ -9585,15 +9519,12 @@ function openProfileModal() {
   const stateSel = document.getElementById('prof-state');
   if (stateSel) stateSel.value = profile.state || (profile.domicile === false ? 'ALL' : 'BIHAR');
 
-  pushModalHistory('profile');
-  document.getElementById('profile-modal').classList.add('show');
-  document.body.style.overflow = 'hidden';
+  openModalOverlay('profile', 'profile-modal');
 }
 
 function closeProfileModal() {
   closeModalWithHistory('profile', () => {
-    document.getElementById('profile-modal').classList.remove('show');
-    document.body.style.overflow = '';
+    hideModalOverlay('profile-modal');
   });
 }
 
@@ -9634,14 +9565,14 @@ function saveProfile() {
   showToast((I18N[currentLang] && I18N[currentLang].toastProfileSaved) || "Profile saved! Eligibility recalculated.");
 }
 
-function openSettingsModal() { document.getElementById('settings-modal').classList.add('show'); }
-function closeSettingsModal() { document.getElementById('settings-modal').classList.remove('show'); }
-function openPortalsModal() { document.getElementById('portals-modal').classList.add('show'); }
-function closePortalsModal() { document.getElementById('portals-modal').classList.remove('show'); }
-function openHelpModal() { document.getElementById('help-modal').classList.add('show'); }
-function closeHelpModal() { document.getElementById('help-modal').classList.remove('show'); }
-function openAboutModal() { document.getElementById('about-modal').classList.add('show'); }
-function closeAboutModal() { document.getElementById('about-modal').classList.remove('show'); }
+function openSettingsModal() { openModalOverlay('settings', 'settings-modal'); }
+function closeSettingsModal() { closeModalWithHistory('settings', () => hideModalOverlay('settings-modal')); }
+function openPortalsModal() { openModalOverlay('portals', 'portals-modal'); }
+function closePortalsModal() { closeModalWithHistory('portals', () => hideModalOverlay('portals-modal')); }
+function openHelpModal() { openModalOverlay('help', 'help-modal'); }
+function closeHelpModal() { closeModalWithHistory('help', () => hideModalOverlay('help-modal')); }
+function openAboutModal() { openModalOverlay('about', 'about-modal'); }
+function closeAboutModal() { closeModalWithHistory('about', () => hideModalOverlay('about-modal')); }
 
 function clearAllData() {
   const d = I18N[currentLang] || I18N.hi;
@@ -9659,6 +9590,39 @@ let isJobModalOpen = false;
 let isQuizModalOpen = false;
 let isDocViewerModalOpen = false;
 
+try {
+  if (!history.state) history.replaceState({ rozgarRoot: true }, '');
+} catch (e) {}
+
+function resetModalScroll(modalEl) {
+  if (!modalEl) return;
+  const targets = [
+    modalEl,
+    ...modalEl.querySelectorAll('.modal-sheet, .job-modal-body, .quiz-modal-body')
+  ];
+  const zeroOut = () => targets.forEach(el => { if (el) el.scrollTop = 0; });
+  zeroOut();
+  if (typeof requestAnimationFrame === 'function') {
+    requestAnimationFrame(zeroOut);
+  }
+}
+
+function openModalOverlay(modalKey, modalId, skipHistoryPush = false) {
+  if (!skipHistoryPush) pushModalHistory(modalKey);
+  const el = document.getElementById(modalId);
+  if (el) {
+    el.classList.add('show');
+    resetModalScroll(el);
+  }
+  document.body.style.overflow = 'hidden';
+}
+
+function hideModalOverlay(modalId) {
+  const el = document.getElementById(modalId);
+  if (el) el.classList.remove('show');
+  document.body.style.overflow = openModalStack.length > 0 ? 'hidden' : '';
+}
+
 const MODAL_SILENT_CLOSERS = {
   jobDetails: () => closeJobDetailsModalSilently(),
   quiz: () => closeQuizModalSilently(),
@@ -9666,27 +9630,46 @@ const MODAL_SILENT_CLOSERS = {
   vaultEdit: () => closeVaultEditModalSilently(),
   customDoc: () => closeAddCustomDocModalSilently(),
   whatIf: () => closeWhatIfSimulatorSilently(),
-  profile: () => {
-    const m = document.getElementById('profile-modal');
-    if (m) m.classList.remove('show');
-    document.body.style.overflow = '';
-  }
+  profile: () => hideModalOverlay('profile-modal'),
+  settings: () => hideModalOverlay('settings-modal'),
+  portals: () => hideModalOverlay('portals-modal'),
+  help: () => hideModalOverlay('help-modal'),
+  about: () => hideModalOverlay('about-modal'),
+  newPost: () => closeNewPostModalSilently()
 };
 
 function pushModalHistory(modalKey) {
   if (!openModalStack.includes(modalKey)) {
     openModalStack.push(modalKey);
-    history.pushState({ modalKey }, '');
+    try { history.pushState({ modalKey }, ''); } catch (e) {}
   }
   if (modalKey === 'jobDetails') isJobModalOpen = true;
   if (modalKey === 'quiz') isQuizModalOpen = true;
   if (modalKey === 'docViewer') isDocViewerModalOpen = true;
 }
 
+function replaceTopModalHistory(fromKey, toKey, silentClosePrevFn) {
+  const idx = openModalStack.lastIndexOf(fromKey);
+  if (idx !== -1) {
+    openModalStack[idx] = toKey;
+    if (fromKey === 'jobDetails') isJobModalOpen = false;
+    if (toKey === 'quiz') isQuizModalOpen = true;
+    if (toKey === 'docViewer') isDocViewerModalOpen = true;
+    if (silentClosePrevFn) silentClosePrevFn();
+    try { history.replaceState({ modalKey: toKey }, ''); } catch (e) {}
+    return true;
+  }
+  if (silentClosePrevFn) silentClosePrevFn();
+  return false;
+}
+
 function closeModalWithHistory(modalKey, silentFn) {
   const idx = openModalStack.lastIndexOf(modalKey);
   if (idx !== -1) {
     openModalStack.splice(idx, 1);
+    if (modalKey === 'jobDetails') isJobModalOpen = false;
+    if (modalKey === 'quiz') isQuizModalOpen = false;
+    if (modalKey === 'docViewer') isDocViewerModalOpen = false;
     if (silentFn) silentFn();
     try { history.back(); } catch(e) {}
   } else {
@@ -9717,7 +9700,12 @@ function closeModalIfBackdrop(e, modalId) {
   else if (modalId === 'custom-doc-modal') closeAddCustomDocModal();
   else if (modalId === 'whatif-modal') closeWhatIfSimulator();
   else if (modalId === 'profile-modal') closeProfileModal();
-  else document.getElementById(modalId).classList.remove('show');
+  else if (modalId === 'settings-modal') closeSettingsModal();
+  else if (modalId === 'portals-modal') closePortalsModal();
+  else if (modalId === 'help-modal') closeHelpModal();
+  else if (modalId === 'about-modal') closeAboutModal();
+  else if (modalId === 'new-post-modal') closeNewPostModal();
+  else hideModalOverlay(modalId);
 }
 
 function openJobDetailsModal(jobId) {
@@ -9901,7 +9889,7 @@ function openJobDetailsModal(jobId) {
       const icon = st.ready ? '✅' : (st.expiredFY ? '⚠️' : '❌');
       const actionBadge = st.ready
         ? `<span class="rd-badge" style="background:#dcfce7;color:#15803d;">${readyTxt}</span>`
-        : `<button type="button" onclick="closeJobDetailsModalSilently();switchTab('vault');openVaultEditModal('${st.key}');" class="rd-badge" style="background:#fef3c7;color:#b45309;border:none;cursor:pointer;">${st.expiredFY ? renewTxt : addTxt}</button>`;
+        : `<button type="button" onclick="openVaultFromJobModal('${st.key}');" class="rd-badge" style="background:#fef3c7;color:#b45309;border:none;cursor:pointer;">${st.expiredFY ? renewTxt : addTxt}</button>`;
       return `
         <div class="rd-item">
           <span class="rd-check">${icon}</span>
@@ -9924,10 +9912,13 @@ function openJobDetailsModal(jobId) {
   const pinTxtEl = document.getElementById('jm-txt-pin');
   if (pinTxtEl) pinTxtEl.textContent = isPinned ? d.pinTracked : d.pinTrack;
 
-  pushModalHistory('jobDetails');
-  const modal = document.getElementById('job-details-modal');
-  if (modal) modal.classList.add('show');
-  document.body.style.overflow = 'hidden';
+  openModalOverlay('jobDetails', 'job-details-modal');
+}
+
+function openVaultFromJobModal(docKey) {
+  switchTab('vault');
+  const replaced = replaceTopModalHistory('jobDetails', 'vaultEdit', closeJobDetailsModalSilently);
+  openVaultEditModal(docKey, replaced);
 }
 
 function closeJobDetailsModal() {
@@ -9936,9 +9927,7 @@ function closeJobDetailsModal() {
 
 function closeJobDetailsModalSilently() {
   isJobModalOpen = false;
-  const modal = document.getElementById('job-details-modal');
-  if (modal) modal.classList.remove('show');
-  document.body.style.overflow = '';
+  hideModalOverlay('job-details-modal');
   activeModalJobId = null;
 }
 
@@ -9946,7 +9935,7 @@ function handleJobModalStudio() {
   if (!activeModalJobId) return;
   const vac = VACANCIES_DATA.find(v => String(v.id) === String(activeModalJobId));
   const presetKey = vac ? (vac.presetKey || vac.preset_key || 'BSSC_PHOTO') : 'BSSC_PHOTO';
-  closeJobDetailsModalSilently();
+  closeJobDetailsModal();
   openResizerWithPreset(PRESETS_META[presetKey] ? presetKey : 'BSSC_PHOTO');
 }
 
@@ -10171,18 +10160,15 @@ const WHATIF_TRACKS = {
   ]
 };
 
-function openWhatIfSimulator(initialPivot = 'after_10') {
-  pushModalHistory('whatIf');
-  const m = document.getElementById('whatif-modal');
-  if (m) m.classList.add('show');
-  document.body.style.overflow = 'hidden';
+function openWhatIfSimulator(initialPivot = 'after_10', skipHistoryPush = false) {
+  openModalOverlay('whatIf', 'whatif-modal', skipHistoryPush);
   const btn = document.querySelector(`#whatif-pivot-tabs .p-cat-btn[data-pivot="${initialPivot}"]`);
   renderWhatIfTracks(initialPivot, btn);
 }
 
 function openWhatIfFromJobModal() {
-  closeJobDetailsModalSilently();
-  openWhatIfSimulator('after_10');
+  const replaced = replaceTopModalHistory('jobDetails', 'whatIf', closeJobDetailsModalSilently);
+  openWhatIfSimulator('after_10', replaced);
 }
 
 function closeWhatIfSimulator() {
@@ -10190,9 +10176,7 @@ function closeWhatIfSimulator() {
 }
 
 function closeWhatIfSimulatorSilently() {
-  const m = document.getElementById('whatif-modal');
-  if (m) m.classList.remove('show');
-  document.body.style.overflow = '';
+  hideModalOverlay('whatif-modal');
 }
 
 let activeWhatIfPivot = 'after_10';
