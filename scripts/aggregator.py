@@ -68,6 +68,35 @@ SCHOOL_EXAM_RE = re.compile(
     re.I,
 )
 PAY_GRADE_RE = re.compile(r'\bclass[-\s]*(?:i{1,3}|1st|2nd|3rd|[1-3])\b(?!\s*(?:admit|admission|exam|board|result|time|dummy))', re.I)
+ODISHA_SSB_RE = re.compile(r'\b(?:odisha\s+ssb|ssb\s+odisha)\b', re.I)
+DEFENCE_RE = re.compile(
+    r'(?:\b(?:defence|defense|army|navy|naval|air\s*force|airforce|iaf|afcat|agniveer|agnipath|nda|cds|cisf|bsf|crpf|itbp|capf|coast\s*guard|icg|assam\s*rifles|territorial\s*army|sainik|rashtriya\s*military|rms|rimc|military|drdo|ordnance|cantonment|border\s*roads|ssc\s*gd|navik|yantrik)\b|\bssb\b|(?:^|[\s,(/\[])(?:रक्षा|थलसेना|वायुसेना|नौसेना|भारतीय\s+सेना|सेना|अग्निवीर|सैनिक)(?=$|[\s,.)/\]]))',
+    re.I,
+)
+RAILWAY_RE = re.compile(r'\b(?:railway|rrb|rrc|rpf|irctc|ircon)\b', re.I)
+TECH_CSE_RE = re.compile(r'\b(?:isro|drdo|nic|barc|gate|c-dac|cse|software|it\s*officer|sebi.*it|rbi.*it|junior\s*engineer|rrb\s*je|ssc\s*je)\b', re.I)
+
+def infer_sector_and_tags(title, org="", category="", is_central=True):
+    hay = ODISHA_SSB_RE.sub(" ", f"{title} {org}")
+    tags = []
+    if DEFENCE_RE.search(hay):
+        tags.append("defence")
+    if RAILWAY_RE.search(hay):
+        tags.append("railway")
+    if TECH_CSE_RE.search(hay) or category == "tech_role":
+        tags.append("tech")
+    tags.append("central" if is_central else "state")
+    if "defence" in tags:
+        sector = "defence"
+    elif "railway" in tags:
+        sector = "railway"
+    elif "tech" in tags:
+        sector = "tech"
+    elif "school" in str(category).lower():
+        sector = "school"
+    else:
+        sector = "general"
+    return sector, tags
 
 def is_noise_entry(title, url=""):
     if not title or len(title.strip()) < 10:
@@ -178,9 +207,17 @@ def infer_organization(title):
         (r'\bJSSC\b|\bJPSC\b|JHARKHAND', "Jharkhand Staff Selection Commission (JSSC)"),
         (r'\bNTA\b', "National Testing Agency (NTA)"),
         (r'\bCOAST GUARD\b|ICG', "Indian Coast Guard (ICG)"),
-        (r'\bNAVY\b', "Indian Navy"),
-        (r'\bAIR FORCE\b|\bAFCAT\b', "Indian Air Force"),
-        (r'\bARMY\b|\bAGNIVEER\b', "Indian Army")
+        (r'\bNAVY\b|\bNAVAL\b', "Indian Navy"),
+        (r'\bAIR\s*FORCE\b|\bAIRFORCE\b|\bAFCAT\b', "Indian Air Force"),
+        (r'\bTERRITORIAL ARMY\b', "Territorial Army"),
+        (r'\bARMY\b', "Indian Army"),
+        (r'\bBSF\b', "Border Security Force (BSF)"),
+        (r'\bCRPF\b', "Central Reserve Police Force (CRPF)"),
+        (r'\bCISF\b', "Central Industrial Security Force (CISF)"),
+        (r'\bITBP\b', "Indo-Tibetan Border Police (ITBP)"),
+        (r'\bASSAM RIFLES\b', "Assam Rifles"),
+        (r'\bDRDO\b', "Defence Research & Dev. Org. (DRDO)"),
+        (r'\bAGNIVEER\b', "Indian Armed Forces (Agniveer)")
     ]
     for pattern, org_name in org_map:
         if re.search(pattern, t):
@@ -472,6 +509,7 @@ def build_aggregated_entry(raw_entry):
     preset_key = "BSSC_PHOTO" if state == "Bihar" else ("SSC_PHOTO" if "SSC" in organization else "GEN_PHOTO")
     stages, vault_doc_keys = infer_stage_and_vault_docs(qual_code, title, category, state)
     audience_modes = infer_audience_modes(stages, category, qual_code, title)
+    sector, tags = infer_sector_and_tags(title, organization, category, is_central)
 
     return {
         # Unified Opportunity Schema fields
@@ -479,6 +517,8 @@ def build_aggregated_entry(raw_entry):
         "title": title,
         "organization": organization,
         "category": category,
+        "sector": sector,
+        "tags": tags,
         "stage": stages,
         "state_scope": ["ALL_INDIA"] if is_central else [state.upper().replace(" ", "_")],
         "audience_mode": audience_modes,
@@ -747,6 +787,9 @@ def main():
         item["stage"] = stgs
         item["required_vault_docs"] = vdocs
         item["audience_mode"] = infer_audience_modes(stgs, cat_val, qual_code, title_val)
+        org_val = item.get("org") or item.get("organization", "")
+        is_cent = bool(item.get("isCentral") or item.get("scope") == "Central" or item.get("state") == "All-India")
+        item["sector"], item["tags"] = infer_sector_and_tags(title_val, org_val, cat_val, is_cent)
         if qual_lbl == "Other":
             item["minEduLabel"] = "As per official notification"
             item["minEduLabel_hi"] = "आधिकारिक अधिसूचना के अनुसार"

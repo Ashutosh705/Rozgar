@@ -70,11 +70,22 @@ def infer_education(title):
         return "Class 6–8", "CLASS_8", "कक्षा 6–8", "class-6-8", "GEN_PHOTO"
     if re.search(r'\b(?:10TH|CLASS\s*10|MATRIC(?:ULATION)?|GD\s*CONSTABLE|MTS|GROUP[\s-]*D|GDS)\b', t) and not re.search(r'\bPOST[\s-]*MATRIC\b', t):
         return "10TH", "10th Standard (Matriculation)", "10वीं कक्षा (मैट्रिक) उत्तीर्ण", "10th", "GEN_PHOTO"
-    if re.search(r'\b(?:12TH|INTER(?:MEDIATE)?|10\+2|CHSL|CONSTABLE|NAVIK|NDA)\b', t):
+    if re.search(r'\b(?:12TH|INTER(?:MEDIATE)?|10\+2|CHSL|CONSTABLE|NAVIK|NDA|AGNIVEER)\b', t):
         return "12TH", "12th Standard (Intermediate)", "12वीं कक्षा (इंटरमीडिएट) उत्तीर्ण", "12th", "GEN_PHOTO"
     if re.search(r'\b(?:GRADUATE|DEGREE|B\.?\s*TECH|B\.?\s*E\.?|CGL|UPSC|BPSC|IBPS|SBI|RBI|ISRO|DRDO|OFFICER|INSPECTOR)\b', t):
         return "GRADUATE", "Bachelor's Degree in Any Stream", "किसी भी विषय में स्नातक डिग्री उत्तीर्ण", "graduate", "GEN_PHOTO"
     return "OTHER", "As per official notification", "आधिकारिक अधिसूचना के अनुसार", "other", "GEN_PHOTO"
+
+def infer_sector_tags(title, category="jobs", is_central=True):
+    clean_t = re.sub(r'\b(?:odisha\s+ssb|ssb\s+odisha)\b', ' ', title, flags=re.I)
+    tags = []
+    if re.search(r'\b(?:defence|defense|army|navy|naval|air\s*force|airforce|iaf|afcat|agniveer|agnipath|nda|cds|cisf|bsf|crpf|itbp|capf|coast\s*guard|icg|assam\s*rifles|territorial\s*army|sainik|rashtriya\s*military|rms|rimc|military|drdo|ordnance|cantonment|border\s*roads|ssc\s*gd|navik|yantrik|ssb)\b', clean_t, re.I):
+        tags.append("defence")
+    if re.search(r'\b(?:railway|rrb|rrc|rpf|irctc|ircon)\b', clean_t, re.I):
+        tags.append("railway")
+    tags.append("central" if is_central else "state")
+    sector = "defence" if "defence" in tags else ("railway" if "railway" in tags else "general")
+    return sector, tags
 
 def clean_title(raw_text):
     """Clean title text by removing date stamps, trailing tags, and clutter."""
@@ -160,10 +171,13 @@ def build_vacancy_object(scraped_item):
     # Extract organization name heuristics
     org_match = re.search(r'^(SSC|UPSC|RRB|BPSC|BSSC|DSSSB|UPSSSC|RSMSSB|JSSC|NTA|IBPS|SBI|CSBC)', title, re.IGNORECASE)
     org_name = org_match.group(1).upper() if org_match else "Recruitment Board"
+    sector, tags = infer_sector_tags(title, category, is_central)
 
     return {
         "id": item_id,
         "category": category,
+        "sector": sector,
+        "tags": tags,
         "scope": scope,
         "state": state,
         "isCentral": is_central,

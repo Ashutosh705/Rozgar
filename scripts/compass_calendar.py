@@ -12,7 +12,16 @@ Maintains structured Cradle-to-Career datasets spanning:
 
 import json
 import os
+import re
 from datetime import datetime
+
+SECTOR_ODISHA_SSB_RE = re.compile(r'\b(?:odisha\s+ssb|ssb\s+odisha)\b', re.I)
+SECTOR_DEFENCE_RE = re.compile(
+    r'(?:\b(?:defence|defense|army|navy|naval|air\s*force|airforce|iaf|afcat|agniveer|agnipath|nda|cds|cisf|bsf|crpf|itbp|capf|coast\s*guard|icg|assam\s*rifles|territorial\s*army|sainik|rashtriya\s*military|rms|rimc|military|drdo|ordnance|cantonment|border\s*roads|ssc\s*gd|navik|yantrik|ssb)\b)',
+    re.I,
+)
+SECTOR_RAILWAY_RE = re.compile(r'\b(?:railway|rrb|rrc|rpf|irctc|ircon)\b', re.I)
+SECTOR_TECH_RE = re.compile(r'\b(?:isro|drdo|nic|barc|gate|c-dac|cse|software|it\s*officer|sebi.*it|rbi.*it|junior\s*engineer|rrb\s*je|ssc\s*je)\b', re.I)
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA_FILE = os.path.join(REPO_ROOT, "data", "compass_opportunities.json")
@@ -84,6 +93,17 @@ def make_entry(
     elif status == "open_now":
         status_label = "Active"
 
+    sector_hay = SECTOR_ODISHA_SSB_RE.sub(" ", f"{title} {conducting_body}")
+    tags = []
+    if SECTOR_DEFENCE_RE.search(sector_hay):
+        tags.append("defence")
+    if SECTOR_RAILWAY_RE.search(sector_hay):
+        tags.append("railway")
+    if SECTOR_TECH_RE.search(sector_hay) or category == "tech_role":
+        tags.append("tech")
+    tags.append("central" if is_central else "state")
+    sector = "defence" if "defence" in tags else ("railway" if "railway" in tags else ("tech" if "tech" in tags else ("school" if "school" in category else "general")))
+
     age_matrix = None
     if min_age is not None and max_age_base is not None:
         age_matrix = {
@@ -104,6 +124,8 @@ def make_entry(
     return {
         "id": item_id,
         "category": category,
+        "sector": sector,
+        "tags": tags,
         "stage": stage,
         "stage_label": stage_label,
         "state_scope": ["ALL_INDIA"] if is_central else [state.upper().replace(" ", "_")],

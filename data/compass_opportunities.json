@@ -2,6 +2,10 @@
   {
     "id": "rte-class-1-admission-2027",
     "category": "school_admission",
+    "sector": "school",
+    "tags": [
+      "state"
+    ],
     "stage": [
       "class_1_5"
     ],
@@ -137,6 +141,10 @@
   {
     "id": "kvs-balvatika-class-1-2027",
     "category": "school_admission",
+    "sector": "school",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_1_5"
     ],
@@ -271,6 +279,10 @@
   {
     "id": "jnvst-class-6-2027",
     "category": "school_admission",
+    "sector": "school",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_1_5",
       "class_6_8"
@@ -408,6 +420,11 @@
   {
     "id": "aissee-class-6-2027",
     "category": "school_admission",
+    "sector": "defence",
+    "tags": [
+      "defence",
+      "central"
+    ],
     "stage": [
       "class_1_5",
       "class_6_8"
@@ -545,6 +562,11 @@
   {
     "id": "rms-cet-class-6-2027",
     "category": "school_admission",
+    "sector": "defence",
+    "tags": [
+      "defence",
+      "central"
+    ],
     "stage": [
       "class_1_5",
       "class_6_8"
@@ -682,6 +704,10 @@
   {
     "id": "pre-matric-scholarship-sc-st-obc-2026",
     "category": "scholarship",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_1_5",
       "class_6_8",
@@ -819,6 +845,10 @@
   {
     "id": "nsp-olympiad-vidyadhan-junior-2026",
     "category": "scholarship",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_6_8"
     ],
@@ -952,6 +982,10 @@
   {
     "id": "nmms-scholarship-class-8-2026",
     "category": "scholarship",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_6_8",
       "class_9_10"
@@ -1088,6 +1122,10 @@
   {
     "id": "jnvst-class-9-lateral-2027",
     "category": "school_admission",
+    "sector": "school",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_6_8",
       "class_9_10"
@@ -1225,6 +1263,11 @@
   {
     "id": "aissee-class-9-2027",
     "category": "school_admission",
+    "sector": "defence",
+    "tags": [
+      "defence",
+      "central"
+    ],
     "stage": [
       "class_6_8",
       "class_9_10"
@@ -1362,6 +1405,10 @@
   {
     "id": "pm-yasasvi-scholarship-2026",
     "category": "scholarship",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_9_10",
       "class_11_12"
@@ -1499,6 +1546,10 @@
   {
     "id": "bihar-medhasoft-matric-protsahan-2026",
     "category": "scholarship",
+    "sector": "general",
+    "tags": [
+      "state"
+    ],
     "stage": [
       "class_9_10"
     ],
@@ -1635,6 +1686,10 @@
   {
     "id": "up-prematric-scholarship-2026",
     "category": "scholarship",
+    "sector": "general",
+    "tags": [
+      "state"
+    ],
     "stage": [
       "class_9_10"
     ],
@@ -1771,6 +1826,10 @@
   {
     "id": "govt-iti-admission-ncvt-2026",
     "category": "entrance",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_11_12"
     ],
@@ -1919,6 +1978,10 @@
   {
     "id": "polytechnic-diploma-entrance-2026",
     "category": "entrance",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_11_12"
     ],
@@ -2068,6 +2131,10 @@
   {
     "id": "jee-main-2027-session",
     "category": "entrance",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_11_12"
     ],
@@ -2204,6 +2271,10 @@
   {
     "id": "neet-ug-2027-entrance",
     "category": "entrance",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_11_12"
     ],
@@ -2353,6 +2424,10 @@
   {
     "id": "cuet-ug-2027-central-univ",
     "category": "entrance",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_11_12"
     ],
@@ -2488,6 +2563,11 @@
   {
     "id": "upsc-nda-na-2027",
     "category": "entrance",
+    "sector": "defence",
+    "tags": [
+      "defence",
+      "central"
+    ],
     "stage": [
       "class_11_12"
     ],
@@ -2636,6 +2716,10 @@
   {
     "id": "post-matric-scholarship-nsp-state-2026",
     "category": "scholarship",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_11_12",
       "ug_btech"
@@ -2774,6 +2858,10 @@
   {
     "id": "inspire-she-scholarship-12th-2026",
     "category": "scholarship",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_11_12",
       "ug_btech"
@@ -2910,6 +2998,10 @@
   {
     "id": "bihar-inter-protsahan-25k-2026",
     "category": "scholarship",
+    "sector": "general",
+    "tags": [
+      "state"
+    ],
     "stage": [
       "class_11_12"
     ],
@@ -3045,6 +3137,10 @@
   {
     "id": "aicte-pragati-girls-btech-2026",
     "category": "scholarship",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "ug_btech"
     ],
@@ -3182,6 +3278,10 @@
   {
     "id": "aicte-saksham-divyang-tech-2026",
     "category": "scholarship",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "ug_btech"
     ],
@@ -3318,6 +3418,10 @@
   {
     "id": "central-sector-college-scholarship-csss-2026",
     "category": "scholarship",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "ug_btech"
     ],
@@ -3454,6 +3558,11 @@
   {
     "id": "gate-2027-cs-core-tech",
     "category": "entrance",
+    "sector": "tech",
+    "tags": [
+      "tech",
+      "central"
+    ],
     "stage": [
       "ug_btech",
       "career_govt_tech"
@@ -3590,6 +3699,10 @@
   {
     "id": "nimcet-mca-nit-2027",
     "category": "entrance",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "ug_btech"
     ],
@@ -3725,6 +3838,12 @@
   {
     "id": "drdo-nic-summer-internship-2027",
     "category": "entrance",
+    "sector": "defence",
+    "tags": [
+      "defence",
+      "tech",
+      "central"
+    ],
     "stage": [
       "ug_btech"
     ],
@@ -3860,6 +3979,11 @@
   {
     "id": "isro-icrb-scientist-sc-cs-tech",
     "category": "tech_role",
+    "sector": "tech",
+    "tags": [
+      "tech",
+      "central"
+    ],
     "stage": [
       "career_govt_tech"
     ],
@@ -4008,6 +4132,12 @@
   {
     "id": "drdo-rac-scientist-b-tech",
     "category": "tech_role",
+    "sector": "defence",
+    "tags": [
+      "defence",
+      "tech",
+      "central"
+    ],
     "stage": [
       "career_govt_tech"
     ],
@@ -4156,6 +4286,11 @@
   {
     "id": "nic-nielit-scientist-b-so-cs",
     "category": "tech_role",
+    "sector": "tech",
+    "tags": [
+      "tech",
+      "central"
+    ],
     "stage": [
       "career_govt_tech"
     ],
@@ -4304,6 +4439,11 @@
   {
     "id": "barc-oces-dgfs-scientific-officer",
     "category": "tech_role",
+    "sector": "tech",
+    "tags": [
+      "tech",
+      "central"
+    ],
     "stage": [
       "career_govt_tech"
     ],
@@ -4452,6 +4592,11 @@
   {
     "id": "cdac-project-engineer-it",
     "category": "tech_role",
+    "sector": "tech",
+    "tags": [
+      "tech",
+      "central"
+    ],
     "stage": [
       "career_govt_tech"
     ],
@@ -4600,6 +4745,11 @@
   {
     "id": "ibps-sbi-so-it-officer",
     "category": "tech_role",
+    "sector": "tech",
+    "tags": [
+      "tech",
+      "central"
+    ],
     "stage": [
       "career_govt_tech"
     ],
@@ -4748,6 +4898,11 @@
   {
     "id": "rbi-sebi-grade-a-it-stream",
     "category": "tech_role",
+    "sector": "tech",
+    "tags": [
+      "tech",
+      "central"
+    ],
     "stage": [
       "career_govt_tech"
     ],
@@ -4896,6 +5051,12 @@
   {
     "id": "rrb-je-sse-tech-2026",
     "category": "tech_role",
+    "sector": "railway",
+    "tags": [
+      "railway",
+      "tech",
+      "central"
+    ],
     "stage": [
       "career_govt_tech",
       "class_11_12"
@@ -5045,6 +5206,10 @@
   {
     "id": "bpsc-tre-computer-science-teacher",
     "category": "govt_job",
+    "sector": "general",
+    "tags": [
+      "state"
+    ],
     "stage": [
       "career_govt_tech"
     ],
@@ -5194,6 +5359,10 @@
   {
     "id": "upsc-civil-services-cse-2027",
     "category": "govt_job",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "career_govt_tech"
     ],
@@ -5343,6 +5512,10 @@
   {
     "id": "ssc-cgl-combined-grad-2026",
     "category": "govt_job",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "career_govt_tech"
     ],
@@ -5490,6 +5663,10 @@
   {
     "id": "vidyagyan-class-6-up-rural-2027",
     "category": "school_admission",
+    "sector": "school",
+    "tags": [
+      "state"
+    ],
     "stage": [
       "class_1_5",
       "class_6_8"
@@ -5626,6 +5803,10 @@
   {
     "id": "bihar-student-credit-card-4lakh-2026",
     "category": "scholarship",
+    "sector": "general",
+    "tags": [
+      "state"
+    ],
     "stage": [
       "class_11_12",
       "ug_btech"
@@ -5776,6 +5957,10 @@
   {
     "id": "ssc-chsl-12th-level-2026",
     "category": "govt_job",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_11_12",
       "career_govt_tech"
@@ -5924,6 +6109,11 @@
   {
     "id": "ssc-gd-agniveer-defence-2026",
     "category": "govt_job",
+    "sector": "defence",
+    "tags": [
+      "defence",
+      "central"
+    ],
     "stage": [
       "class_9_10",
       "class_11_12"
@@ -6073,6 +6263,10 @@
   {
     "id": "aicte-swanath-orphan-armedforces-2026",
     "category": "scholarship",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_11_12",
       "ug_btech"
@@ -6209,6 +6403,11 @@
   {
     "id": "upsc-cds-ota-ima-2027",
     "category": "govt_job",
+    "sector": "defence",
+    "tags": [
+      "defence",
+      "central"
+    ],
     "stage": [
       "career_govt_tech"
     ],
@@ -6357,6 +6556,10 @@
   {
     "id": "ibps-sbi-po-probationary-officer-2026",
     "category": "govt_job",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "career_govt_tech"
     ],
@@ -6505,6 +6708,10 @@
   {
     "id": "up-odisha-postmatric-scholarship-2026",
     "category": "scholarship",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_11_12",
       "ug_btech"
@@ -6643,6 +6850,10 @@
   {
     "id": "chs-bhu-set-class-6-9-11-2027",
     "category": "school_admission",
+    "sector": "school",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "class_1_5",
       "class_6_8",
@@ -6782,6 +6993,10 @@
   {
     "id": "cat-mba-iim-entrance-2026",
     "category": "entrance",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
     "stage": [
       "ug_btech",
       "career_govt_tech"
@@ -6918,6 +7133,11 @@
   {
     "id": "rrb-ntpc-alp-technician-2026",
     "category": "govt_job",
+    "sector": "railway",
+    "tags": [
+      "railway",
+      "central"
+    ],
     "stage": [
       "class_9_10",
       "class_11_12",
