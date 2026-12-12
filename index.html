@@ -3473,14 +3473,14 @@
 
         <!-- Practice Category Tabs -->
         <div class="practice-cat-tabs" id="practice-cat-tabs">
-          <button class="p-cat-btn active" onclick="filterPracticeSets('ALL', this)">🌐 सभी सेट्स (All Sets)</button>
-          <button class="p-cat-btn" onclick="filterPracticeSets('RAILWAY', this)">🚆 Railway (NTPC/Group D/ALP)</button>
-          <button class="p-cat-btn" onclick="filterPracticeSets('BPSC', this)">🏛️ BPSC (CCE/Teacher)</button>
-          <button class="p-cat-btn" onclick="filterPracticeSets('UPSC', this)">🇮🇳 UPSC Civil Services</button>
-          <button class="p-cat-btn" onclick="filterPracticeSets('SSC_CGL', this)">📋 SSC CGL / CHSL</button>
-          <button class="p-cat-btn" onclick="filterPracticeSets('SCHOOL', this)">🏫 Navodaya / Sainik (Cl 6–9)</button>
-          <button class="p-cat-btn" onclick="filterPracticeSets('TECH_CSE', this)">💻 B.Tech CSE / GATE / ISRO</button>
-          <button class="p-cat-btn" onclick="filterPracticeSets('SSC_GD', this)">👮 SSC GD / Police</button>
+          <button class="p-cat-btn active" id="p-cat-all" onclick="filterPracticeSets('ALL', this)">🌐 सभी सेट्स</button>
+          <button class="p-cat-btn" id="p-cat-railway" onclick="filterPracticeSets('RAILWAY', this)">🚆 Railway (NTPC/Group D/ALP)</button>
+          <button class="p-cat-btn" id="p-cat-bpsc" onclick="filterPracticeSets('BPSC', this)">🏛️ BPSC (CCE/Teacher)</button>
+          <button class="p-cat-btn" id="p-cat-upsc" onclick="filterPracticeSets('UPSC', this)">🇮🇳 UPSC Civil Services</button>
+          <button class="p-cat-btn" id="p-cat-ssc-cgl" onclick="filterPracticeSets('SSC_CGL', this)">📋 SSC CGL / CHSL</button>
+          <button class="p-cat-btn" id="p-cat-school" onclick="filterPracticeSets('SCHOOL', this)">🏫 Navodaya / Sainik (Cl 6–9)</button>
+          <button class="p-cat-btn" id="p-cat-tech-cse" onclick="filterPracticeSets('TECH_CSE', this)">💻 B.Tech CSE / GATE / ISRO</button>
+          <button class="p-cat-btn" id="p-cat-ssc-gd" onclick="filterPracticeSets('SSC_GD', this)">👮 SSC GD / Police</button>
         </div>
 
         <!-- Practice Sets Grid -->
@@ -3560,10 +3560,10 @@
     </div>
     <div style="display:flex;gap:8px;margin-top:8px;">
       <button onclick="document.getElementById('doc-viewer-file-input').click()" class="btn-primary-action btn-studio" style="flex:1;">
-        📤 नया फ़ोटो अपलोड करें
+        <span id="txt-doc-viewer-upload">📤 नया फ़ोटो अपलोड करें</span>
       </button>
       <button onclick="deleteCurrentDocPhoto()" class="btn-sec-action" style="color:var(--red-600);border-color:var(--red-border);">
-        🗑️ हटाएं
+        <span id="txt-doc-viewer-delete">🗑️ हटाएं</span>
       </button>
     </div>
     <input type="file" id="doc-viewer-file-input" accept="image/*,application/pdf" onchange="handleDocViewerUpload(event)" style="display:none;" />
@@ -3600,10 +3600,10 @@
 
       <div style="display:flex;gap:8px;margin-top:6px;">
         <button class="btn-primary-action btn-apply" id="qm-btn-next" onclick="nextQuizModalQuestion()" style="flex:1;">
-          <span>अगला प्रश्न → (Next Question)</span>
+          अगला प्रश्न →
         </button>
         <button class="btn-sec-action" onclick="closeQuizModal()" style="width:auto;">
-          <span>छोड़ें (Quit)</span>
+          <span id="qm-btn-quit-txt">छोड़ें</span>
         </button>
       </div>
     </div>
@@ -3612,31 +3612,31 @@
     <div class="quiz-scorecard-view" id="qm-scorecard-view" style="display:none;">
       <div class="scorecard-badge-circle">
         <span id="sc-circle-score">8/10</span>
-        <span>SCORE</span>
+        <span id="sc-lbl-score">अंक</span>
       </div>
-      <div class="scorecard-eval-tag" id="sc-eval-badge">🌟 Exam Ready! (शानदार तैयारी)</div>
+      <div class="scorecard-eval-tag" id="sc-eval-badge">🌟 परीक्षा हेतु तैयार!</div>
       
       <div class="scorecard-stats-grid">
         <div class="sc-stat-item">
           <span class="sc-stat-val" id="sc-total-q">10</span>
-          <span class="sc-stat-lbl">Total Questions</span>
+          <span class="sc-stat-lbl" id="sc-lbl-total-q">कुल प्रश्न</span>
         </div>
         <div class="sc-stat-item">
           <span class="sc-stat-val" id="sc-correct-q" style="color:#16a34a;">8</span>
-          <span class="sc-stat-lbl">Correct</span>
+          <span class="sc-stat-lbl" id="sc-lbl-correct-q">सही उत्तर</span>
         </div>
         <div class="sc-stat-item">
           <span class="sc-stat-val" id="sc-accuracy">80%</span>
-          <span class="sc-stat-lbl">Accuracy</span>
+          <span class="sc-stat-lbl" id="sc-lbl-accuracy">सटीकता</span>
         </div>
       </div>
 
       <div style="display:flex;gap:8px;width:100%;max-width:420px;margin-top:8px;">
         <button class="btn-primary-action btn-apply" onclick="retakeCurrentQuizSet()" style="flex:1;">
-          🔄 <span>पुनः टेस्ट दें (Retake)</span>
+          🔄 <span id="sc-btn-retake-txt">पुनः टेस्ट दें</span>
         </button>
         <button class="btn-sec-action" onclick="closeQuizModal()" style="flex:1;">
-          📚 <span>अन्य सेट चुनें (Back)</span>
+          📚 <span id="sc-btn-back-txt">अन्य सेट चुनें</span>
         </button>
       </div>
     </div>
@@ -3666,15 +3666,15 @@
       <!-- Highlights Bar -->
       <div class="jm-highlights-bar">
         <div class="jm-hl-item">
-          <span class="jm-hl-label">👥 कुल पद (Vacancies)</span>
-          <span class="jm-hl-val" id="jm-vacancies">Loading...</span>
+          <span class="jm-hl-label" id="jm-lbl-vacancies">👥 कुल पद</span>
+          <span class="jm-hl-val" id="jm-vacancies">--</span>
         </div>
         <div class="jm-hl-item">
-          <span class="jm-hl-label">⏳ आवेदन स्थिति</span>
+          <span class="jm-hl-label" id="jm-lbl-status">⏳ आवेदन स्थिति</span>
           <span class="jm-hl-val" id="jm-status">Active</span>
         </div>
         <div class="jm-hl-item">
-          <span class="jm-hl-label">🎯 पात्रता स्थिति</span>
+          <span class="jm-hl-label" id="jm-lbl-eligibility">🎯 पात्रता स्थिति</span>
           <span class="jm-hl-val" id="jm-eligibility">Check</span>
         </div>
       </div>
@@ -3685,15 +3685,15 @@
       <!-- Downstream Career / Study Scope ("Iske Baad Kya?") -->
       <div class="jm-card-sub" id="jm-downstream-card" style="display:none;border-color:rgba(79,70,229,0.3);background:rgba(79,70,229,0.06);">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
-          <span class="jm-sub-label" style="color:var(--primary);font-weight:800;">🧭 इसके बाद क्या खुलेगा? (Downstream Career / Study Scope)</span>
-          <button type="button" class="btn-sec-action" style="min-width:auto;padding:2px 8px;font-size:10px;" onclick="openWhatIfFromJobModal()">Compare Paths →</button>
+          <span class="jm-sub-label" id="jm-lbl-downstream" style="color:var(--primary);font-weight:800;">🧭 इसके बाद क्या खुलेगा?</span>
+          <button type="button" id="jm-btn-compare-paths" class="btn-sec-action" style="min-width:auto;padding:2px 8px;font-size:10px;" onclick="openWhatIfFromJobModal()">तुलना करें →</button>
         </div>
         <span class="jm-sub-val" id="jm-downstream-text" style="font-size:12px;">--</span>
       </div>
 
       <!-- 5-Stage Application Lifecycle Stepper -->
       <div class="jm-section">
-        <h4 class="jm-section-title">📍 5-चरणीय भर्ती चक्र (Application Lifecycle)</h4>
+        <h4 class="jm-section-title" id="jm-sec-lifecycle">📍 5-चरणीय भर्ती चक्र</h4>
         <div class="lifecycle-stepper" id="jm-stepper" style="margin-top:2px;">
           <!-- Dynamically populated stages -->
         </div>
@@ -3701,14 +3701,14 @@
 
       <!-- Eligibility & Age Criteria -->
       <div class="jm-section">
-        <h4 class="jm-section-title">🎓 पात्रता एवं आयु सीमा (Eligibility Criteria)</h4>
+        <h4 class="jm-section-title" id="jm-sec-elig">🎓 पात्रता एवं आयु सीमा</h4>
         <div class="jm-grid-2">
           <div class="jm-card-sub">
-            <span class="jm-sub-label">📚 शैक्षणिक योग्यता (Qualification)</span>
+            <span class="jm-sub-label" id="jm-lbl-qual">📚 शैक्षणिक योग्यता</span>
             <span class="jm-sub-val" id="jm-qualification">Graduation</span>
           </div>
           <div class="jm-card-sub">
-            <span class="jm-sub-label">🎂 आयु सीमा एवं कट-ऑफ (Age Limit)</span>
+            <span class="jm-sub-label" id="jm-lbl-age">🎂 आयु सीमा एवं कट-ऑफ</span>
             <span class="jm-sub-val" id="jm-age-limit">18 - 36 Years</span>
           </div>
         </div>
@@ -3720,15 +3720,15 @@
 
       <!-- Important Dates & Application Fee -->
       <div class="jm-section">
-        <h4 class="jm-section-title">📅 महत्वपूर्ण तिथियाँ एवं परीक्षा शुल्क (Dates & Fees)</h4>
+        <h4 class="jm-section-title" id="jm-sec-dates">📅 महत्वपूर्ण तिथियाँ एवं शुल्क</h4>
         <div class="jm-grid-2">
           <div class="jm-card-sub">
-            <div class="jm-date-row"><span>आवेदन प्रारंभ (Start):</span> <strong id="jm-start-date">--</strong></div>
-            <div class="jm-date-row" style="margin-top:4px;"><span>अंतिम तिथि (Last Date):</span> <strong id="jm-last-date" style="color:var(--red-600);">--</strong></div>
-            <div class="jm-date-row" style="margin-top:4px;"><span>परीक्षा तिथि (Exam):</span> <strong id="jm-exam-date">See Notice</strong></div>
+            <div class="jm-date-row"><span id="jm-lbl-start-date">आवेदन प्रारंभ:</span> <strong id="jm-start-date">--</strong></div>
+            <div class="jm-date-row" style="margin-top:4px;"><span id="jm-lbl-last-date">अंतिम तिथि:</span> <strong id="jm-last-date" style="color:var(--red-600);">--</strong></div>
+            <div class="jm-date-row" style="margin-top:4px;"><span id="jm-lbl-exam-date">परीक्षा तिथि:</span> <strong id="jm-exam-date">--</strong></div>
           </div>
           <div class="jm-card-sub">
-            <span class="jm-sub-label">💳 आवेदन शुल्क (Application Fee)</span>
+            <span class="jm-sub-label" id="jm-lbl-fee">💳 आवेदन शुल्क</span>
             <span class="jm-sub-val" id="jm-fee" style="margin-top:4px;">--</span>
           </div>
         </div>
@@ -3737,7 +3737,7 @@
       <!-- Required Documents Checklist -->
       <div class="jm-section">
         <div style="display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;">
-          <h4 class="jm-section-title">📑 आवश्यक दस्तावेज़ (Vault Readiness)</h4>
+          <h4 class="jm-section-title" id="jm-sec-docs">📑 आवश्यक दस्तावेज़ (वॉल्ट स्थिति)</h4>
           <span id="jm-vault-summary-chip" class="vc-chip">Checking Vault...</span>
         </div>
         <div id="jm-vault-leadtime-alert" style="display:none;font-size:11px;padding:7px 10px;border-radius:var(--radius-md);background:rgba(245,158,11,0.12);border:1px solid rgba(245,158,11,0.35);color:var(--text-main);"></div>
@@ -3750,24 +3750,24 @@
       <div class="jm-actions-section">
         <div class="jm-actions-primary">
           <a class="btn-primary-action btn-apply" id="jm-btn-apply" href="#" target="_blank" rel="noopener">
-            🌐 <span>आधिकारिक पोर्टल पर आवेदन करें</span>
+            🌐 <span id="jm-txt-apply">आधिकारिक पोर्टल पर आवेदन करें</span>
           </a>
           <button class="btn-primary-action btn-studio" id="jm-btn-studio" onclick="handleJobModalStudio()">
-            📸 <span>फ़ोटो व हस्ताक्षर तैयार करें</span>
+            📸 <span id="jm-txt-studio">फ़ोटो व हस्ताक्षर तैयार करें</span>
           </button>
         </div>
         <div class="jm-actions-secondary">
           <button class="btn-sec-action" id="jm-btn-reminder" onclick="handleJobModalReminder()">
-            ⏰ <span>रिमाइंडर सेट करें</span>
+            ⏰ <span id="jm-txt-reminder">रिमाइंडर सेट करें</span>
           </button>
           <button class="btn-sec-action" id="jm-btn-share" onclick="handleJobModalShare()">
-            📲 <span>व्हाट्सएप पर शेयर करें</span>
+            📲 <span id="jm-txt-share">व्हाट्सएप पर शेयर करें</span>
           </button>
           <button class="btn-sec-action" id="jm-btn-pin" onclick="handleJobModalPin()">
             ⭐ <span id="jm-txt-pin">ट्रैक करें</span>
           </button>
           <button class="btn-sec-action" id="jm-btn-report" onclick="handleReportOutdatedInfo()">
-            🚩 <span>तारीख अपडेट रिपोर्ट</span>
+            🚩 <span id="jm-txt-report">तारीख अपडेट रिपोर्ट</span>
           </button>
         </div>
       </div>
@@ -3970,10 +3970,10 @@
     </div>
     <div style="display:flex;gap:8px;margin-top:8px;">
       <button type="button" class="btn-sec-action" onclick="triggerVaultEditPhotoUpload()" style="flex:1;">
-        📷 फ़ोटो जोड़ें / बदलें
+        <span id="ve-btn-photo-txt">📷 फ़ोटो जोड़ें / बदलें</span>
       </button>
       <button type="button" class="modal-save-btn" onclick="saveVaultEdit()" style="flex:1;margin-top:0;">
-        ✓ सहेजें व सत्यापित करें
+        <span id="ve-btn-save-txt">✓ सहेजें व सत्यापित करें</span>
       </button>
     </div>
   </div>
@@ -3984,7 +3984,7 @@
   <div class="modal-sheet whatif-modal-sheet" onclick="event.stopPropagation()">
     <div class="job-modal-header">
       <div class="job-modal-header-info">
-        <span class="vc-chip vac-stage">🧭 Decision Compass</span>
+        <span class="vc-chip vac-stage" id="wi-chip-badge">🧭 निर्णय कम्पास</span>
         <h2 class="job-modal-title" id="wi-modal-title">"What-If" करियर एवं स्ट्रीम सिमुलेटर</h2>
         <div class="job-modal-org" id="wi-modal-sub">अपनी वर्तमान कक्षा चुनें और आगे खुलने वाले सरकारी, तकनीकी व छात्रवृत्ति मार्गों की तुलना करें</div>
       </div>
@@ -3992,10 +3992,10 @@
     </div>
     <div class="job-modal-body">
       <div class="practice-cat-tabs" id="whatif-pivot-tabs" style="margin-bottom:4px;">
-        <button class="p-cat-btn active" data-pivot="after_5_8" onclick="renderWhatIfTracks('after_5_8', this)">🏫 कक्षा 5–8 के बाद</button>
-        <button class="p-cat-btn" data-pivot="after_10" onclick="renderWhatIfTracks('after_10', this)">📘 10वीं के बाद (ITI/Poly/12th)</button>
-        <button class="p-cat-btn" data-pivot="after_12" onclick="renderWhatIfTracks('after_12', this)">🎯 12वीं के बाद (B.Tech/Grad/NDA)</button>
-        <button class="p-cat-btn" data-pivot="after_btech" onclick="renderWhatIfTracks('after_btech', this)">💻 B.Tech / स्नातक के बाद (CSE & Govt)</button>
+        <button class="p-cat-btn active" id="wi-tab-58" data-pivot="after_5_8" onclick="renderWhatIfTracks('after_5_8', this)">🏫 कक्षा 5–8 के बाद</button>
+        <button class="p-cat-btn" id="wi-tab-10" data-pivot="after_10" onclick="renderWhatIfTracks('after_10', this)">📘 10वीं के बाद (ITI/Poly/12th)</button>
+        <button class="p-cat-btn" id="wi-tab-12" data-pivot="after_12" onclick="renderWhatIfTracks('after_12', this)">🎯 12वीं के बाद (B.Tech/Grad/NDA)</button>
+        <button class="p-cat-btn" id="wi-tab-btech" data-pivot="after_btech" onclick="renderWhatIfTracks('after_btech', this)">💻 B.Tech / स्नातक के बाद (CSE & Govt)</button>
       </div>
       <div class="whatif-grid" id="whatif-tracks-grid">
         <!-- Dynamically populated comparison cards -->
@@ -4219,9 +4219,13 @@ const I18N = {
     toastTracked: "भर्ती ट्रैक सूची में जोड़ी गई!",
     toastUntracked: "भर्ती ट्रैकिंग से हटा दी गई",
     toastRefreshed: "भर्तियाँ सफलतापूर्वक ताज़ा की गईं!",
-    viewMoreBtn: "और नौकरियाँ देखें (View More)",
+    viewMoreBtn: "और अवसर देखें",
     moreRemaining: "शेष",
     noJobsMatching: "इस श्रेणी या राज्य में अभी कोई भर्ती नहीं मिली।",
+    badgeToday: "आज अंतिम दिन!",
+    emptyFilteredHeading: "कोई अवसर या भर्ती नहीं मिली",
+    emptyFilteredDesc: "कृपया स्टेज फ़िल्टर, राज्य या खोज शब्द बदलकर देखें।",
+    btnClearFilters: "सभी फ़िल्टर रीसेट करें",
 
     kebabProfile: "मेरी प्रोफ़ाइल",
     kebabSettings: "सेटिंग्स",
@@ -4291,7 +4295,7 @@ const I18N = {
     mPortalsTitle: "सत्यापित सरकारी पोर्टल",
     mHelpTitle: "सहायता व दस्तावेज़ तैयारी गाइड",
     mAboutTitle: "रोज़गार के बारे में",
-    mAboutDesc: "<strong>Rozgar (रोज़गार)</strong> भारत के सरकारी नौकरी अभ्यर्थियों के लिए समर्पित एक स्वतंत्र ऑन-डिवाइस पात्रता ट्रैकर एवं फॉर्म प्रिपरेशन टूल है।",
+    mAboutDesc: "<strong>रोज़गार</strong> भारत के सरकारी नौकरी अभ्यर्थियों एवं छात्रों के लिए समर्पित एक स्वतंत्र ऑन-डिवाइस पात्रता ट्रैकर व फॉर्म तैयारी टूल है।",
     mAboutDpdp: "<strong>100% ऑन-डिवाइस गोपनीयता:</strong> आपका कोई भी प्रमाणपत्र, फोटो या व्यक्तिगत डेटा किसी भी सर्वर पर अपलोड नहीं होता। यह केवल आपके फोन के ब्राउज़र में ही प्रोसेस होता है।",
 
     mPostTitle: "नया सवाल या अपडेट साझा करें",
@@ -4301,14 +4305,14 @@ const I18N = {
     mPostSubmit: "चर्चा में पोस्ट करें",
 
     // Studio Additional Controls
-    bgPickerTitle: "बैकग्राउंड रंग बदलें (Background Color)",
-    bgOptWhite: "सफ़ेद (Pure White)",
-    bgOptBlue: "हल्का नीला (RRB Blue)",
-    bgOptGrey: "स्लेटी (Grey)",
-    bgOptOrig: "मूल (Original)",
-    sizeCompressorTitle: "फ़ाइल साइज़ सीमा (Target Size Boundary)",
+    bgPickerTitle: "बैकग्राउंड रंग बदलें",
+    bgOptWhite: "सफ़ेद",
+    bgOptBlue: "हल्का नीला (RRB मानक)",
+    bgOptGrey: "स्लेटी",
+    bgOptOrig: "मूल रूप",
+    sizeCompressorTitle: "फ़ाइल साइज़ सीमा",
     sizeChipStd: "20–50 KB (मानक)",
-    sizeChipSig: "10–20 KB (हस्ताक्षर/LTI)",
+    sizeChipSig: "10–20 KB (हस्ताक्षर/अँगूठा)",
     sizeChipDoc: "50–100 KB (दस्तावेज़)",
     sizeChipCustom: "कस्टम सीमा ✎",
     sizeLblMin: "न्यूनतम (KB)",
@@ -4318,10 +4322,10 @@ const I18N = {
     stepLoading: "1/4 फ़ोटो लोड हो रही है...",
     stepCrop: "2/4 सरकारी आयाम में क्रॉप हो रहा है...",
     stepBg: "बैकग्राउंड रंग बदला जा रहा है...",
-    stepDop: "Name & Date of Photo (DOP) पट्टी लगाई जा रही है...",
+    stepDop: "नाम व फ़ोटो की तारीख पट्टी लगाई जा रही है...",
     stepSig: "कागज़ का बैकग्राउंड सफ़ेद व स्याही गाढ़ी की जा रही है...",
-    stepThumb: "अँगूठे की रेखाएँ (Ridges) व स्टैम्प कंट्रास्ट स्पष्ट किया जा रहा है...",
-    stepIter: "फ़ाइल साइज़ संपीड़न (Iterative Compression)...",
+    stepThumb: "अँगूठे की रेखाएँ व स्टैम्प स्पष्ट किया जा रहा है...",
+    stepIter: "फ़ाइल साइज़ संपीड़न जारी है...",
     stepCycle: "चक्र {iter}: साइज़ {size} KB",
     stepDone: "पूर्ण!",
 
@@ -4349,7 +4353,7 @@ const I18N = {
     confirmDeleteDoc: "क्या आप इस दस्तावेज़ को हटाना चाहते हैं?",
     confirmClearAllData: "क्या आप सच में ऐप का सारा डेटा (प्रोफ़ाइल, वॉल्ट, कस्टम डॉक) साफ़ करना चाहते हैं?",
     toastEnterDocNumber: "कृपया दस्तावेज़ या ID नंबर दर्ज करें",
-    customDocsHeading: "कस्टम दस्तावेज़ (Custom Added)",
+    customDocsHeading: "कस्टम दस्तावेज़ (उपयोगकर्ता द्वारा जोड़े गए)",
     btnCopy: "कॉपी",
     btnViewPhoto: "📄 फ़ोटो देखें",
     btnChangePhoto: "🔄 बदलें",
@@ -4363,17 +4367,17 @@ const I18N = {
     docDetailsLbl: "विवरण",
 
     // Practice & Quiz Keys
-    practiceTitle: "डेली क्विज़ व पिछले वर्षों के प्रश्न (PYQs)",
-    practiceSub: "BSSC, Railway, SSC GD व BPSC के महत्वपूर्ण प्रश्न अभ्यास",
+    practiceTitle: "परीक्षा अनुसार मॉक टेस्ट व प्रश्न बैंक",
+    practiceSub: "रेलवे, BPSC, UPSC, SSC CGL/CHSL व GD के विषयवार परीक्षा सेट अभ्यास",
     btnNextQuestion: "अगला प्रश्न →",
     btnResetQuiz: "🔄 रीसेट",
-    quizScoreBadge: "स्कोर: {score}/{total}",
+    quizScoreBadge: "अंक: {score}/{total}",
     quizQuestionLoading: "प्रश्न लोड हो रहा है...",
-    quizExplainTitle: "💡 व्याख्या (Explanation):",
+    quizExplainTitle: "💡 स्पष्टीकरण:",
     toastQuizReset: "क्विज़ रीसेट हो गया!",
 
     // Community Keys
-    communityTitle: "छात्र संवाद व चर्चा (Community)",
+    communityTitle: "छात्र संवाद व चर्चा",
     communitySub: "सवाल पूछें, कट-ऑफ चर्चा करें व परीक्षा अपडेट साझा करें",
     btnAskQuestion: "✍️ सवाल पूछें",
     emptyCommunity: "कोई चर्चा उपलब्ध नहीं है। पहला प्रश्न पूछें!",
@@ -4392,7 +4396,100 @@ const I18N = {
     placeholderCdName: "उदा. निवास / एनसीसी प्रमाण पत्र",
     placeholderPostTitle: "उदा. RRB NTPC में NCL सर्टिफिकेट की तिथि क्या होगी?",
     placeholderPostDesc: "अपना सवाल या परीक्षा अपडेट विस्तार से लिखें...",
-    placeholderDopName: "राहुल कुमार"
+    placeholderDopName: "राहुल कुमार",
+    placeholderDopDate: "तारीख (DD/MM/YYYY)",
+    placeholderCdTitle: "दस्तावेज़ का नाम दर्ज करें",
+    cdPhotoSaved: "✅ फ़ोटो सहेज ली गई है",
+    mProfStream: "संकाय / ब्रांच",
+    mProfIncome: "वार्षिक पारिवारिक आय",
+
+    // Sync, Filter & Footer Keys
+    syncLastUpdated: "अंतिम अपडेट:",
+    syncLive: "लाइव सिंक",
+    syncOffline: "ऑफ़लाइन मोड",
+    syncSyncing: "सिंक हो रहा है...",
+    syncSourceLbl: "स्रोत:",
+    syncSourceVal: "6 लाइव सरकारी पोर्टल (हर 6 घंटे में स्वतः सिंक)",
+    syncToday: "आज",
+    syncOpportunities: "अवसर व भर्तियाँ",
+    searchPlaceholder: "नवोदय, छात्रवृत्ति, GATE, ISRO, SSC, Railway खोजें...",
+    feedLoadMoreTpl: "और अवसर देखें (+{n}) · {rem} शेष",
+    feedShowingAll: "{c} / {t} अवसर दिखाए जा रहे हैं",
+    lblScopeCentral: "केंद्रीय",
+    lblScopeState: "राज्य",
+    btnDetails: "विवरण देखें",
+
+    // Practice Tabs & Scorecard
+    pCatAll: "🌐 सभी सेट्स",
+    pCatRailway: "🚆 रेलवे (NTPC/Group D/ALP)",
+    pCatBpsc: "🏛️ BPSC (CCE/शिक्षक)",
+    pCatUpsc: "🇮🇳 UPSC सिविल सेवा",
+    pCatSscCgl: "📋 SSC CGL / CHSL",
+    pCatSchool: "🏫 नवोदय / सैनिक (कक्षा 6–9)",
+    pCatTechCse: "💻 B.Tech CSE / GATE / ISRO",
+    pCatSscGd: "👮 SSC GD / पुलिस",
+    qmBtnNext: "अगला प्रश्न →",
+    qmBtnScorecard: "परिणाम देखें 🏆",
+    qmBtnQuit: "छोड़ें",
+    scLblScore: "अंक",
+    scLblTotalQ: "कुल प्रश्न",
+    scLblCorrectQ: "सही उत्तर",
+    scLblAccuracy: "सटीकता",
+    scBtnRetake: "पुनः टेस्ट दें",
+    scBtnBack: "अन्य सेट चुनें",
+    scEvalHigh: "🌟 शानदार तैयारी — परीक्षा हेतु तैयार!",
+    scEvalMid: "👍 अच्छा प्रयास — थोड़े और अभ्यास की आवश्यकता",
+    scEvalLow: "📖 सुधार आवश्यक — महत्वपूर्ण विषयों का पुनः अभ्यास करें",
+    psetMinUnit: "मिनट",
+    psetQUnit: "प्रश्न",
+    psetStartBtn: "शुरू करें →",
+    qmCorrectWord: "सही उत्तर!",
+    qmWrongWord: "गलत उत्तर!",
+    qmCorrectOptLbl: "सही विकल्प:",
+    qmExplainLbl: "💡 स्पष्टीकरण:",
+
+    // Doc Viewer & Vault Edit Modal
+    docViewerNoImg: "📷 कोई फ़ोटो अपलोड नहीं है। नीचे दिए बटन से नया फ़ोटो जोड़ें।",
+    docViewerUpload: "📤 नया फ़ोटो अपलोड करें",
+    docViewerDelete: "🗑️ हटाएं",
+    veModalTitle: "दस्तावेज़ विवरण अपडेट करें",
+    veBtnPhoto: "📷 फ़ोटो जोड़ें / बदलें",
+    veBtnSave: "✓ सहेजें व सत्यापित करें",
+
+    // Job Details Modal
+    jmVacancies: "👥 कुल पद",
+    jmStatus: "⏳ आवेदन स्थिति",
+    jmElig: "🎯 पात्रता स्थिति",
+    jmDownstream: "🧭 इसके बाद क्या खुलेगा?",
+    jmComparePaths: "तुलना करें →",
+    jmSecLifecycle: "📍 5-चरणीय भर्ती चक्र",
+    jmSecElig: "🎓 पात्रता एवं आयु सीमा",
+    jmLblQual: "📚 शैक्षणिक योग्यता",
+    jmLblAge: "🎂 आयु सीमा एवं कट-ऑफ",
+    jmSecDates: "📅 महत्वपूर्ण तिथियाँ एवं शुल्क",
+    jmLblStart: "आवेदन प्रारंभ:",
+    jmLblLast: "अंतिम तिथि:",
+    jmLblExam: "परीक्षा तिथि:",
+    jmLblFee: "💳 आवेदन शुल्क",
+    jmSecDocs: "📑 आवश्यक दस्तावेज़ (वॉल्ट स्थिति)",
+    jmBtnApply: "आधिकारिक पोर्टल पर आवेदन करें",
+    jmBtnStudio: "फ़ोटो व हस्ताक्षर तैयार करें",
+    jmBtnReminder: "रिमाइंडर सेट करें",
+    jmBtnShare: "व्हाट्सएप पर शेयर करें",
+    jmBtnReport: "तारीख अपडेट रिपोर्ट",
+    jmVerifiedPrefix: "✓ सत्यापित:",
+    jmSeeNotice: "आधिकारिक सूचना देखें",
+    jmParentSummaryLbl: "अभिभावक गाइड:",
+
+    // What-If & Help Modals
+    wiChipBadge: "🧭 निर्णय कम्पास",
+    wiModalTitle: "\"What-If\" करियर एवं स्ट्रीम सिमुलेटर",
+    wiModalSub: "अपनी वर्तमान कक्षा चुनें और आगे खुलने वाले सरकारी, तकनीकी व छात्रवृत्ति मार्गों की तुलना करें",
+    wiTab58: "🏫 कक्षा 5–8 के बाद",
+    wiTab10: "📘 10वीं के बाद (ITI/पॉलिटेक्निक/12वीं)",
+    wiTab12: "🎯 12वीं के बाद (B.Tech/स्नातक/NDA)",
+    wiTabBtech: "💻 B.Tech / स्नातक के बाद",
+    helpModalBody: `<div style="padding:12px;border-radius:var(--radius-md);background:rgba(16,185,129,0.06);border:1px solid rgba(16,185,129,0.2);"><strong>🛡️ साइबर कैफ़े में डेटा चोरी से कैसे बचें?</strong><p style="margin-top:4px;color:var(--text-muted);">कैफ़े के कंप्यूटर में कभी अपना आधार या सर्टिफिकेट सेव न छोड़ें। रोज़गार ऐप से सीधे अपने फोन में फोटो 20–50 KB बनाकर पेनड्राइव या ईमेल से अपलोड करें।</p></div><div style="padding:12px;border-radius:var(--radius-md);background:rgba(59,130,246,0.06);border:1px solid rgba(59,130,246,0.2);"><strong>📸 फॉर्म रिजेक्शन के 3 मुख्य कारण:</strong><p style="margin-top:4px;color:var(--text-muted);">1. फोटो 3 महीने से पुरानी होना या बिना तारीख होना।<br>2. हस्ताक्षर का बैकग्राउंड सफेद न होना।<br>3. फाइल साइज 20 KB से कम या 50 KB से अधिक होना।</p></div>`
   },
 
   en: {
@@ -4495,9 +4592,13 @@ const I18N = {
     toastTracked: "Exam added to your tracked list!",
     toastUntracked: "Exam removed from tracked list",
     toastRefreshed: "Vacancies refreshed successfully!",
-    viewMoreBtn: "View More Vacancies",
+    viewMoreBtn: "View More Opportunities",
     moreRemaining: "Remaining",
     noJobsMatching: "No recruitments found in this category or state.",
+    badgeToday: "Closes Today!",
+    emptyFilteredHeading: "No matching opportunities found",
+    emptyFilteredDesc: "Try changing your stage filter, state selection, or search keywords.",
+    btnClearFilters: "Reset All Filters",
 
     kebabProfile: "My Profile",
     kebabSettings: "Settings",
@@ -4668,7 +4769,100 @@ const I18N = {
     placeholderCdName: "e.g. Domicile / NCC Certificate",
     placeholderPostTitle: "e.g. RRB NTPC OBC-NCL certificate cutoff date?",
     placeholderPostDesc: "Describe your question or exam update in detail...",
-    placeholderDopName: "RAHUL KUMAR"
+    placeholderDopName: "RAHUL KUMAR",
+    placeholderDopDate: "Date (DD/MM/YYYY)",
+    placeholderCdTitle: "Enter document name",
+    cdPhotoSaved: "✅ Photo saved",
+    mProfStream: "Stream / Branch",
+    mProfIncome: "Annual Family Income",
+
+    // Sync, Filter & Footer Keys
+    syncLastUpdated: "Last Updated:",
+    syncLive: "Live Synced",
+    syncOffline: "Offline Mode",
+    syncSyncing: "Syncing...",
+    syncSourceLbl: "Source:",
+    syncSourceVal: "6 Live Govt Portals (Auto-synced every 6 hrs)",
+    syncToday: "Today",
+    syncOpportunities: "Opportunities",
+    searchPlaceholder: "Search Navodaya, Scholarships, GATE, ISRO, SSC, Railway...",
+    feedLoadMoreTpl: "View More Opportunities (+{n}) · {rem} remaining",
+    feedShowingAll: "Showing {c} / {t} opportunities",
+    lblScopeCentral: "Central",
+    lblScopeState: "State",
+    btnDetails: "Details",
+
+    // Practice Tabs & Scorecard
+    pCatAll: "🌐 All Sets",
+    pCatRailway: "🚆 Railway (NTPC/Group D/ALP)",
+    pCatBpsc: "🏛️ BPSC (CCE/Teacher)",
+    pCatUpsc: "🇮🇳 UPSC Civil Services",
+    pCatSscCgl: "📋 SSC CGL / CHSL",
+    pCatSchool: "🏫 Navodaya / Sainik (Cl 6–9)",
+    pCatTechCse: "💻 B.Tech CSE / GATE / ISRO",
+    pCatSscGd: "👮 SSC GD / Police",
+    qmBtnNext: "Next Question →",
+    qmBtnScorecard: "View Scorecard 🏆",
+    qmBtnQuit: "Quit",
+    scLblScore: "SCORE",
+    scLblTotalQ: "Total Questions",
+    scLblCorrectQ: "Correct",
+    scLblAccuracy: "Accuracy",
+    scBtnRetake: "Retake Set",
+    scBtnBack: "Back to All Sets",
+    scEvalHigh: "🌟 Exam Ready! Excellent Preparation",
+    scEvalMid: "👍 Good Effort! Practice a bit more",
+    scEvalLow: "📖 Needs Improvement — Revise key topics & retry",
+    psetMinUnit: "mins",
+    psetQUnit: "Questions",
+    psetStartBtn: "Start Test →",
+    qmCorrectWord: "Correct Answer!",
+    qmWrongWord: "Incorrect Answer!",
+    qmCorrectOptLbl: "Correct Option:",
+    qmExplainLbl: "💡 Explanation:",
+
+    // Doc Viewer & Vault Edit Modal
+    docViewerNoImg: "📷 No photo uploaded yet. Tap below to attach a scan or photo.",
+    docViewerUpload: "📤 Upload New Photo",
+    docViewerDelete: "🗑️ Remove",
+    veModalTitle: "Update Document Details",
+    veBtnPhoto: "📷 Add / Change Photo",
+    veBtnSave: "✓ Save & Mark Verified",
+
+    // Job Details Modal
+    jmVacancies: "👥 Vacancies",
+    jmStatus: "⏳ Status",
+    jmElig: "🎯 Eligibility",
+    jmDownstream: "🧭 Downstream Career / Study Scope",
+    jmComparePaths: "Compare Paths →",
+    jmSecLifecycle: "📍 5-Stage Application Lifecycle",
+    jmSecElig: "🎓 Eligibility Criteria",
+    jmLblQual: "📚 Educational Qualification",
+    jmLblAge: "🎂 Age Limit & Cut-off",
+    jmSecDates: "📅 Important Dates & Fees",
+    jmLblStart: "Start Date:",
+    jmLblLast: "Last Date:",
+    jmLblExam: "Exam Date:",
+    jmLblFee: "💳 Application Fee",
+    jmSecDocs: "📑 Required Documents (Vault Readiness)",
+    jmBtnApply: "Apply on Official Portal",
+    jmBtnStudio: "Prepare Photo & Signature",
+    jmBtnReminder: "Set Reminder",
+    jmBtnShare: "Share on WhatsApp",
+    jmBtnReport: "Report Outdated Info",
+    jmVerifiedPrefix: "✓ Verified:",
+    jmSeeNotice: "See Official Notice",
+    jmParentSummaryLbl: "Parent Summary:",
+
+    // What-If & Help Modals
+    wiChipBadge: "🧭 Decision Compass",
+    wiModalTitle: "\"What-If\" Career & Stream Simulator",
+    wiModalSub: "Select your current stage to compare upcoming Government, Core Tech, and Scholarship tracks",
+    wiTab58: "🏫 After Class 5–8",
+    wiTab10: "📘 After 10th (ITI/Poly/12th)",
+    wiTab12: "🎯 After 12th (B.Tech/Grad/NDA)",
+    wiTabBtech: "💻 After B.Tech / Graduation",
+    helpModalBody: `<div style="padding:12px;border-radius:var(--radius-md);background:rgba(16,185,129,0.06);border:1px solid rgba(16,185,129,0.2);"><strong>🛡️ How to stay safe at Cyber Cafes?</strong><p style="margin-top:4px;color:var(--text-muted);">Never leave your Aadhaar or certificates saved on public cafe PCs. Use Rozgar locally on your phone to resize photos to 20–50 KB before uploading.</p></div><div style="padding:12px;border-radius:var(--radius-md);background:rgba(59,130,246,0.06);border:1px solid rgba(59,130,246,0.2);"><strong>📸 Top 3 Reasons Forms Get Rejected:</strong><p style="margin-top:4px;color:var(--text-muted);">1. Uploading a photo older than 3 months or missing Date of Photo.<br>2. Dark or shadowed background behind the signature.<br>3. File size outside the strict 20–50 KB limit.</p></div>`
   },
 
   hinglish: {
@@ -4771,9 +4965,13 @@ const I18N = {
     toastTracked: "Job tracked list mein add ho gayi!",
     toastUntracked: "Job tracked list se hata di gayi",
     toastRefreshed: "Jobs refresh ho gayi!",
-    viewMoreBtn: "Aur Jobs Dekhein (View More)",
+    viewMoreBtn: "Aur Opportunities Dekhein",
     moreRemaining: "Bache hain",
     noJobsMatching: "Is category ya state mein abhi koi vacancy nahi mili.",
+    badgeToday: "Aaj Last Date!",
+    emptyFilteredHeading: "Koi matching opportunity nahi mili",
+    emptyFilteredDesc: "Kripya stage filter, state ya search keywords badal kar dekhein.",
+    btnClearFilters: "Sabhi Filters Reset Karein",
 
     kebabProfile: "Meri Profile",
     kebabSettings: "Settings",
@@ -4944,7 +5142,100 @@ const I18N = {
     placeholderCdName: "jaise Domicile / NCC Certificate",
     placeholderPostTitle: "jaise RRB NTPC mein NCL certificate date?",
     placeholderPostDesc: "Apna sawal ya exam update detail mein likhein...",
-    placeholderDopName: "RAHUL KUMAR"
+    placeholderDopName: "RAHUL KUMAR",
+    placeholderDopDate: "Date (DD/MM/YYYY)",
+    placeholderCdTitle: "Document ka naam likhein",
+    cdPhotoSaved: "✅ Photo save ho gayi hai",
+    mProfStream: "Stream / Branch",
+    mProfIncome: "Annual Family Income",
+
+    // Sync, Filter & Footer Keys
+    syncLastUpdated: "Aakhiri Update:",
+    syncLive: "Live Synced",
+    syncOffline: "Offline Mode",
+    syncSyncing: "Syncing...",
+    syncSourceLbl: "Source:",
+    syncSourceVal: "6 Live Govt Portals (Har 6 ghante auto-sync)",
+    syncToday: "Aaj",
+    syncOpportunities: "Opportunities",
+    searchPlaceholder: "Navodaya, Scholarship, GATE, ISRO, SSC, Railway khojein...",
+    feedLoadMoreTpl: "Aur Opportunities Dekhein (+{n}) · {rem} baki",
+    feedShowingAll: "{c} / {t} opportunities dikh rahi hain",
+    lblScopeCentral: "Central",
+    lblScopeState: "State",
+    btnDetails: "Details",
+
+    // Practice Tabs & Scorecard
+    pCatAll: "🌐 Sabhi Sets",
+    pCatRailway: "🚆 Railway (NTPC/Group D/ALP)",
+    pCatBpsc: "🏛️ BPSC (CCE/Teacher)",
+    pCatUpsc: "🇮🇳 UPSC Civil Services",
+    pCatSscCgl: "📋 SSC CGL / CHSL",
+    pCatSchool: "🏫 Navodaya / Sainik (Cl 6–9)",
+    pCatTechCse: "💻 B.Tech CSE / GATE / ISRO",
+    pCatSscGd: "👮 SSC GD / Police",
+    qmBtnNext: "Agla Sawal →",
+    qmBtnScorecard: "Scorecard Dekhein 🏆",
+    qmBtnQuit: "Chhodein",
+    scLblScore: "SCORE",
+    scLblTotalQ: "Total Sawal",
+    scLblCorrectQ: "Sahi Jawab",
+    scLblAccuracy: "Accuracy",
+    scBtnRetake: "Dobara Test Dein",
+    scBtnBack: "Sabhi Sets Dekhein",
+    scEvalHigh: "🌟 Shandaar Taiyari — Exam Ready!",
+    scEvalMid: "👍 Accha Prayas — Thoda aur practice karein",
+    scEvalLow: "📖 Aur Practice Zaroori — Revise karke dobara try karein",
+    psetMinUnit: "min",
+    psetQUnit: "Sawal",
+    psetStartBtn: "Shuru Karein →",
+    qmCorrectWord: "Sahi Jawab!",
+    qmWrongWord: "Galat Jawab!",
+    qmCorrectOptLbl: "Sahi Option:",
+    qmExplainLbl: "💡 Explanation:",
+
+    // Doc Viewer & Vault Edit Modal
+    docViewerNoImg: "📷 Abhi koi photo upload nahi hai. Neeche button se naya photo add karein.",
+    docViewerUpload: "📤 Naya Photo Upload Karein",
+    docViewerDelete: "🗑️ Hatayein",
+    veModalTitle: "Document Details Update Karein",
+    veBtnPhoto: "📷 Photo Jodein / Badlein",
+    veBtnSave: "✓ Save & Verify Karein",
+
+    // Job Details Modal
+    jmVacancies: "👥 Kul Pad",
+    jmStatus: "⏳ Application Status",
+    jmElig: "🎯 Eligibility",
+    jmDownstream: "🧭 Iske baad kya khulega?",
+    jmComparePaths: "Compare Paths →",
+    jmSecLifecycle: "📍 5-Stage Recruitment Lifecycle",
+    jmSecElig: "🎓 Eligibility & Age Limit",
+    jmLblQual: "📚 Educational Qualification",
+    jmLblAge: "🎂 Age Limit & Cut-off",
+    jmSecDates: "📅 Important Dates & Fees",
+    jmLblStart: "Form Start:",
+    jmLblLast: "Last Date:",
+    jmLblExam: "Exam Date:",
+    jmLblFee: "💳 Application Fee",
+    jmSecDocs: "📑 Required Documents (Vault Check)",
+    jmBtnApply: "Official Portal par Apply Karein",
+    jmBtnStudio: "Photo & Sign Ready Karein",
+    jmBtnReminder: "Reminder Set Karein",
+    jmBtnShare: "WhatsApp par Share Karein",
+    jmBtnReport: "Update Report Karein",
+    jmVerifiedPrefix: "✓ Verified:",
+    jmSeeNotice: "Official Notice Dekhein",
+    jmParentSummaryLbl: "Parent Guide:",
+
+    // What-If & Help Modals
+    wiChipBadge: "🧭 Decision Compass",
+    wiModalTitle: "\"What-If\" Career & Stream Simulator",
+    wiModalSub: "Apna current stage chunein aur aage ke Govt, Tech & Scholarship paths compare karein",
+    wiTab58: "🏫 Class 5–8 ke Baad",
+    wiTab10: "📘 10th ke Baad (ITI/Poly/12th)",
+    wiTab12: "🎯 12th ke Baad (B.Tech/Grad/NDA)",
+    wiTabBtech: "💻 B.Tech / Graduation ke Baad",
+    helpModalBody: `<div style="padding:12px;border-radius:var(--radius-md);background:rgba(16,185,129,0.06);border:1px solid rgba(16,185,129,0.2);"><strong>🛡️ Cyber Cafe mein Data Theft se kaise bachein?</strong><p style="margin-top:4px;color:var(--text-muted);">Cafe PC par kabhi apna Aadhaar ya certificate save na chhodein. Rozgar app se phone par hi 20–50 KB photo banakar upload karein.</p></div><div style="padding:12px;border-radius:var(--radius-md);background:rgba(59,130,246,0.06);border:1px solid rgba(59,130,246,0.2);"><strong>📸 Form Reject hone ke 3 Main Reasons:</strong><p style="margin-top:4px;color:var(--text-muted);">1. 3 mahine se purani photo ya bina DOP tarikh.<br>2. Signature ka background white na hona.<br>3. File size 20–50 KB boundary se bahar hona.</p></div>`
   }
 };
 
@@ -5024,21 +5315,31 @@ function getQualLocalized(q) {
     '10TH': '10th Pass', '12TH': '12th Pass', DIPLOMA_ITI: 'ITI / Diploma',
     GRADUATE: 'Graduate / B.Tech', PG: 'Post Graduate'
   };
-  return (currentLang === 'hi' ? mapHi[q] : mapEn[q]) || q || '12th Pass';
+  const table = currentLang === 'hi' ? mapHi : mapEn;
+  return table[q] || q || (currentLang === 'hi' ? '12वीं पास' : '12th Pass');
 }
 
 function getStateShort(st) {
-  if (!st || st === 'ALL') return currentLang === 'hi' ? 'अखिल भारतीय' : 'All-India';
-  if (st === 'BIHAR') return currentLang === 'hi' ? 'बिहार' : 'Bihar';
-  if (st === 'UP') return currentLang === 'hi' ? 'उत्तर प्रदेश' : 'UP';
-  if (st === 'JHARKHAND') return currentLang === 'hi' ? 'झारखंड' : 'Jharkhand';
-  if (st === 'MP') return currentLang === 'hi' ? 'मध्य प्रदेश' : 'MP';
-  if (st === 'RAJASTHAN') return currentLang === 'hi' ? 'राजस्थान' : 'Rajasthan';
-  if (st === 'DELHI') return currentLang === 'hi' ? 'दिल्ली' : 'Delhi';
-  if (st === 'HARYANA') return currentLang === 'hi' ? 'हरियाणा' : 'Haryana';
-  if (st === 'ODISHA') return currentLang === 'hi' ? 'ओडिशा' : 'Odisha';
-  if (st === 'WEST_BENGAL') return currentLang === 'hi' ? 'पश्चिम बंगाल' : 'West Bengal';
-  return st;
+  const hiMap = {
+    ALL: 'अखिल भारतीय', Central: 'केंद्रीय', CENTRAL: 'केंद्रीय', 'All-India': 'अखिल भारतीय',
+    BIHAR: 'बिहार', Bihar: 'बिहार', UP: 'उत्तर प्रदेश', 'Uttar Pradesh': 'उत्तर प्रदेश',
+    JHARKHAND: 'झारखंड', Jharkhand: 'झारखंड', MP: 'मध्य प्रदेश', 'Madhya Pradesh': 'मध्य प्रदेश',
+    RAJASTHAN: 'राजस्थान', Rajasthan: 'राजस्थान', DELHI: 'दिल्ली', Delhi: 'दिल्ली',
+    HARYANA: 'हरियाणा', Haryana: 'हरियाणा', ODISHA: 'ओडिशा', Odisha: 'ओडिशा',
+    WEST_BENGAL: 'पश्चिम बंगाल', 'West Bengal': 'पश्चिम बंगाल',
+    OTHER: 'अन्य राज्य', State: 'राज्य'
+  };
+  const enMap = {
+    ALL: 'All-India', Central: 'Central', CENTRAL: 'Central', 'All-India': 'All-India',
+    BIHAR: 'Bihar', Bihar: 'Bihar', UP: 'UP', 'Uttar Pradesh': 'Uttar Pradesh',
+    JHARKHAND: 'Jharkhand', Jharkhand: 'Jharkhand', MP: 'MP', 'Madhya Pradesh': 'Madhya Pradesh',
+    RAJASTHAN: 'Rajasthan', Rajasthan: 'Rajasthan', DELHI: 'Delhi', Delhi: 'Delhi',
+    HARYANA: 'Haryana', Haryana: 'Haryana', ODISHA: 'Odisha', Odisha: 'Odisha',
+    WEST_BENGAL: 'West Bengal', 'West Bengal': 'West Bengal',
+    OTHER: 'Other State', State: 'State'
+  };
+  if (!st) return currentLang === 'hi' ? 'अखिल भारतीय' : 'All-India';
+  return (currentLang === 'hi' ? hiMap[st] : enMap[st]) || st;
 }
 
 function getCurrentFinancialYear() {
@@ -5519,55 +5820,112 @@ function applyLanguage(lang) {
   const rBtn = document.getElementById('txt-refresh-feed');
   if (rBtn) rBtn.textContent = d.refreshFeedBtn;
   const lblLastSync = document.getElementById('txt-lbl-last-synced');
-  if (lblLastSync) lblLastSync.textContent = currentLang === 'en' ? 'Last Updated:' : (currentLang === 'hi' ? 'अंतिम अपडेट:' : 'Aakhiri Update:');
+  if (lblLastSync) lblLastSync.textContent = d.syncLastUpdated || 'Last Updated:';
   const syncStatEl = document.getElementById('txt-live-sync-status');
-  if (syncStatEl) syncStatEl.textContent = currentLang === 'en' ? 'Live Synced' : (currentLang === 'hi' ? 'लाइव सिंक' : 'Live Synced');
+  if (syncStatEl) syncStatEl.textContent = navigator.onLine ? (d.syncLive || 'Live Synced') : (d.syncOffline || 'Offline Mode');
   const lblSrc = document.getElementById('txt-lbl-source');
-  if (lblSrc) lblSrc.textContent = currentLang === 'en' ? 'Source:' : (currentLang === 'hi' ? 'स्रोत:' : 'Source:');
+  if (lblSrc) lblSrc.textContent = d.syncSourceLbl || 'Source:';
   const valSrc = document.getElementById('txt-val-source');
-  if (valSrc) valSrc.textContent = currentLang === 'en' ? '6 Live Job Portals (Auto-synced every 6 hrs)' : (currentLang === 'hi' ? '6 लाइव जॉब पोर्टल (हर 6 घंटे में स्वतः सिंक)' : '6 Live Job Portals (Har 6 ghante auto-sync)');
+  if (valSrc) valSrc.textContent = d.syncSourceVal || '6 Live Govt Portals (Auto-synced every 6 hrs)';
+  if (typeof updateLiveSyncUI === 'function') updateLiveSyncUI(navigator.onLine);
 
-  // Instant Search & State Filter Localization
+  // Instant Search & All <select> Option Localization
   const searchInp = document.getElementById('vac-search-input');
-  if (searchInp) {
-    searchInp.placeholder = currentLang === 'en' 
-      ? 'Search jobs, organization, or posts (e.g. SSC, Railway, BPSC)...' 
-      : (currentLang === 'hi' ? 'नौकरी, विभाग, या पद खोजें (उदा. SSC, Railway, BPSC)...' : 'Naukri, vibhag ya post khojein (jaise SSC, Railway)...');
-  }
-  const stateSel = document.getElementById('vac-state-filter');
-  if (stateSel) {
-    if (currentLang === 'en') {
-      stateSel.options[0].text = '🌐 All States / Central';
-      stateSel.options[1].text = '🏛️ Central (All-India)';
-      stateSel.options[2].text = '📍 Uttar Pradesh (UP)';
-      stateSel.options[3].text = '📍 Bihar';
-      stateSel.options[4].text = '📍 Jharkhand';
-      stateSel.options[5].text = '📍 Rajasthan';
-      stateSel.options[6].text = '📍 Delhi';
-      stateSel.options[7].text = '📍 Madhya Pradesh';
-      stateSel.options[8].text = '📍 Haryana';
-    } else if (currentLang === 'hi') {
-      stateSel.options[0].text = '🌐 सभी राज्य व केंद्र';
-      stateSel.options[1].text = '🏛️ केंद्रीय भर्ती';
-      stateSel.options[2].text = '📍 उत्तर प्रदेश';
-      stateSel.options[3].text = '📍 बिहार';
-      stateSel.options[4].text = '📍 झारखण्ड';
-      stateSel.options[5].text = '📍 राजस्थान';
-      stateSel.options[6].text = '📍 दिल्ली';
-      stateSel.options[7].text = '📍 मध्य प्रदेश';
-      stateSel.options[8].text = '📍 हरियाणा';
-    } else {
-      stateSel.options[0].text = '🌐 Sabhi States / Central';
-      stateSel.options[1].text = '🏛️ Central Govt';
-      stateSel.options[2].text = '📍 Uttar Pradesh';
-      stateSel.options[3].text = '📍 Bihar';
-      stateSel.options[4].text = '📍 Jharkhand';
-      stateSel.options[5].text = '📍 Rajasthan';
-      stateSel.options[6].text = '📍 Delhi';
-      stateSel.options[7].text = '📍 Madhya Pradesh';
-      stateSel.options[8].text = '📍 Haryana';
-    }
-  }
+  if (searchInp && d.searchPlaceholder) searchInp.placeholder = d.searchPlaceholder;
+
+  const setSelectOptions = (selId, labels) => {
+    const sel = document.getElementById(selId);
+    if (!sel) return;
+    labels.forEach((lbl, idx) => {
+      if (sel.options[idx]) sel.options[idx].text = lbl;
+    });
+  };
+
+  setSelectOptions('vac-state-filter', lang === 'en' ? [
+    '🌐 All States / Central', '🏛️ Central (All-India)', '📍 Uttar Pradesh (UP)', '📍 Bihar',
+    '📍 Jharkhand', '📍 Rajasthan', '📍 Delhi', '📍 Madhya Pradesh', '📍 Haryana',
+    '📍 Odisha', '📍 West Bengal'
+  ] : (lang === 'hi' ? [
+    '🌐 सभी राज्य व केंद्र', '🏛️ केंद्रीय भर्ती', '📍 उत्तर प्रदेश', '📍 बिहार',
+    '📍 झारखण्ड', '📍 राजस्थान', '📍 दिल्ली', '📍 मध्य प्रदेश', '📍 हरियाणा',
+    '📍 ओडिशा', '📍 पश्चिम बंगाल'
+  ] : [
+    '🌐 Sabhi States / Central', '🏛️ Central Govt', '📍 Uttar Pradesh', '📍 Bihar',
+    '📍 Jharkhand', '📍 Rajasthan', '📍 Delhi', '📍 Madhya Pradesh', '📍 Haryana',
+    '📍 Odisha', '📍 West Bengal'
+  ]));
+
+  setSelectOptions('prof-qual-select', lang === 'en' ? [
+    'Class 1–3 (Foundation)', 'Class 4–5 (JNVST / Sainik Cl 6)', 'Class 6–8 (NMMS / Cl 9 Lateral)',
+    'Class 9–10 / Matric Pass (10th)', 'Class 11–12 / Intermediate (12th)', 'ITI / Polytechnic Diploma',
+    'UG / B.Tech / Graduate', 'Post Graduate / M.Tech / MCA'
+  ] : (lang === 'hi' ? [
+    'कक्षा 1–3 (बालवाटिका / प्रारंभिक)', 'कक्षा 4–5 (JNVST / सैनिक कक्षा 6 हेतु)', 'कक्षा 6–8 (NMMS / कक्षा 9 हेतु)',
+    'कक्षा 9–10 / मैट्रिक (10वीं पास)', 'कक्षा 11–12 / इंटरमीडिएट (12वीं पास)', 'ITI / पॉलिटेक्निक डिप्लोमा',
+    'स्नातक / B.Tech / डिग्री', 'स्नातकोत्तर / M.Tech / MCA'
+  ] : [
+    'Class 1–3 (Foundation)', 'Class 4–5 (JNVST / Sainik Cl 6)', 'Class 6–8 (NMMS / Cl 9)',
+    'Class 9–10 / Matric (10th Pass)', 'Class 11–12 / Inter (12th Pass)', 'ITI / Polytechnic Diploma',
+    'UG / B.Tech / Graduate', 'Post Graduate / M.Tech / MCA'
+  ]));
+
+  setSelectOptions('prof-stream', lang === 'en' ? [
+    'General / School', 'Science (PCM / Tech)', 'Biology (PCB / Medical)',
+    'CSE / IT / MCA / BCA', 'Core Engg (ME/EE/CE/ECE)', 'Commerce / Arts'
+  ] : (lang === 'hi' ? [
+    'सामान्य / स्कूल', 'विज्ञान (PCM / टेक)', 'जीव विज्ञान (PCB / मेडिकल)',
+    'CSE / IT / MCA / BCA', 'कोर इंजीनियरिंग (ME/EE/CE/ECE)', 'वाणिज्य / कला (Commerce/Arts)'
+  ] : [
+    'General / School', 'Science (PCM / Tech)', 'Biology (PCB / Medical)',
+    'CSE / IT / MCA / BCA', 'Core Engg (ME/EE/CE/ECE)', 'Commerce / Arts'
+  ]));
+
+  setSelectOptions('prof-income', lang === 'en' ? [
+    'Under ₹2.5 Lakh / Yr', '₹2.5L – ₹3.5 Lakh', '₹3.5L – ₹8 Lakh (NCL/EWS)', 'Above ₹8 Lakh'
+  ] : (lang === 'hi' ? [
+    '₹2.5 लाख/वर्ष से कम', '₹2.5 लाख – ₹3.5 लाख', '₹3.5 लाख – ₹8 लाख (NCL/EWS)', '₹8 लाख से अधिक'
+  ] : [
+    '₹2.5 Lakh / Yr se Kam', '₹2.5L – ₹3.5 Lakh', '₹3.5L – ₹8 Lakh (NCL/EWS)', '₹8 Lakh se Zyada'
+  ]));
+
+  setSelectOptions('prof-state', lang === 'en' ? [
+    'All-India (All States)', 'Bihar', 'Uttar Pradesh', 'Jharkhand', 'Madhya Pradesh',
+    'Rajasthan', 'Delhi', 'Haryana', 'Odisha', 'West Bengal', 'Other State'
+  ] : (lang === 'hi' ? [
+    'अखिल भारतीय (सभी राज्य)', 'बिहार', 'उत्तर प्रदेश', 'झारखंड', 'मध्य प्रदेश',
+    'राजस्थान', 'दिल्ली', 'हरियाणा', 'ओडिशा', 'पश्चिम बंगाल', 'अन्य राज्य'
+  ] : [
+    'All-India (Sabhi States)', 'Bihar', 'Uttar Pradesh', 'Jharkhand', 'Madhya Pradesh',
+    'Rajasthan', 'Delhi', 'Haryana', 'Odisha', 'West Bengal', 'Other State'
+  ]));
+
+  setSelectOptions('cd-preset-select', lang === 'en' ? [
+    'Income Certificate', 'School / College Bonafide Certificate', 'Birth Certificate',
+    'GATE / JEE / STET Scorecard', 'Residential / Domicile Certificate', 'OBC-NCL Certificate',
+    'EWS Certificate', 'Technical Qualification (ITI / Diploma)', 'PAN Card',
+    'Driving License', 'Graduation Degree', 'Computer Diploma (DCA / ADCA)',
+    'PwD Certificate', 'Other (Enter Custom Name)'
+  ] : (lang === 'hi' ? [
+    'आय प्रमाण पत्र', 'अध्ययन / बोनाफाइड प्रमाण पत्र', 'जन्म प्रमाण पत्र',
+    'GATE / JEE / STET स्कोरकार्ड', 'निवास प्रमाण पत्र', 'OBC नॉन-क्रीमीलेयर प्रमाण पत्र',
+    'EWS प्रमाण पत्र', 'तकनीकी योग्यता (ITI / डिप्लोमा)', 'PAN कार्ड',
+    'ड्राइविंग लाइसेंस', 'स्नातक उपाधि (डिग्री)', 'कंप्यूटर डिप्लोमा (DCA / ADCA)',
+    'दिव्यांगता प्रमाण पत्र', 'अन्य (कस्टम नाम दर्ज करें)'
+  ] : [
+    'Income Certificate', 'School / College Bonafide', 'Birth Certificate',
+    'GATE / JEE / STET Scorecard', 'Residential / Domicile Certificate', 'OBC-NCL Certificate',
+    'EWS Certificate', 'ITI / Diploma Certificate', 'PAN Card',
+    'Driving License', 'Graduation Degree', 'Computer Diploma (DCA / ADCA)',
+    'PwD Certificate', 'Other (Custom Name Likhein)'
+  ]));
+
+  setSelectOptions('post-cat', lang === 'en' ? [
+    '❓ Application Form Doubt', '📢 Latest Exam Update', '📚 Preparation & Strategy'
+  ] : (lang === 'hi' ? [
+    '❓ फ़ॉर्म भरने में परेशानी', '📢 ताज़ा परीक्षा अपडेट', '📚 तैयारी व रणनीति'
+  ] : [
+    '❓ Form Doubt', '📢 Latest Exam Update', '📚 Preparation & Strategy'
+  ]));
 
   // Hub Tabs
   const hAll = document.getElementById('txt-hub-all');
@@ -5607,13 +5965,17 @@ function applyLanguage(lang) {
   const cdExtraInp = document.getElementById('cd-extra');
   if (cdExtraInp && d.placeholderCdExtra) cdExtraInp.placeholder = d.placeholderCdExtra;
   const cdNameInp = document.getElementById('cd-custom-title');
-  if (cdNameInp && d.placeholderCdName) cdNameInp.placeholder = d.placeholderCdName;
+  if (cdNameInp && d.placeholderCdTitle) cdNameInp.placeholder = d.placeholderCdTitle;
+  const cdPhotoSt = document.getElementById('cd-photo-status');
+  if (cdPhotoSt && d.cdPhotoSaved) cdPhotoSt.textContent = d.cdPhotoSaved;
   const postTitleInp = document.getElementById('post-title');
   if (postTitleInp && d.placeholderPostTitle) postTitleInp.placeholder = d.placeholderPostTitle;
   const postDescInp = document.getElementById('post-desc');
   if (postDescInp && d.placeholderPostDesc) postDescInp.placeholder = d.placeholderPostDesc;
   const dopNameInp = document.getElementById('dop-name');
   if (dopNameInp && d.placeholderDopName) dopNameInp.placeholder = d.placeholderDopName;
+  const dopDateInp = document.getElementById('dop-date');
+  if (dopDateInp && d.placeholderDopDate) dopDateInp.placeholder = d.placeholderDopDate;
 
   // Re-render Profile Pill for strict language isolation
   if (typeof renderProfilePill === 'function') renderProfilePill();
@@ -5649,6 +6011,10 @@ function applyLanguage(lang) {
   if (mPCat) mPCat.textContent = d.mProfCat;
   const mPQual = document.getElementById('txt-lbl-qual');
   if (mPQual) mPQual.textContent = d.mProfQual;
+  const mPStream = document.getElementById('txt-lbl-stream');
+  if (mPStream && d.mProfStream) mPStream.textContent = d.mProfStream;
+  const mPInc = document.getElementById('txt-lbl-income');
+  if (mPInc && d.mProfIncome) mPInc.textContent = d.mProfIncome;
   const mPDom = document.getElementById('txt-lbl-domicile');
   if (mPDom) mPDom.textContent = d.mProfDom;
   const mPSave = document.getElementById('txt-btn-save-profile');
@@ -5813,11 +6179,71 @@ function applyLanguage(lang) {
   const fTech = document.getElementById('txt-flt-tech');
   if (fTech && d.filterTechCse) fTech.textContent = d.filterTechCse;
 
-  // Practice Tab
+  // Practice Tab, Category Tabs & Quiz Modal
   const pTitle = document.getElementById('txt-practice-title');
   if (pTitle) pTitle.textContent = d.practiceTitle;
   const pSub = document.getElementById('txt-practice-sub');
   if (pSub) pSub.textContent = d.practiceSub;
+  const setText = (id, val) => { const el = document.getElementById(id); if (el && val !== undefined) el.textContent = val; };
+  setText('p-cat-all', d.pCatAll);
+  setText('p-cat-railway', d.pCatRailway);
+  setText('p-cat-bpsc', d.pCatBpsc);
+  setText('p-cat-upsc', d.pCatUpsc);
+  setText('p-cat-ssc-cgl', d.pCatSscCgl);
+  setText('p-cat-school', d.pCatSchool);
+  setText('p-cat-tech-cse', d.pCatTechCse);
+  setText('p-cat-ssc-gd', d.pCatSscGd);
+  setText('qm-btn-quit-txt', d.qmBtnQuit);
+  setText('sc-lbl-score', d.scLblScore);
+  setText('sc-lbl-total-q', d.scLblTotalQ);
+  setText('sc-lbl-correct-q', d.scLblCorrectQ);
+  setText('sc-lbl-accuracy', d.scLblAccuracy);
+  setText('sc-btn-retake-txt', d.scBtnRetake);
+  setText('sc-btn-back-txt', d.scBtnBack);
+
+  // Doc Viewer & Vault Edit Modals
+  setText('doc-viewer-no-img', d.docViewerNoImg);
+  setText('txt-doc-viewer-upload', d.docViewerUpload);
+  setText('txt-doc-viewer-delete', d.docViewerDelete);
+  setText('ve-modal-title', d.veModalTitle);
+  setText('ve-btn-photo-txt', d.veBtnPhoto);
+  setText('ve-btn-save-txt', d.veBtnSave);
+
+  // Job Details Modal Static Labels
+  setText('jm-lbl-vacancies', d.jmVacancies);
+  setText('jm-lbl-status', d.jmStatus);
+  setText('jm-lbl-eligibility', d.jmElig);
+  setText('jm-lbl-downstream', d.jmDownstream);
+  setText('jm-btn-compare-paths', d.jmComparePaths);
+  setText('jm-sec-lifecycle', d.jmSecLifecycle);
+  setText('jm-sec-elig', d.jmSecElig);
+  setText('jm-lbl-qual', d.jmLblQual);
+  setText('jm-lbl-age', d.jmLblAge);
+  setText('jm-sec-dates', d.jmSecDates);
+  setText('jm-lbl-start-date', d.jmLblStart);
+  setText('jm-lbl-last-date', d.jmLblLast);
+  setText('jm-lbl-exam-date', d.jmLblExam);
+  setText('jm-lbl-fee', d.jmLblFee);
+  setText('jm-sec-docs', d.jmSecDocs);
+  setText('jm-txt-apply', d.jmBtnApply);
+  setText('jm-txt-studio', d.jmBtnStudio);
+  setText('jm-txt-reminder', d.jmBtnReminder);
+  setText('jm-txt-share', d.jmBtnShare);
+  setText('jm-txt-report', d.jmBtnReport);
+
+  // What-If Simulator & Help Modal
+  setText('wi-chip-badge', d.wiChipBadge);
+  setText('wi-modal-title', d.wiModalTitle);
+  setText('wi-modal-sub', d.wiModalSub);
+  setText('wi-tab-58', d.wiTab58);
+  setText('wi-tab-10', d.wiTab10);
+  setText('wi-tab-12', d.wiTab12);
+  setText('wi-tab-btech', d.wiTabBtech);
+  const helpBody = document.getElementById('help-modal-body');
+  if (helpBody && d.helpModalBody) helpBody.innerHTML = d.helpModalBody;
+  if (document.getElementById('si-label') && document.getElementById('result-card').style.display === 'none') {
+    setText('si-label', d.gaugeExact);
+  }
 
   // Community Tab
   const cTitle = document.getElementById('txt-community-title');
@@ -5832,9 +6258,13 @@ function applyLanguage(lang) {
   renderVacanciesFeed();
   renderPresetSelectorGrid();
   renderVaultCards();
+  if (typeof renderVaultPrepAlerts === 'function') renderVaultPrepAlerts();
   if (typeof checkVaultLockState === 'function') checkVaultLockState();
   if (typeof renderPracticeSetsGrid === 'function') renderPracticeSetsGrid();
   if (typeof renderCommunityPosts === 'function') renderCommunityPosts();
+  if (typeof renderWhatIfTracks === 'function' && document.getElementById('whatif-modal')?.classList.contains('show')) {
+    renderWhatIfTracks();
+  }
 }
 
 /* ============================================================
@@ -6108,7 +6538,8 @@ function updateLiveSyncUI(success, lastModHeader) {
     if (currentLang === 'en') {
       syncTimeEl.textContent = `Today, ${timeStr} (${VACANCIES_DATA.length} total pathways & jobs)`;
     } else if (currentLang === 'hi') {
-      syncTimeEl.textContent = `आज, ${timeStr} (${VACANCIES_DATA.length} अवसर व भर्तियाँ)`;
+      const dLang = I18N[currentLang] || I18N.hi;
+  syncTimeEl.textContent = `${dLang.syncToday || 'Today'}, ${timeStr} (${VACANCIES_DATA.length} ${dLang.syncOpportunities || 'Opportunities'})`;
     } else {
       syncTimeEl.textContent = `Aaj, ${timeStr} (${VACANCIES_DATA.length} opportunities)`;
     }
@@ -6221,17 +6652,23 @@ function evaluateVaultReadiness(vac) {
   if (isAllReady) {
     badgeText = currentLang === 'hi' ? `✅ ${readyCount}/${totalCount} दस्तावेज़ तैयार` : `✅ ${readyCount}/${totalCount} Docs Ready`;
   } else if (expiredItems.length > 0) {
-    badgeText = currentLang === 'hi' ? `⚠️ ${readyCount}/${totalCount} · ${expiredItems[0].label} नवीनीकरण बाकी` : `⚠️ ${readyCount}/${totalCount} · Renew ${expiredItems[0].label}`;
+    badgeText = currentLang === 'hi'
+      ? `⚠️ ${readyCount}/${totalCount} · ${expiredItems[0].label} नवीनीकरण बाकी`
+      : (currentLang === 'hinglish' ? `⚠️ ${readyCount}/${totalCount} · ${expiredItems[0].label} Renew Karein` : `⚠️ ${readyCount}/${totalCount} · Renew ${expiredItems[0].label}`);
   } else {
-    badgeText = currentLang === 'hi' ? `📄 ${readyCount}/${totalCount} · ${missingItems[0].label} जोड़ें` : `📄 ${readyCount}/${totalCount} · Missing ${missingItems[0].label}`;
+    badgeText = currentLang === 'hi'
+      ? `📄 ${readyCount}/${totalCount} · ${missingItems[0].label} जोड़ें`
+      : (currentLang === 'hinglish' ? `📄 ${readyCount}/${totalCount} · ${missingItems[0].label} Jodein` : `📄 ${readyCount}/${totalCount} · Missing ${missingItems[0].label}`);
   }
 
   let leadAlertText = '';
   if (!isAllReady && blockActionItems.length > 0 && withinLeadWindow) {
     const names = blockActionItems.map(x => x.label).join(', ');
     leadAlertText = currentLang === 'hi'
-      ? `⏰ 60-दिन पूर्व चेतावनी: "${names}" प्रखंड/अंचल (Block/CO) से बनने में 15–30 दिन लगते हैं — अभी आवेदन करें!`
-      : `⏰ 60-Day Advance Alert: "${names}" takes 15–30 days at Block/Circle office — apply/renew immediately!`;
+      ? `⏰ 60-दिन पूर्व चेतावनी: "${names}" प्रखंड/अंचल से बनने में 15–30 दिन लगते हैं — अभी आवेदन करें!`
+      : (currentLang === 'hinglish'
+        ? `⏰ 60-Din Lead Alert: "${names}" Block/Circle office se banne mein 15–30 din lagte hain — abhi apply karein!`
+        : `⏰ 60-Day Advance Alert: "${names}" takes 15–30 days at Block/Circle office — apply/renew immediately!`);
   }
 
   return {
@@ -6276,11 +6713,11 @@ function shareVacancyOnWhatsApp(jobId) {
   const lastDate = formatDateDisplay((vac.timeline && vac.timeline.application_end) || vac.lastDate || vac.last_date);
   const applyLink = vac.officialApplyUrl || vac.apply_link || (vac.verification && vac.verification.official_url) || window.location.href;
 
-  const msg = `📢 *${title}* (${org})\n` +
-              `🔹 सीट/पद: ${vacancies}\n` +
-              `📅 अंतिम तिथि: ${lastDate}\n` +
-              `🔗 आधिकारिक पोर्टल: ${applyLink}\n\n` +
-              `📲 Rozgar Opportunity Compass पर पात्रता व दस्तावेज़ जांचें:\n${window.location.origin + window.location.pathname}`;
+  const msg = currentLang === 'hi'
+    ? `📢 *${title}* (${org})\n🔹 सीट/पद: ${vacancies}\n📅 अंतिम तिथि: ${lastDate}\n🔗 आधिकारिक पोर्टल: ${applyLink}\n\n📲 रोज़गार कम्पास पर पात्रता व दस्तावेज़ जांचें:\n${window.location.origin + window.location.pathname}`
+    : (currentLang === 'hinglish'
+      ? `📢 *${title}* (${org})\n🔹 Vacancies: ${vacancies}\n📅 Last Date: ${lastDate}\n🔗 Official Portal: ${applyLink}\n\n📲 Rozgar Compass par eligibility & documents check karein:\n${window.location.origin + window.location.pathname}`
+      : `📢 *${title}* (${org})\n🔹 Vacancies: ${vacancies}\n📅 Last Date: ${lastDate}\n🔗 Official Portal: ${applyLink}\n\n📲 Check eligibility & documents on Rozgar Compass:\n${window.location.origin + window.location.pathname}`);
 
   window.open(`https://api.whatsapp.com/send?text=${encodeURIComponent(msg)}`, '_blank');
 }
@@ -6291,7 +6728,7 @@ function addReminderToCalendar(jobId) {
   const title = `Last Date: ${vac.title || "Opportunity Deadline"}`;
   const rawDate = (vac.timeline && vac.timeline.application_end) || vac.lastDate || vac.last_date;
   if (!rawDate) {
-    showToast("अंतिम तिथि की जानकारी उपलब्ध नहीं है");
+    showToast(currentLang === 'hi' ? "अंतिम तिथि की जानकारी उपलब्ध नहीं है" : (currentLang === 'hinglish' ? "Last date ki jankari uplabdh nahi hai" : "Last date information unavailable"));
     return;
   }
   const cleanDate = rawDate.replace(/-/g, '');
@@ -6313,16 +6750,17 @@ END:VCALENDAR`;
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
-  showToast("📅 कैलेंडर रिमाइंडर (.ics) डाउनलोड हुआ!");
+  showToast(currentLang === 'hi' ? "📅 कैलेंडर रिमाइंडर (.ics) डाउनलोड हुआ!" : (currentLang === 'hinglish' ? "📅 Calendar reminder (.ics) download ho gaya!" : "📅 Calendar reminder (.ics) downloaded!"));
 }
 
 function getStageBadgeLabel(vac) {
-  if (vac.stage_label) return vac.stage_label;
+  if (currentLang === 'hi' && vac.stage_label_hi) return vac.stage_label_hi;
   const stgs = getVacancyStages(vac);
   if (stgs.includes('class_1_8')) return currentLang === 'hi' ? 'कक्षा 1–8' : 'Class 1–8';
   if (stgs.includes('class_9_10')) return currentLang === 'hi' ? 'कक्षा 9–10' : 'Class 9–10';
   if (stgs.includes('class_11_12')) return currentLang === 'hi' ? 'कक्षा 11–12' : 'Class 11–12';
-  if (stgs.includes('ug_btech')) return 'UG / B.Tech';
+  if (stgs.includes('ug_btech') && !stgs.includes('career_govt_tech')) return 'UG / B.Tech';
+  if (currentLang !== 'hi' && vac.stage_label) return vac.stage_label;
   return currentLang === 'hi' ? 'करियर / जॉब' : 'Career / Job';
 }
 
@@ -6432,7 +6870,9 @@ function renderVacanciesFeed() {
     const eduStr = (currentLang === 'hi' && vac.minEduLabel_hi) ? vac.minEduLabel_hi : ((currentLang === 'hinglish' && vac.minEduLabel_hinglish) ? vac.minEduLabel_hinglish : (vac.minEduLabel || vac.qualification || 'Check Notice'));
     const isCentral = vac.isCentral || vac.scope === 'Central' || vac.state === 'All-India';
     const stageBadge = getStageBadgeLabel(vac);
-    const downstreamTxt = (currentLang === 'hi' && vac.downstream_scope_hi) ? vac.downstream_scope_hi : (vac.downstream_scope || '');
+    const downstreamTxt = (currentLang === 'hi' && vac.downstream_scope_hi)
+      ? vac.downstream_scope_hi
+      : ((currentLang === 'hinglish' && vac.downstream_scope_hinglish) ? vac.downstream_scope_hinglish : (vac.downstream_scope || ''));
 
     let icon = "📋";
     if (vac.category === 'school_admission') icon = "🏫";
@@ -6463,7 +6903,7 @@ function renderVacanciesFeed() {
           <div class="vc-compact-meta">
             <span class="vc-chip vac-stage">${stageBadge}</span>
             <span class="vc-chip vac-scope ${isCentral ? 'central' : 'state'}">
-              ${isCentral ? '🏛️ ' + (currentLang === 'hi' ? 'केंद्रीय' : 'Central') : '📍 ' + (vac.state || 'State')}
+              ${isCentral ? '🏛️ ' + (d.lblScopeCentral || 'Central') : '📍 ' + getStateShort(vac.state || 'State')}
             </span>
             <span class="vc-chip vac-posts">👥 ${postsStr}</span>
             <span class="vc-chip vac-dates">📅 <strong>${formatDateDisplay(lastDateStr)}</strong></span>
@@ -6478,7 +6918,7 @@ function renderVacanciesFeed() {
           <span class="vc-compact-edu">📚 ${eduStr}</span>
           <div class="vc-card-actions-group">
             <button class="btn-view-details-compact" onclick="openJobDetailsModal('${vac.id}'); event.stopPropagation();">
-              <span>${currentLang === 'hi' ? 'विवरण देखें' : 'Details'}</span>
+              <span>${d.btnDetails || 'Details'}</span>
               <span style="font-size:12px;">→</span>
             </button>
           </div>
@@ -6492,12 +6932,12 @@ function renderVacanciesFeed() {
   if (loadMoreWrap) {
     const remaining = list.length - visibleList.length;
     if (remaining > 0) {
-      const btnText = currentLang === 'hi'
-        ? `और अवसर देखें (+${Math.min(24, remaining)}) · ${remaining} शेष`
-        : `Load More (+${Math.min(24, remaining)}) · ${remaining} remaining`;
+      const btnText = (d.feedLoadMoreTpl || 'View More (+{n}) · {rem} remaining')
+        .replace('{n}', Math.min(24, remaining))
+        .replace('{rem}', remaining);
       loadMoreWrap.innerHTML = `<button class="btn-load-more" onclick="loadMoreVacancies()">${btnText}</button>`;
     } else {
-      loadMoreWrap.innerHTML = `<span style="font-size:11px;color:var(--text-dim);font-weight:600;">${list.length} / ${list.length} दिखाए जा रहे हैं</span>`;
+      loadMoreWrap.innerHTML = `<span style="font-size:11px;color:var(--text-dim);font-weight:600;">${(d.feedShowingAll || 'Showing {c} / {t} opportunities').replace('{c}', list.length).replace('{t}', list.length)}</span>`;
     }
   }
 }
@@ -6528,7 +6968,8 @@ function evaluateVacancy(vac) {
     const minD = vac.eligibility.dob_min ? new Date(vac.eligibility.dob_min) : null;
     const maxD = vac.eligibility.dob_max ? new Date(vac.eligibility.dob_max) : null;
     if ((minD && dob < minD) || (maxD && dob > maxD)) {
-      const rangeStr = `${formatDateDisplay(vac.eligibility.dob_min || '--')} से ${formatDateDisplay(vac.eligibility.dob_max || '--')}`;
+      const dobSep = currentLang === 'hi' ? ' से ' : (currentLang === 'hinglish' ? ' se ' : ' to ');
+      const rangeStr = `${formatDateDisplay(vac.eligibility.dob_min || '--')}${dobSep}${formatDateDisplay(vac.eligibility.dob_max || '--')}`;
       return {
         statusClass: "ineligible",
         icon: "❌",
@@ -6536,7 +6977,9 @@ function evaluateVacancy(vac) {
         compactBadge: currentLang === 'hi' ? 'DOB सीमा से बाहर' : 'DOB Out of Range',
         details: currentLang === 'hi'
           ? `अस्वीकृत जन्मतिथि विंडो: केवल ${rangeStr} के बीच जन्मे अभ्यर्थी पात्र हैं।`
-          : `DOB Window Mismatch: Candidate DOB must be between ${rangeStr}.`
+          : (currentLang === 'hinglish'
+            ? `DOB window mismatch: Sirf ${rangeStr} ke beech born candidates eligible hain.`
+            : `DOB Window Mismatch: Candidate DOB must be between ${rangeStr}.`)
       };
     }
   } else {
@@ -6588,7 +7031,9 @@ function evaluateVacancy(vac) {
           compactBadge: currentLang === 'hi' ? 'आय सीमा अधिक' : 'Income > Ceiling',
           details: currentLang === 'hi'
             ? `आय सीमा (${vac.eligibility.income_limit}) आपकी प्रोफ़ाइल आय श्रेणी से कम है।`
-            : `Income ceiling (${vac.eligibility.income_limit}) is lower than your selected bracket.`
+            : (currentLang === 'hinglish'
+              ? `Family income limit (${vac.eligibility.income_limit}) aapke profile income se kam hai.`
+              : `Income ceiling (${vac.eligibility.income_limit}) is lower than your selected bracket.`)
         };
       }
     }
@@ -6603,7 +7048,9 @@ function evaluateVacancy(vac) {
   };
   const userQ = qualOrder[profile.qual] || 5;
   const reqQ = qualOrder[vac.minEducation] || 4;
-  const eduStr = currentLang === 'en' ? (vac.minEduLabel || vac.minEduLabelEn || vac.qualification) : (vac.minEduLabel_hi || vac.minEduLabel || vac.qualification);
+  const eduStr = (currentLang === 'hi' && vac.minEduLabel_hi)
+    ? vac.minEduLabel_hi
+    : ((currentLang === 'hinglish' && vac.minEduLabel_hinglish) ? vac.minEduLabel_hinglish : (vac.minEduLabel || vac.minEduLabelEn || vac.qualification));
 
   if (userQ < reqQ) {
     return {
@@ -7295,7 +7742,11 @@ function renderVaultPrepAlerts() {
   if (alerts.length === 0) {
     el.innerHTML = `
       <div class="vault-prep-panel all-ready">
-        <div style="font-size:12px;font-weight:800;color:#047857;">✅ ${currentLang === 'hi' ? `वॉल्ट स्टेटस (FY ${curFY}): ट्रैक की गई परीक्षाओं हेतु Block/CO प्रमाण पत्र तैयार या ट्रैक पर हैं।` : `Vault Status (FY ${curFY}): Verified documents ready for tracked deadlines.`}</div>
+        <div style="font-size:12px;font-weight:800;color:#047857;">✅ ${currentLang === 'hi'
+          ? `वॉल्ट स्थिति (FY ${curFY}): ट्रैक की गई परीक्षाओं हेतु ब्लॉक/सीओ प्रमाण पत्र तैयार या ट्रैक पर हैं।`
+          : (currentLang === 'hinglish'
+            ? `Vault Status (FY ${curFY}): Tracked exams ke liye Block/CO documents ready hain.`
+            : `Vault Status (FY ${curFY}): Verified documents ready for tracked deadlines.`)}</div>
       </div>
     `;
     return;
@@ -7304,22 +7755,34 @@ function renderVaultPrepAlerts() {
   const rowsHtml = alerts.slice(0, 4).map(({ item, evalR }) => {
     const missingNames = evalR.blockActionItems.map(x => x.label).join(', ');
     const firstKey = evalR.blockActionItems[0].key;
-    const tName = (currentLang === 'hi' && item.title_hi) ? item.title_hi : item.title;
+    const tName = (currentLang === 'hi' && item.title_hi)
+      ? item.title_hi
+      : ((currentLang === 'hinglish' && item.title_hinglish) ? item.title_hinglish : item.title);
+    const needLbl = currentLang === 'hi' ? 'जरूरी' : (currentLang === 'hinglish' ? 'Zaroori' : 'Prep needed');
+    const updLbl = currentLang === 'hi' ? '✏️ अपडेट' : '✏️ Update';
     return `
       <div class="vault-prep-row">
         <div style="flex:1;min-width:0;">
           <div style="font-weight:800;color:var(--text-main);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">📌 ${tName}</div>
-          <div style="color:#b45309;font-weight:700;">⚠️ ${currentLang === 'hi' ? 'जरूरी' : 'Prep needed'}: ${missingNames}</div>
+          <div style="color:#b45309;font-weight:700;">⚠️ ${needLbl}: ${missingNames}</div>
         </div>
-        <button class="btn-vdc-action" onclick="openVaultEditModal('${firstKey}')" style="border-color:#f59e0b;color:#b45309;">✏️ अपडेट</button>
+        <button class="btn-vdc-action" onclick="openVaultEditModal('${firstKey}')" style="border-color:#f59e0b;color:#b45309;">${updLbl}</button>
       </div>
     `;
   }).join('');
 
   el.innerHTML = `
     <div class="vault-prep-panel">
-      <div style="font-size:12px;font-weight:800;color:#b45309;">⏰ ${currentLang === 'hi' ? `60-दिन पूर्व दस्तावेज़ तैयारी अलर्ट (FY ${curFY})` : `60-Day Advance Document Prep Alerts (FY ${curFY})`}</div>
-      <div style="font-size:11px;color:var(--text-dim);">${currentLang === 'hi' ? 'प्रखंड/अंचल से जाति (NCL/EWS), आय और निवास प्रमाण पत्र बनने में 15–30 दिन लगते हैं:' : 'Block/Circle office certificates take 15–30 days to issue — verify or renew early:'}</div>
+      <div style="font-size:12px;font-weight:800;color:#b45309;">⏰ ${currentLang === 'hi'
+        ? `60-दिन पूर्व दस्तावेज़ तैयारी अलर्ट (FY ${curFY})`
+        : (currentLang === 'hinglish'
+          ? `60-Din Advance Document Prep Alerts (FY ${curFY})`
+          : `60-Day Advance Document Prep Alerts (FY ${curFY})`)}</div>
+      <div style="font-size:11px;color:var(--text-dim);">${currentLang === 'hi'
+        ? 'प्रखंड/अंचल से जाति (NCL/EWS), आय और निवास प्रमाण पत्र बनने में 15–30 दिन लगते हैं:'
+        : (currentLang === 'hinglish'
+          ? 'Block/Circle office se Caste (NCL/EWS), Income aur Residence banne mein 15–30 din lagte hain:'
+          : 'Block/Circle office certificates take 15–30 days to issue — verify or renew early:')}</div>
       ${rowsHtml}
     </div>
   `;
@@ -7334,72 +7797,72 @@ function renderVaultCards() {
   const d = I18N[currentLang] || I18N.hi;
   const container = document.getElementById('vault-grid');
   if (!container) return;
-  const isEn = currentLang === 'en';
+  const isHi = currentLang === 'hi';
   const curFY = getCurrentFinancialYear();
 
   const standardCards = [
     {
       key: "birth",
-      name: isEn ? "Birth Certificate" : "जन्म प्रमाण पत्र (Birth Certificate)",
+      name: isHi ? "जन्म प्रमाण पत्र" : "Birth Certificate",
       icon: "👶",
       fields: [
-        { lbl: isEn ? "Registration No" : "पंजीकरण संख्या", val: vaultCredentials.birthReg || "BTH/2020/902148", copyable: true },
-        { lbl: isEn ? "Authority" : "प्राधिकरण", val: vaultCredentials.birthAuth || "Gram Panchayat / Nagar Nigam" },
-        { lbl: isEn ? "Issue Date" : "जारी तिथि", val: formatDateDisplay(vaultCredentials.birthDate) || "12/03/2020" }
+        { lbl: isHi ? "पंजीकरण संख्या" : "Registration No", val: vaultCredentials.birthReg || "BTH/2020/902148", copyable: true },
+        { lbl: isHi ? "प्राधिकरण" : "Authority", val: vaultCredentials.birthAuth || "Gram Panchayat / Nagar Nigam" },
+        { lbl: isHi ? "जारी तिथि" : "Issue Date", val: formatDateDisplay(vaultCredentials.birthDate) || "12/03/2020" }
       ]
     },
     {
       key: "dom",
-      name: isEn ? "Residential / Domicile Certificate" : "निवास प्रमाण पत्र (Domicile)",
+      name: isHi ? "निवास प्रमाण पत्र" : "Residential / Domicile Certificate",
       icon: "🏠",
       fields: [
-        { lbl: isEn ? "Certificate No" : "प्रमाण पत्र सं.", val: vaultCredentials.domCert || "BRCO/2025/849201", copyable: true },
-        { lbl: isEn ? "Level / State" : "स्तर / राज्य", val: `${vaultCredentials.domLevel || 'CO/SDO'} (${vaultCredentials.domState || 'Bihar'})` },
-        { lbl: isEn ? "Issue Date" : "जारी तिथि", val: formatDateDisplay(vaultCredentials.domDate) || "14/08/2025" }
+        { lbl: isHi ? "प्रमाण पत्र सं." : "Certificate No", val: vaultCredentials.domCert || "BRCO/2025/849201", copyable: true },
+        { lbl: isHi ? "स्तर / राज्य" : "Level / State", val: `${vaultCredentials.domLevel || 'CO/SDO'} (${getStateShort(vaultCredentials.domState || 'Bihar')})` },
+        { lbl: isHi ? "जारी तिथि" : "Issue Date", val: formatDateDisplay(vaultCredentials.domDate) || "14/08/2025" }
       ]
     },
     {
       key: "caste",
-      name: isEn ? "Caste / OBC-NCL / EWS Certificate" : "जाति / OBC-NCL / EWS प्रमाण पत्र",
+      name: isHi ? "जाति / OBC-NCL / EWS प्रमाण पत्र" : "Caste / OBC-NCL / EWS Certificate",
       icon: "📑",
       fields: [
-        { lbl: isEn ? "Certificate No" : "प्रमाण पत्र सं.", val: vaultCredentials.casteCert || "BICC/2025/129481", copyable: true },
-        { lbl: isEn ? "Financial Year" : "वित्तीय वर्ष", val: `${vaultCredentials.casteFY || '2025-26'} (Current: ${curFY})` },
-        { lbl: isEn ? "Authority" : "प्राधिकरण", val: vaultCredentials.casteAuth || "SDO / Revenue Office" }
+        { lbl: isHi ? "प्रमाण पत्र सं." : "Certificate No", val: vaultCredentials.casteCert || "BICC/2025/129481", copyable: true },
+        { lbl: isHi ? "वित्तीय वर्ष" : "Financial Year", val: `${vaultCredentials.casteFY || '2025-26'} (${isHi ? 'वर्तमान' : 'Current'}: ${curFY})` },
+        { lbl: isHi ? "प्राधिकरण" : "Authority", val: vaultCredentials.casteAuth || "SDO / Revenue Office" }
       ]
     },
     {
       key: "income",
-      name: isEn ? "Income Certificate (Scholarship/EWS)" : "आय प्रमाण पत्र (छात्रवृत्ति / EWS हेतु)",
+      name: isHi ? "आय प्रमाण पत्र (छात्रवृत्ति / EWS)" : "Income Certificate (Scholarship/EWS)",
       icon: "💳",
       fields: [
-        { lbl: isEn ? "Certificate No" : "प्रमाण पत्र सं.", val: vaultCredentials.incomeCert || "INC/2025/554102", copyable: true },
-        { lbl: isEn ? "Annual Income" : "वार्षिक आय", val: `₹${Number(vaultCredentials.incomeAmount || 180000).toLocaleString('en-IN')}` },
-        { lbl: isEn ? "Financial Year" : "वित्तीय वर्ष", val: `${vaultCredentials.incomeFY || '2025-26'} (Current: ${curFY})` }
+        { lbl: isHi ? "प्रमाण पत्र सं." : "Certificate No", val: vaultCredentials.incomeCert || "INC/2025/554102", copyable: true },
+        { lbl: isHi ? "वार्षिक आय" : "Annual Income", val: `₹${Number(vaultCredentials.incomeAmount || 180000).toLocaleString('en-IN')}` },
+        { lbl: isHi ? "वित्तीय वर्ष" : "Financial Year", val: `${vaultCredentials.incomeFY || '2025-26'} (${isHi ? 'वर्तमान' : 'Current'}: ${curFY})` }
       ]
     },
     {
       key: "bonafide",
-      name: isEn ? "School / College Bonafide Certificate" : "अध्ययन / बोनाफाइड प्रमाण पत्र",
+      name: isHi ? "अध्ययन / बोनाफाइड प्रमाण पत्र" : "School / College Bonafide Certificate",
       icon: "🏫",
       fields: [
-        { lbl: isEn ? "Institution" : "संस्थान", val: vaultCredentials.bonafideSchool || "Govt High School / College" },
-        { lbl: isEn ? "Class / Area" : "कक्षा / क्षेत्र", val: `${vaultCredentials.bonafideClass || 'Class 12'} · ${vaultCredentials.bonafideArea || 'Rural'}` }
+        { lbl: isHi ? "संस्थान" : "Institution", val: vaultCredentials.bonafideSchool || "Govt High School / College" },
+        { lbl: isHi ? "कक्षा / क्षेत्र" : "Class / Area", val: `${vaultCredentials.bonafideClass || 'Class 12'} · ${vaultCredentials.bonafideArea || 'Rural'}` }
       ]
     },
     {
       key: "tech",
-      name: isEn ? "Technical Qualification (Diploma / ITI / B.Tech)" : "तकनीकी योग्यता (ITI / डिप्लोमा / B.Tech)",
+      name: isHi ? "तकनीकी योग्यता (ITI / डिप्लोमा / B.Tech)" : "Technical Qualification (Diploma / ITI / B.Tech)",
       icon: "🛠️",
       fields: [
-        { lbl: isEn ? "Trade / Branch" : "ट्रेड / ब्रांच", val: vaultCredentials.techTrade || "B.Tech CSE / ITI / Diploma" },
-        { lbl: isEn ? "Reg / Roll No" : "पंजीकरण सं.", val: vaultCredentials.techRoll || "REG/2024/4819", copyable: true },
-        { lbl: isEn ? "CGPA / %" : "अंक / CGPA", val: vaultCredentials.techPct || "81.4%" }
+        { lbl: isHi ? "ट्रेड / ब्रांच" : "Trade / Branch", val: vaultCredentials.techTrade || "B.Tech CSE / ITI / Diploma" },
+        { lbl: isHi ? "पंजीकरण सं." : "Reg / Roll No", val: vaultCredentials.techRoll || "REG/2024/4819", copyable: true },
+        { lbl: isHi ? "अंक / CGPA" : "CGPA / %", val: vaultCredentials.techPct || "81.4%" }
       ]
     },
     {
       key: "m10",
-      name: isEn ? "Class 10th (Matriculation)" : "10वीं कक्षा (Matriculation)",
+      name: isHi ? "10वीं कक्षा (मैट्रिक)" : "Class 10th (Matriculation)",
       icon: "📜",
       fields: [
         { lbl: d.docBoard || "Board", val: vaultCredentials.m10Board || "BSEB Patna" },
@@ -7409,21 +7872,26 @@ function renderVaultCards() {
     },
     {
       key: "m12",
-      name: isEn ? "Class 12th (Intermediate)" : "12वीं कक्षा (Intermediate)",
+      name: isHi ? "12वीं कक्षा (इंटरमीडिएट)" : "Class 12th (Intermediate)",
       icon: "🎓",
       fields: [
-        { lbl: isEn ? "Stream" : "संकाय", val: vaultCredentials.m12Stream || "PCM" },
+        { lbl: isHi ? "संकाय" : "Stream", val: vaultCredentials.m12Stream || "PCM" },
         { lbl: d.docRollAndNo || "Roll No", val: vaultCredentials.m12Roll || "31045 - 22010812", copyable: true },
         { lbl: d.docTotalPct || "Marks %", val: vaultCredentials.m12Pct || "78.2%" }
       ]
     },
     {
       key: "id",
-      name: isEn ? "Aadhaar Card & NPCI DBT Bank Status" : "आधार कार्ड व NPCI DBT बैंक स्टेटस",
+      name: isHi ? "आधार कार्ड व NPCI DBT बैंक स्टेटस" : "Aadhaar Card & NPCI DBT Bank Status",
       icon: "🆔",
       fields: [
         { lbl: d.docAadhaarLast4 || "Aadhaar", val: `XXXX-XXXX-${vaultCredentials.aadhLast4 || '9842'}`, copyable: true },
-        { lbl: "NPCI DBT Seeded", val: vaultCredentials.aadhDbtSeeded ? "✅ Yes (Active)" : "⚠️ Seed Aadhaar at Bank" }
+        {
+          lbl: isHi ? "NPCI DBT सीडिंग" : "NPCI DBT Seeded",
+          val: vaultCredentials.aadhDbtSeeded
+            ? (isHi ? "✅ हाँ (सक्रिय)" : "✅ Yes (Active)")
+            : (isHi ? "⚠️ बैंक में आधार लिंक कराएं" : "⚠️ Seed Aadhaar at Bank")
+        }
       ]
     }
   ];
@@ -7435,18 +7903,18 @@ function renderVaultCards() {
     const hasPhoto = !!vaultDocPhotos[doc.key];
     const thumbHtml = hasPhoto
       ? `<img src="${vaultDocPhotos[doc.key]}" class="vdc-thumbnail-img" alt="${doc.name}" />`
-      : `<div class="vdc-thumbnail-placeholder"><span>📷</span><span>+ फ़ोटो</span></div>`;
+      : `<div class="vdc-thumbnail-placeholder"><span>📷</span><span>${isHi ? '+ फ़ोटो' : '+ Photo'}</span></div>`;
 
-    let statusBadge = `<span class="vdc-status-tag sample">${isEn ? 'Sample' : 'सैंपल — अपडेट करें'}</span>`;
-    if (status.ready) statusBadge = `<span class="vdc-status-tag ready">${isEn ? '✓ Ready' : '✓ सत्यापित'}</span>`;
-    else if (status.expiredFY) statusBadge = `<span class="vdc-status-tag expired">${isEn ? '⚠️ Renew FY' : `⚠️ FY ${curFY} नवीनीकरण`}</span>`;
+    let statusBadge = `<span class="vdc-status-tag sample">${isHi ? 'सैंपल — अपडेट करें' : (currentLang === 'hinglish' ? 'Sample — Update' : 'Sample')}</span>`;
+    if (status.ready) statusBadge = `<span class="vdc-status-tag ready">${isHi ? '✓ सत्यापित' : '✓ Ready'}</span>`;
+    else if (status.expiredFY) statusBadge = `<span class="vdc-status-tag expired">${isHi ? `⚠️ FY ${curFY} नवीनीकरण` : '⚠️ Renew FY'}</span>`;
 
     const fieldsHtml = doc.fields.map(f => {
       if (f.copyable) {
         return `
           <div class="vdc-field-item">
             <span>${f.lbl}:</span>
-            <span class="vdc-field-copyable" onclick="copyToClipboard('${f.val}', '${doc.name}')" title="Click to copy">
+            <span class="vdc-field-copyable" onclick="copyToClipboard('${f.val}', '${doc.name}')" title="${isHi ? 'कॉपी करने हेतु टैप करें' : 'Click to copy'}">
               ${f.val} 📋
             </span>
           </div>
@@ -7468,17 +7936,17 @@ function renderVaultCards() {
               ${fieldsHtml}
             </div>
           </div>
-          <div class="vdc-thumbnail-box" onclick="viewFullDocumentImage('${doc.key}', '${doc.name}')" title="पूर्वावलोकन देखें या फ़ोटो अपलोड करें">
+          <div class="vdc-thumbnail-box" onclick="viewFullDocumentImage('${doc.key}', '${doc.name}')" title="${isHi ? 'पूर्वावलोकन देखें या फ़ोटो अपलोड करें' : 'Preview or upload photo'}">
             ${thumbHtml}
           </div>
         </div>
 
         <div class="vdc-bottom-actions">
           <button class="btn-vdc-action" onclick="viewFullDocumentImage('${doc.key}', '${doc.name}')">
-            <span>🔍 पूर्वावलोकन</span>
+            <span>${isHi ? '🔍 पूर्वावलोकन' : '🔍 Preview'}</span>
           </button>
           <button class="btn-vdc-action" onclick="openVaultEditModal('${doc.key}')">
-            <span>✏️ अपडेट करें</span>
+            <span>${isHi ? '✏️ अपडेट करें' : (currentLang === 'hinglish' ? '✏️ Update Karein' : '✏️ Edit / Update')}</span>
           </button>
         </div>
       </div>
@@ -7491,7 +7959,7 @@ function renderVaultCards() {
     const photoSrc = cd.photo || vaultDocPhotos[cd.id];
     const thumbHtml = photoSrc
       ? `<img src="${photoSrc}" class="vdc-thumbnail-img" alt="${cd.title}" />`
-      : `<div class="vdc-thumbnail-placeholder"><span>📷</span><span>+ फ़ोटो</span></div>`;
+      : `<div class="vdc-thumbnail-placeholder"><span>📷</span><span>${isHi ? '+ फ़ोटो' : '+ Photo'}</span></div>`;
 
     html += `
       <div class="vault-card-compact" id="vcard-custom-${idx}">
@@ -7499,26 +7967,26 @@ function renderVaultCards() {
           <div class="vdc-content">
             <div class="vdc-title-row">
               <span class="vdc-icon">📁</span>
-              <span class="vdc-name">${cd.title || 'कस्टम दस्तावेज़'}</span>
-              <span class="vdc-status-tag ready">✓ Custom</span>
+              <span class="vdc-name">${cd.title || (isHi ? 'कस्टम दस्तावेज़' : 'Custom Document')}</span>
+              <span class="vdc-status-tag ready">${isHi ? '✓ कस्टम' : '✓ Custom'}</span>
             </div>
             <div class="vdc-fields-list">
               <div class="vdc-field-item">
-                <span>संख्या / ID:</span>
-                <span class="vdc-field-copyable" onclick="copyToClipboard('${numVal}', '${cd.title}')" title="Click to copy">
+                <span>${isHi ? 'संख्या / ID:' : 'ID / Number:'}</span>
+                <span class="vdc-field-copyable" onclick="copyToClipboard('${numVal}', '${cd.title}')" title="${isHi ? 'कॉपी करें' : 'Click to copy'}">
                   ${numVal} 📋
                 </span>
               </div>
-              ${noteVal ? `<div class="vdc-field-item"><span>विवरण:</span> <strong>${noteVal}</strong></div>` : ''}
+              ${noteVal ? `<div class="vdc-field-item"><span>${isHi ? 'विवरण:' : 'Notes:'}</span> <strong>${noteVal}</strong></div>` : ''}
             </div>
           </div>
-          <div class="vdc-thumbnail-box" onclick="viewFullCustomDocImage(${idx})" title="पूर्वावलोकन देखें">
+          <div class="vdc-thumbnail-box" onclick="viewFullCustomDocImage(${idx})" title="${isHi ? 'पूर्वावलोकन देखें' : 'View preview'}">
             ${thumbHtml}
           </div>
         </div>
         <div class="vdc-bottom-actions">
-          <button class="btn-vdc-action" onclick="viewFullCustomDocImage(${idx})"><span>🔍 पूर्वावलोकन</span></button>
-          <button class="btn-vdc-action" onclick="deleteCustomDoc(${idx})" style="color:var(--red-600);"><span>🗑️ हटाएं</span></button>
+          <button class="btn-vdc-action" onclick="viewFullCustomDocImage(${idx})"><span>${isHi ? '🔍 पूर्वावलोकन' : '🔍 Preview'}</span></button>
+          <button class="btn-vdc-action" onclick="deleteCustomDoc(${idx})" style="color:var(--red-600);"><span>${isHi ? '🗑️ हटाएं' : (currentLang === 'hinglish' ? '🗑️ Hatayein' : '🗑️ Delete')}</span></button>
         </div>
       </div>
     `;
@@ -7546,50 +8014,50 @@ function copyToClipboard(text, label) {
 /* Vault Standard Document Edit Modal */
 const VAULT_EDIT_FIELDS = {
   birth: [
-    { key: 'birthReg', lbl: 'पंजीकरण संख्या (Registration No)', type: 'text' },
-    { key: 'birthAuth', lbl: 'जारीकर्ता (Gram Panchayat / Nagar Nigam)', type: 'text' },
-    { key: 'birthDate', lbl: 'जारी तिथि (Issue Date)', type: 'date' }
+    { key: 'birthReg', lblHi: 'पंजीकरण संख्या', lblEn: 'Registration Number', lblHinglish: 'Registration Number', type: 'text' },
+    { key: 'birthAuth', lblHi: 'जारीकर्ता (ग्राम पंचायत / नगर निगम)', lblEn: 'Issuing Authority (Panchayat / Nagar Nigam)', lblHinglish: 'Issuing Authority', type: 'text' },
+    { key: 'birthDate', lblHi: 'जारी तिथि', lblEn: 'Issue Date', lblHinglish: 'Issue Date', type: 'date' }
   ],
   dom: [
-    { key: 'domCert', lbl: 'प्रमाण पत्र संख्या (e.g., BRCO/2026/...)', type: 'text' },
-    { key: 'domLevel', lbl: 'निर्गत स्तर (CO / SDO / DM Level)', type: 'text' },
-    { key: 'domState', lbl: 'राज्य / जिला (State / District)', type: 'text' },
-    { key: 'domDate', lbl: 'जारी तिथि (Issue Date)', type: 'date' }
+    { key: 'domCert', lblHi: 'प्रमाण पत्र संख्या', lblEn: 'Certificate Number (e.g. BRCO/2026/...)', lblHinglish: 'Certificate Number', type: 'text' },
+    { key: 'domLevel', lblHi: 'निर्गत स्तर (CO / SDO / DM)', lblEn: 'Issuing Level (CO / SDO / DM)', lblHinglish: 'Issuing Level (CO / SDO / DM)', type: 'text' },
+    { key: 'domState', lblHi: 'राज्य / जिला', lblEn: 'State / District', lblHinglish: 'State / District', type: 'text' },
+    { key: 'domDate', lblHi: 'जारी तिथि', lblEn: 'Issue Date', lblHinglish: 'Issue Date', type: 'date' }
   ],
   caste: [
-    { key: 'casteCert', lbl: 'प्रमाण पत्र संख्या (OBC-NCL / Caste / EWS)', type: 'text' },
-    { key: 'casteFY', lbl: 'वित्तीय वर्ष (e.g., 2026-27 या Permanent)', type: 'select', options: ['2026-27', '2025-26', '2024-25', 'Permanent'] },
-    { key: 'casteAuth', lbl: 'जारीकर्ता प्राधिकरण (CO / SDO / DM)', type: 'text' }
+    { key: 'casteCert', lblHi: 'प्रमाण पत्र संख्या (OBC-NCL / जाति / EWS)', lblEn: 'Certificate No (OBC-NCL / Caste / EWS)', lblHinglish: 'Certificate No (OBC-NCL / Caste / EWS)', type: 'text' },
+    { key: 'casteFY', lblHi: 'वित्तीय वर्ष', lblEn: 'Financial Year', lblHinglish: 'Financial Year', type: 'select', options: ['2026-27', '2025-26', '2024-25', 'Permanent'] },
+    { key: 'casteAuth', lblHi: 'जारीकर्ता प्राधिकरण', lblEn: 'Issuing Authority (CO / SDO / DM)', lblHinglish: 'Issuing Authority (CO / SDO / DM)', type: 'text' }
   ],
   income: [
-    { key: 'incomeCert', lbl: 'आय प्रमाण पत्र संख्या (Certificate No)', type: 'text' },
-    { key: 'incomeAmount', lbl: 'वार्षिक पारिवारिक आय ₹ (Annual Income)', type: 'number' },
-    { key: 'incomeFY', lbl: 'वित्तीय वर्ष (e.g., 2026-27)', type: 'select', options: ['2026-27', '2025-26', '2024-25'] }
+    { key: 'incomeCert', lblHi: 'आय प्रमाण पत्र संख्या', lblEn: 'Income Certificate No', lblHinglish: 'Income Certificate No', type: 'text' },
+    { key: 'incomeAmount', lblHi: 'वार्षिक पारिवारिक आय (₹)', lblEn: 'Annual Family Income (₹)', lblHinglish: 'Annual Family Income (₹)', type: 'number' },
+    { key: 'incomeFY', lblHi: 'वित्तीय वर्ष', lblEn: 'Financial Year', lblHinglish: 'Financial Year', type: 'select', options: ['2026-27', '2025-26', '2024-25'] }
   ],
   bonafide: [
-    { key: 'bonafideSchool', lbl: 'विद्यालय / महाविद्यालय नाम (Institution)', type: 'text' },
-    { key: 'bonafideClass', lbl: 'वर्तमान कक्षा / सत्र (Class / Semester)', type: 'text' },
-    { key: 'bonafideArea', lbl: 'क्षेत्र (JNVST 75% कोटा हेतु Rural / Urban)', type: 'select', options: ['Rural', 'Urban'] }
+    { key: 'bonafideSchool', lblHi: 'विद्यालय / महाविद्यालय का नाम', lblEn: 'School / College Name', lblHinglish: 'School / College Name', type: 'text' },
+    { key: 'bonafideClass', lblHi: 'वर्तमान कक्षा / सत्र', lblEn: 'Current Class / Semester', lblHinglish: 'Current Class / Semester', type: 'text' },
+    { key: 'bonafideArea', lblHi: 'क्षेत्र (JNVST ग्रामीण कोटा हेतु Rural / Urban)', lblEn: 'Area (Rural / Urban)', lblHinglish: 'Area (Rural / Urban)', type: 'select', options: ['Rural', 'Urban'] }
   ],
   tech: [
-    { key: 'techTrade', lbl: 'ट्रेड / ब्रांच (e.g., B.Tech CSE, ITI Electrician)', type: 'text' },
-    { key: 'techInst', lbl: 'संस्थान / विश्वविद्यालय (Institute / Univ)', type: 'text' },
-    { key: 'techRoll', lbl: 'पंजीकरण / रोल नंबर (Reg/Roll No)', type: 'text' },
-    { key: 'techPct', lbl: 'प्रतिशत / CGPA (Marks % / CGPA)', type: 'text' }
+    { key: 'techTrade', lblHi: 'ट्रेड / ब्रांच (जैसे B.Tech CSE, ITI)', lblEn: 'Trade / Branch (e.g. B.Tech CSE, ITI)', lblHinglish: 'Trade / Branch', type: 'text' },
+    { key: 'techInst', lblHi: 'संस्थान / विश्वविद्यालय', lblEn: 'Institute / University', lblHinglish: 'Institute / University', type: 'text' },
+    { key: 'techRoll', lblHi: 'पंजीकरण / रोल नंबर', lblEn: 'Registration / Roll Number', lblHinglish: 'Reg / Roll No', type: 'text' },
+    { key: 'techPct', lblHi: 'प्रतिशत / CGPA', lblEn: 'Percentage / CGPA', lblHinglish: 'Percentage / CGPA', type: 'text' }
   ],
   m10: [
-    { key: 'm10Board', lbl: 'बोर्ड का नाम (Board Name)', type: 'text' },
-    { key: 'm10Roll', lbl: 'रोल कोड व नंबर (Roll Code & No)', type: 'text' },
-    { key: 'm10Pct', lbl: 'कुल अंक % (Total Percentage)', type: 'text' }
+    { key: 'm10Board', lblHi: 'बोर्ड का नाम', lblEn: 'Board Name', lblHinglish: 'Board Name', type: 'text' },
+    { key: 'm10Roll', lblHi: 'रोल कोड व नंबर', lblEn: 'Roll Code & Number', lblHinglish: 'Roll Code & No', type: 'text' },
+    { key: 'm10Pct', lblHi: 'कुल अंक %', lblEn: 'Total Marks %', lblHinglish: 'Total Marks %', type: 'text' }
   ],
   m12: [
-    { key: 'm12Stream', lbl: 'संकाय (PCM / PCB / Commerce / Arts)', type: 'select', options: ['PCM', 'PCB', 'Commerce', 'Arts'] },
-    { key: 'm12Roll', lbl: 'रोल कोड व नंबर (Roll Code & No)', type: 'text' },
-    { key: 'm12Pct', lbl: 'कुल अंक % (Total Percentage)', type: 'text' }
+    { key: 'm12Stream', lblHi: 'संकाय', lblEn: 'Stream', lblHinglish: 'Stream', type: 'select', options: ['PCM', 'PCB', 'Commerce', 'Arts'] },
+    { key: 'm12Roll', lblHi: 'रोल कोड व नंबर', lblEn: 'Roll Code & Number', lblHinglish: 'Roll Code & No', type: 'text' },
+    { key: 'm12Pct', lblHi: 'कुल अंक %', lblEn: 'Total Marks %', lblHinglish: 'Total Marks %', type: 'text' }
   ],
   id: [
-    { key: 'aadhLast4', lbl: 'आधार अंतिम 4 अंक (Last 4 Digits)', type: 'text' },
-    { key: 'aadhDbtSeeded', lbl: 'क्या बैंक खाता आधार DBT सीडेड है?', type: 'checkbox' }
+    { key: 'aadhLast4', lblHi: 'आधार के अंतिम 4 अंक', lblEn: 'Aadhaar Last 4 Digits', lblHinglish: 'Aadhaar Last 4 Digits', type: 'text' },
+    { key: 'aadhDbtSeeded', lblHi: 'क्या बैंक खाता आधार DBT से जुड़ा है?', lblEn: 'Is bank account seeded with Aadhaar (NPCI DBT)?', lblHinglish: 'Kya bank account Aadhaar DBT seeded hai?', type: 'checkbox' }
   ]
 };
 
@@ -7597,21 +8065,24 @@ function openVaultEditModal(docKey) {
   currentEditVaultDocKey = docKey;
   const meta = VAULT_DOC_META[docKey] || { labelHi: docKey, labelEn: docKey };
   const titleEl = document.getElementById('ve-modal-title');
-  if (titleEl) titleEl.textContent = (currentLang === 'hi' ? meta.labelHi : meta.labelEn) + ' — ' + (currentLang === 'hi' ? 'अपडेट करें' : 'Edit');
+  const titleName = currentLang === 'hi' ? meta.labelHi : meta.labelEn;
+  const titleAct = currentLang === 'hi' ? 'अपडेट करें' : (currentLang === 'hinglish' ? 'Update Karein' : 'Update');
+  if (titleEl) titleEl.textContent = `${titleName} — ${titleAct}`;
 
   const fields = VAULT_EDIT_FIELDS[docKey] || [];
   const box = document.getElementById('ve-fields-container');
   if (box) {
     box.innerHTML = fields.map(f => {
       const val = vaultCredentials[f.key] !== undefined ? vaultCredentials[f.key] : '';
+      const fLbl = currentLang === 'hi' ? f.lblHi : (currentLang === 'hinglish' ? (f.lblHinglish || f.lblEn) : f.lblEn);
       if (f.type === 'select') {
         const opts = f.options.map(o => `<option value="${o}" ${String(val) === o ? 'selected' : ''}>${o}</option>`).join('');
-        return `<div><label class="form-label">${f.lbl}</label><select id="ve-inp-${f.key}" class="form-input">${opts}</select></div>`;
+        return `<div><label class="form-label">${fLbl}</label><select id="ve-inp-${f.key}" class="form-input">${opts}</select></div>`;
       }
       if (f.type === 'checkbox') {
-        return `<label style="display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;cursor:pointer;"><input type="checkbox" id="ve-inp-${f.key}" ${val ? 'checked' : ''} /> <span>${f.lbl}</span></label>`;
+        return `<label style="display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;cursor:pointer;"><input type="checkbox" id="ve-inp-${f.key}" ${val ? 'checked' : ''} /> <span>${fLbl}</span></label>`;
       }
-      return `<div><label class="form-label">${f.lbl}</label><input type="${f.type}" id="ve-inp-${f.key}" class="form-input" value="${val}" /></div>`;
+      return `<div><label class="form-label">${fLbl}</label><input type="${f.type}" id="ve-inp-${f.key}" class="form-input" value="${val}" /></div>`;
     }).join('');
   }
 
@@ -7654,7 +8125,9 @@ function saveVaultEdit() {
   closeVaultEditModal();
   renderVaultCards();
   renderVacanciesFeed();
-  showToast(currentLang === 'hi' ? "✅ दस्तावेज़ सहेजा गया और सत्यापित हो गया!" : "✅ Document saved & verified!");
+  showToast(currentLang === 'hi'
+    ? "✅ दस्तावेज़ सहेजा गया और सत्यापित हो गया!"
+    : (currentLang === 'hinglish' ? "✅ Document save aur verify ho gaya!" : "✅ Document saved & verified!"));
 }
 
 /* Custom Documents & Image Picker Helpers */
@@ -7731,7 +8204,7 @@ function saveCustomDocument() {
   const selectVal = document.getElementById('cd-preset-select').value;
   let title = selectVal;
   if (selectVal === 'Other') {
-    title = document.getElementById('cd-custom-title').value.trim() || "अन्य दस्तावेज़";
+    title = document.getElementById('cd-custom-title').value.trim() || (currentLang === 'hi' ? "अन्य दस्तावेज़" : "Other Document");
   }
   const numVal = document.getElementById('cd-number').value.trim();
   const extraVal = document.getElementById('cd-extra').value.trim();
@@ -7814,7 +8287,9 @@ function viewFullDocumentImage(docKey, docName) {
     if (vaultCustomDocs[idx]) photo = vaultCustomDocs[idx].photo || vaultDocPhotos[vaultCustomDocs[idx].id];
   }
   const titleEl = document.getElementById('txt-doc-viewer-title');
-  if (titleEl) titleEl.textContent = (docName || 'दस्तावेज़') + ' पूर्वावलोकन';
+  const fallbackDoc = currentLang === 'hi' ? 'दस्तावेज़' : 'Document';
+  const prevSuffix = currentLang === 'hi' ? 'पूर्वावलोकन' : 'Preview';
+  if (titleEl) titleEl.textContent = `${docName || fallbackDoc} — ${prevSuffix}`;
 
   const imgEl = document.getElementById('doc-viewer-img');
   const noImgEl = document.getElementById('doc-viewer-no-img');
@@ -7876,7 +8351,7 @@ function handleDocViewerUpload(event) {
     const noImgEl = document.getElementById('doc-viewer-no-img');
     if (imgEl) { imgEl.src = base64; imgEl.style.display = 'block'; }
     if (noImgEl) noImgEl.style.display = 'none';
-    showToast("दस्तावेज़ फ़ोटो सफलतापूर्वक सेव हो गया!");
+    showToast(currentLang === 'hi' ? "दस्तावेज़ फ़ोटो सफलतापूर्वक सहेजा गया!" : (currentLang === 'hinglish' ? "Document photo save ho gaya!" : "Document photo saved successfully!"));
   });
 }
 
@@ -7896,7 +8371,7 @@ function deleteCurrentDocPhoto() {
   renderVaultCards();
   renderVacanciesFeed();
   closeDocViewerModal();
-  showToast("दस्तावेज़ फ़ोटो हटा दिया गया");
+  showToast(currentLang === 'hi' ? "दस्तावेज़ फ़ोटो हटा दिया गया" : (currentLang === 'hinglish' ? "Document photo hata diya gaya" : "Document photo removed"));
 }
 
 /* ============================================================
@@ -7908,8 +8383,12 @@ const PRACTICE_SETS = [
     id: "school-navodaya-01",
     category: "SCHOOL",
     examTag: "JNVST & Sainik School (Class 6–9)",
+    examTag_hi: "नवोदय (JNVST) व सैनिक स्कूल (कक्षा 6–9)",
     title: "Navodaya & AISSEE Aptitude & Science - Set #01",
+    title_hi: "नवोदय व सैनिक स्कूल मानसिक योग्यता व विज्ञान - सेट #01",
     desc: "नवोदय विद्यालय एवं सैनिक स्कूल प्रवेश परीक्षा हेतु गणित, तार्किक योग्यता और विज्ञान प्रश्न",
+    desc_en: "Math, Mental Ability & Science PYQs for JNVST & Sainik School admissions",
+    desc_hinglish: "Navodaya aur Sainik School entrance ke liye Math, Reasoning & Science sets",
     totalQ: 5,
     timeMins: 10,
     questions: [
@@ -7969,8 +8448,12 @@ const PRACTICE_SETS = [
     id: "cse-gate-isro-01",
     category: "TECH_CSE",
     examTag: "GATE CS / ISRO SC / NIC Scientist-B",
+    examTag_hi: "GATE CS / ISRO / NIC साइंटिस्ट-B",
     title: "Core Computer Science (OS, DBMS, DSA, CN) - Set #01",
+    title_hi: "कोर कंप्यूटर साइंस (OS, DBMS, DSA, CN) - सेट #01",
     desc: "ISRO, DRDO, NIC Scientist-B, IBPS IT और GATE CSE हेतु कोर कंप्यूटर साइंस प्रश्न",
+    desc_en: "Core Computer Science MCQs for ISRO, DRDO, NIC Scientist-B, IBPS IT & GATE CSE",
+    desc_hinglish: "ISRO, DRDO, NIC Scientist-B aur GATE CSE ke core CS questions",
     totalQ: 5,
     timeMins: 10,
     questions: [
@@ -8031,8 +8514,12 @@ const PRACTICE_SETS = [
     id: "rrb-01",
     category: "RAILWAY",
     examTag: "Railway RRB NTPC / Group D",
+    examTag_hi: "रेलवे RRB NTPC / ग्रुप डी",
     title: "General Awareness & Science - Set #01",
-    desc: "भारतीय रेल, सामान्य विज्ञान, इतिहास और भूगोल के 10 महत्वपूर्ण PYQs",
+    title_hi: "सामान्य जागरूकता व विज्ञान - सेट #01",
+    desc: "भारतीय रेल, सामान्य विज्ञान, इतिहास और भूगोल के महत्वपूर्ण PYQs",
+    desc_en: "Important PYQs covering Indian Railways, General Science, History & Geography",
+    desc_hinglish: "Indian Railways, Science, History aur Geography ke important PYQs",
     totalQ: 10,
     timeMins: 10,
     questions: [
@@ -8092,8 +8579,12 @@ const PRACTICE_SETS = [
     id: "bpsc-01",
     category: "BPSC",
     examTag: "BPSC 69th & 70th CCE",
+    examTag_hi: "BPSC संयुक्त प्रतियोगिता परीक्षा (CCE)",
     title: "Bihar Special, History & Polity - Set #01",
+    title_hi: "बिहार विशेष, इतिहास व राजव्यवस्था - सेट #01",
     desc: "बिहार का इतिहास, 1857 क्रांति, चंपारण सत्याग्रह और संविधान के उच्च स्तरीय प्रश्न",
+    desc_en: "High-yield MCQs on Bihar History, 1857 Revolt, Champaran & Indian Polity",
+    desc_hinglish: "Bihar Special, 1857 Revolt, Champaran aur Polity ke selected PYQs",
     totalQ: 5,
     timeMins: 8,
     questions: [
@@ -8153,8 +8644,12 @@ const PRACTICE_SETS = [
     id: "upsc-01",
     category: "UPSC",
     examTag: "UPSC Civil Services Prelims",
+    examTag_hi: "UPSC सिविल सेवा (प्रारंभिक)",
     title: "Indian Polity & Governance - Set #01",
+    title_hi: "भारतीय राजव्यवस्था व शासन - सेट #01",
     desc: "संसद, संयुक्त अधिवेशन, अनुसूचियां और संविधान संशोधन पर आधारित प्रश्न",
+    desc_en: "Prelims-level MCQs on Parliament, Schedules, Articles & Constitutional Amendments",
+    desc_hinglish: "Parliament, Schedules aur Constitutional Amendments par high-level sawal",
     totalQ: 5,
     timeMins: 8,
     questions: [
@@ -8214,8 +8709,12 @@ const PRACTICE_SETS = [
     id: "ssc-cgl-01",
     category: "SSC_CGL",
     examTag: "SSC CGL / CHSL Tier-1",
+    examTag_hi: "SSC CGL / CHSL टियर-1",
     title: "General Intelligence & Awareness - Set #01",
+    title_hi: "सामान्य बुद्धिमत्ता व जागरूकता - सेट #01",
     desc: "संविधान की सूचियां, राष्ट्रीय दिवस और सामान्य विज्ञान पर केंद्रित प्रश्न",
+    desc_en: "Tier-1 practice covering Constitution Schedules, National Days & General Science",
+    desc_hinglish: "Constitution Schedules, National Days aur Science Tier-1 practice set",
     totalQ: 5,
     timeMins: 8,
     questions: [
@@ -8275,8 +8774,12 @@ const PRACTICE_SETS = [
     id: "ssc-gd-01",
     category: "SSC_GD",
     examTag: "SSC GD Constable / Police",
+    examTag_hi: "SSC GD कांस्टेबल व पुलिस",
     title: "General Knowledge & Static GK - Set #01",
+    title_hi: "सामान्य ज्ञान व स्टैटिक GK - सेट #01",
     desc: "भारत की नदियां, राष्ट्रीय उद्यान, सीमाएं और महत्वपूर्ण ऐतिहासिक तथ्य",
+    desc_en: "Static GK questions on Indian Rivers, National Parks, Borders & Polity",
+    desc_hinglish: "Indian Rivers, National Parks, Borders aur GK ke imp MCQs",
     totalQ: 5,
     timeMins: 8,
     questions: [
@@ -8354,31 +8857,39 @@ function filterPracticeSets(cat, btnEl) {
 function renderPracticeSetsGrid() {
   const container = document.getElementById('practice-sets-grid');
   if (!container) return;
+  const d = I18N[currentLang] || I18N.hi;
+  const isHi = currentLang === 'hi';
+  const isHg = currentLang === 'hinglish';
 
   let sets = PRACTICE_SETS;
   if (activePracticeCategory !== 'ALL') {
     sets = sets.filter(s => s.category === activePracticeCategory);
   }
 
-  container.innerHTML = sets.map(s => `
+  container.innerHTML = sets.map(s => {
+    const tagTxt = isHi ? (s.examTag_hi || s.examTag) : s.examTag;
+    const titleTxt = isHi ? (s.title_hi || s.title) : s.title;
+    const descTxt = isHi ? s.desc : (isHg ? (s.desc_hinglish || s.desc_en || s.desc) : (s.desc_en || s.desc));
+    return `
     <div class="practice-set-card" onclick="startPracticeSet('${s.id}')">
       <div>
         <div class="pset-header">
-          <span class="pset-badge-tag">${s.examTag}</span>
-          <span style="font-size:11px;font-weight:700;color:var(--text-dim);">⏱️ ${s.timeMins} मिनट</span>
+          <span class="pset-badge-tag">${tagTxt}</span>
+          <span style="font-size:11px;font-weight:700;color:var(--text-dim);">⏱️ ${s.timeMins} ${d.psetMinUnit || 'mins'}</span>
         </div>
-        <h4 class="pset-title" style="margin-top:6px;">${s.title}</h4>
-        <p class="pset-desc">${s.desc}</p>
+        <h4 class="pset-title" style="margin-top:6px;">${titleTxt}</h4>
+        <p class="pset-desc">${descTxt}</p>
       </div>
 
       <div class="pset-meta-row" style="margin-top:8px;">
-        <span>📝 ${s.questions.length} प्रश्न (Questions)</span>
+        <span>📝 ${s.questions.length} ${d.psetQUnit || 'Questions'}</span>
         <button class="btn-start-pset" onclick="startPracticeSet('${s.id}'); event.stopPropagation();">
-          <span>शुरू करें →</span>
+          <span>${d.psetStartBtn || 'Start Test →'}</span>
         </button>
       </div>
     </div>
-  `).join('');
+  `;
+  }).join('');
 }
 
 function startPracticeSet(setId) {
@@ -8390,10 +8901,11 @@ function startPracticeSet(setId) {
   currentSetScore = 0;
   currentSetAnswered = false;
 
+  const isHi = currentLang === 'hi';
   const setTagEl = document.getElementById('qm-set-tag');
-  if (setTagEl) setTagEl.textContent = pset.examTag;
+  if (setTagEl) setTagEl.textContent = isHi ? (pset.examTag_hi || pset.examTag) : pset.examTag;
   const setTitleEl = document.getElementById('qm-set-title');
-  if (setTitleEl) setTitleEl.textContent = pset.title;
+  if (setTitleEl) setTitleEl.textContent = isHi ? (pset.title_hi || pset.title) : pset.title;
 
   const actBody = document.getElementById('qm-active-body');
   if (actBody) actBody.style.display = 'flex';
@@ -8412,18 +8924,21 @@ function startPracticeSet(setId) {
 function loadQuizModalQuestion(qIdx) {
   currentSetQIndex = qIdx;
   currentSetAnswered = false;
+  const d = I18N[currentLang] || I18N.hi;
+  const isHi = currentLang === 'hi';
 
   const q = currentActiveSet.questions[qIdx];
   const total = currentActiveSet.questions.length;
 
-  document.getElementById('qm-q-counter').textContent = `Q ${qIdx + 1}/${total}`;
-  document.getElementById('qm-score-badge').textContent = `Score: ${currentSetScore}`;
+  const qPrefix = isHi ? 'प्र.' : 'Q';
+  const scoreLbl = isHi ? 'अंक:' : 'Score:';
+  document.getElementById('qm-q-counter').textContent = `${qPrefix} ${qIdx + 1}/${total}`;
+  document.getElementById('qm-score-badge').textContent = `${scoreLbl} ${currentSetScore}`;
 
-  const isEn = currentLang === 'en';
-  const qText = isEn && q.question_en ? q.question_en : q.question;
-  const opts = isEn && q.options_en ? q.options_en : q.options;
+  const qText = isHi ? q.question : (q.question_en || q.question);
+  const opts = isHi ? q.options : (q.options_en || q.options);
 
-  document.getElementById('qm-q-text').textContent = `Q${qIdx + 1}. ${qText}`;
+  document.getElementById('qm-q-text').textContent = `${qPrefix}${qIdx + 1}. ${qText}`;
 
   const optsContainer = document.getElementById('qm-options');
   optsContainer.innerHTML = opts.map((opt, i) => `
@@ -8439,13 +8954,17 @@ function loadQuizModalQuestion(qIdx) {
 
   const btnNext = document.getElementById('qm-btn-next');
   if (btnNext) {
-    btnNext.textContent = (qIdx + 1 === total) ? "परिणाम देखें (View Scorecard) 🏆" : "अगला प्रश्न → (Next Question)";
+    btnNext.textContent = (qIdx + 1 === total)
+      ? (d.qmBtnScorecard || "View Scorecard 🏆")
+      : (d.qmBtnNext || "Next Question →");
   }
 }
 
 function handleQuizModalAnswer(selectedIdx) {
   if (currentSetAnswered) return;
   currentSetAnswered = true;
+  const d = I18N[currentLang] || I18N.hi;
+  const isHi = currentLang === 'hi';
 
   const q = currentActiveSet.questions[currentSetQIndex];
   let correctIdx = q.answerIndex;
@@ -8469,22 +8988,25 @@ function handleQuizModalAnswer(selectedIdx) {
 
   if (isCorrect) {
     currentSetScore++;
-    document.getElementById('qm-score-badge').textContent = `Score: ${currentSetScore}`;
+    const scoreLbl = isHi ? 'अंक:' : 'Score:';
+    document.getElementById('qm-score-badge').textContent = `${scoreLbl} ${currentSetScore}`;
   }
 
-  const exp = (currentLang === 'en' && q.explain_en) ? q.explain_en : q.explain;
+  const exp = isHi ? q.explain : (q.explain_en || q.explain);
   const expBox = document.getElementById('qm-explain-box');
   if (expBox) {
     const icon = isCorrect ? '✅' : '❌';
-    const statusTxt = isCorrect ? 'सही उत्तर!' : 'गलत उत्तर!';
+    const statusTxt = isCorrect ? (d.qmCorrectWord || 'Correct!') : (d.qmWrongWord || 'Incorrect!');
+    const corrOptLbl = d.qmCorrectOptLbl || 'Correct Option:';
+    const expLbl = d.qmExplainLbl || '💡 Explanation:';
     expBox.innerHTML = `
       <div style="font-weight:800;margin-bottom:4px;font-size:13px;color:${isCorrect ? '#15803d' : '#b91c1c'};display:flex;align-items:center;gap:6px;">
         <span>${icon}</span>
         <span>${statusTxt}</span>
-        <span style="font-weight:600;font-size:11.5px;color:var(--text-muted);margin-left:auto;">(Correct Option: <strong>${String.fromCharCode(65 + correctIdx)}</strong>)</span>
+        <span style="font-weight:600;font-size:11.5px;color:var(--text-muted);margin-left:auto;">(${corrOptLbl} <strong>${String.fromCharCode(65 + correctIdx)}</strong>)</span>
       </div>
       <div style="font-size:12px;line-height:1.45;color:var(--text-main);">
-        <strong>💡 स्पष्टीकरण:</strong> ${exp}
+        <strong>${expLbl}</strong> ${exp}
       </div>
     `;
     expBox.classList.add('show');
@@ -8503,6 +9025,7 @@ function nextQuizModalQuestion() {
 }
 
 function showQuizScoreSummary() {
+  const d = I18N[currentLang] || I18N.hi;
   const total = currentActiveSet.questions.length;
   const correct = currentSetScore;
   const pct = Math.round((correct / total) * 100);
@@ -8518,13 +9041,13 @@ function showQuizScoreSummary() {
 
   const evalEl = document.getElementById('sc-eval-badge');
   if (pct >= 80) {
-    evalEl.textContent = "🌟 Exam Ready! (शानदार तैयारी - परीक्षा हेतु तैयार)";
+    evalEl.textContent = d.scEvalHigh || "🌟 Exam Ready!";
     evalEl.style.color = "#15803d";
   } else if (pct >= 50) {
-    evalEl.textContent = "👍 Good Effort! (अच्छा प्रयास - थोड़े और अभ्यास की आवश्यकता)";
+    evalEl.textContent = d.scEvalMid || "👍 Good Effort!";
     evalEl.style.color = "#2563eb";
   } else {
-    evalEl.textContent = "📖 Needs Improvement (कम अंक - पुनः अभ्यास करें)";
+    evalEl.textContent = d.scEvalLow || "📖 Needs Improvement";
     evalEl.style.color = "#b91c1c";
   }
 }
@@ -8558,21 +9081,33 @@ function renderCommunityPosts() {
   }
 
   container.innerHTML = communityPosts.map(p => {
-    const title = (currentLang === 'en' && p.title_en) ? p.title_en : ((currentLang === 'hinglish' && p.title_hinglish) ? p.title_hinglish : p.title);
-    const desc = (currentLang === 'en' && p.desc_en) ? p.desc_en : ((currentLang === 'hinglish' && p.desc_hinglish) ? p.desc_hinglish : p.desc);
-    const author = (currentLang === 'en' && p.author_en) ? p.author_en : ((currentLang === 'hinglish' && p.author_hinglish) ? p.author_hinglish : p.author);
-    const cat = (currentLang === 'en' && p.category_en) ? p.category_en : ((currentLang === 'hinglish' && p.category_hinglish) ? p.category_hinglish : p.category);
-    const time = (currentLang === 'en' ? 'Just now' : (currentLang === 'hi' ? 'अभी-अभी' : 'Abhi-abhi'));
-    const displayTime = p.time === "अभी-अभी" ? time : p.time;
+    const isEn = currentLang === 'en';
+    const isHg = currentLang === 'hinglish';
+    const isHi = currentLang === 'hi';
+    const title = (isEn && p.title_en) ? p.title_en : ((isHg && p.title_hinglish) ? p.title_hinglish : p.title);
+    const desc = (isEn && p.desc_en) ? p.desc_en : ((isHg && p.desc_hinglish) ? p.desc_hinglish : p.desc);
+    const author = (isEn && p.author_en) ? p.author_en : ((isHg && p.author_hinglish) ? p.author_hinglish : p.author);
+    const catMapEn = { '❓ फ़ॉर्म डाउट': '❓ Application Form Doubt', '📢 परीक्षा अपडेट': '📢 Latest Exam Update', '📚 तैयारी व रणनीति': '📚 Preparation & Strategy' };
+    const catMapHg = { '❓ फ़ॉर्म डाउट': '❓ Form Doubt', '📢 परीक्षा अपडेट': '📢 Latest Exam Update', '📚 तैयारी व रणनीति': '📚 Preparation & Strategy' };
+    const cat = (isEn && p.category_en) ? p.category_en : ((isHg && p.category_hinglish) ? p.category_hinglish : ((isEn && catMapEn[p.category]) || (isHg && catMapHg[p.category]) || p.category));
+    const time = (isEn ? 'Just now' : (isHi ? 'अभी-अभी' : 'Abhi-abhi'));
+    const displayTime = (p.time === "अभी-अभी" || p.time === "Just now" || p.time === "Abhi-abhi")
+      ? time
+      : ((isEn && p.time_en) ? p.time_en : ((isHg && p.time_hinglish) ? p.time_hinglish : p.time));
 
     let recentReplyHtml = '';
     if (p.replies && p.replies.length > 0) {
       const rep = p.replies[0];
-      const repAuthor = (currentLang === 'en' && rep.author === 'अभ्यर्थी') ? 'Aspirant' : rep.author;
+      const repAuthor = (isEn && rep.author_en)
+        ? rep.author_en
+        : ((isHg && rep.author_hinglish)
+          ? rep.author_hinglish
+          : ((rep.author === 'अभ्यर्थी' || rep.author === 'Aspirant') ? (isHi ? 'अभ्यर्थी' : 'Aspirant') : rep.author));
+      const repText = (isEn && rep.text_en) ? rep.text_en : ((isHg && rep.text_hinglish) ? rep.text_hinglish : rep.text);
       recentReplyHtml = `
         <div style="background:var(--bg-card-subtle);border-radius:var(--radius-md);padding:8px 10px;margin-top:4px;font-size:11.5px;">
           <div style="font-weight:800;color:var(--text-dim);margin-bottom:3px;">${d.lblRecentReply || 'Latest Reply'} (${repAuthor}):</div>
-          <div>${rep.text}</div>
+          <div>${repText}</div>
         </div>
       `;
     }
@@ -8894,14 +9429,15 @@ function openJobDetailsModal(jobId) {
   const scopeEl = document.getElementById('jm-scope');
   if (scopeEl) {
     scopeEl.className = 'vc-chip ' + (isCentral ? 'vac-scope central' : 'vac-scope state');
-    scopeEl.textContent = isCentral ? '🏛️ ' + (d.scopeCentral || 'Central') : '📍 ' + (vac.state || 'State');
+    scopeEl.textContent = isCentral ? '🏛️ ' + (d.scopeCentral || 'Central') : '📍 ' + getStateShort(vac.state || 'State');
   }
   const stgEl = document.getElementById('jm-stage');
   if (stgEl) stgEl.textContent = '📌 ' + getStageBadgeLabel(vac);
 
-  const verDate = (vac.verification && vac.verification.last_verified) || formatDateDisplay(vac.startDate) || 'Active Cycle';
+  const rawVer = (vac.verification && vac.verification.last_verified) || formatDateDisplay(vac.startDate) || '';
+  const verDate = rawVer || (currentLang === 'hi' ? 'सक्रिय चक्र' : 'Active Cycle');
   const verEl = document.getElementById('jm-verified');
-  if (verEl) verEl.textContent = `✓ Verified: ${verDate}`;
+  if (verEl) verEl.textContent = `${d.jmVerifiedPrefix || '✓ Verified:'} ${verDate}`;
 
   // Parent Mode Plain-Language Tip Banner
   const guideBanner = document.getElementById('jm-guidance-banner');
@@ -8910,9 +9446,18 @@ function openJobDetailsModal(jobId) {
     if (activeAudienceMode === 'parent' || vac.category === 'school_admission' || vac.category === 'scholarship') {
       guideBanner.style.display = 'flex';
       const dobTxt = (vac.eligibility && vac.eligibility.dob_min)
-        ? `जन्मतिथि ${formatDateDisplay(vac.eligibility.dob_min)} से ${formatDateDisplay(vac.eligibility.dob_max)} के बीच होनी चाहिए।`
-        : 'नियमानुसार आयु कट-ऑफ जांचें।';
-      guideBanner.innerHTML = `<span>👨‍👩‍👧</span><div><strong>${currentLang === 'hi' ? 'अभिभावक गाइड:' : 'Parent Summary:'}</strong> ${dobTxt} ${vaultEval.leadAlertText || `कुल ${vaultEval.readyCount}/${vaultEval.totalCount} जरूरी दस्तावेज़ आपके वॉल्ट में तैयार हैं।`}</div>`;
+        ? (currentLang === 'hi'
+          ? `जन्मतिथि ${formatDateDisplay(vac.eligibility.dob_min)} से ${formatDateDisplay(vac.eligibility.dob_max)} के बीच होनी चाहिए।`
+          : (currentLang === 'hinglish'
+            ? `DOB ${formatDateDisplay(vac.eligibility.dob_min)} se ${formatDateDisplay(vac.eligibility.dob_max)} ke beech honi chahiye.`
+            : `Candidate DOB must fall between ${formatDateDisplay(vac.eligibility.dob_min)} and ${formatDateDisplay(vac.eligibility.dob_max)}.`))
+        : (currentLang === 'hi'
+          ? 'नियमानुसार आयु कट-ऑफ जांचें।'
+          : (currentLang === 'hinglish' ? 'Niyam ke hisaab se age cutoff check karein.' : 'Verify age cut-off criteria per official notice.'));
+      const fallbackDocsReady = currentLang === 'hi'
+        ? `कुल ${vaultEval.readyCount}/${vaultEval.totalCount} जरूरी दस्तावेज़ आपके वॉल्ट में तैयार हैं।`
+        : `${vaultEval.readyCount}/${vaultEval.totalCount} required documents are ready in your Vault.`;
+      guideBanner.innerHTML = `<span>👨‍👩‍👧</span><div><strong>${d.jmParentSummaryLbl || 'Parent Summary:'}</strong> ${dobTxt} ${vaultEval.leadAlertText || fallbackDocsReady}</div>`;
     } else {
       guideBanner.style.display = 'none';
     }
@@ -8921,7 +9466,9 @@ function openJobDetailsModal(jobId) {
   // Downstream Scope Card ("Iske Baad Kya?")
   const downCard = document.getElementById('jm-downstream-card');
   const downText = document.getElementById('jm-downstream-text');
-  const ds = (currentLang === 'hi' && vac.downstream_scope_hi) ? vac.downstream_scope_hi : (vac.downstream_scope || '');
+  const ds = (currentLang === 'hi' && vac.downstream_scope_hi)
+    ? vac.downstream_scope_hi
+    : ((currentLang === 'hinglish' && vac.downstream_scope_hinglish) ? vac.downstream_scope_hinglish : (vac.downstream_scope || ''));
   if (downCard && downText) {
     if (ds) {
       downCard.style.display = 'flex';
@@ -8931,9 +9478,12 @@ function openJobDetailsModal(jobId) {
     }
   }
 
-  const postsStr = (currentLang === 'hi' && vac.vacancies_hi) ? vac.vacancies_hi : ((currentLang === 'hinglish' && vac.vacancies_hinglish) ? vac.vacancies_hinglish : (vac.vacancies || vac.posts || 'Official Notice'));
+  const postsFallback = currentLang === 'hi' ? 'आधिकारिक सूचना' : 'Official Notice';
+  const postsStr = (currentLang === 'hi' && vac.vacancies_hi) ? vac.vacancies_hi : ((currentLang === 'hinglish' && vac.vacancies_hinglish) ? vac.vacancies_hinglish : (vac.vacancies || vac.posts || postsFallback));
   document.getElementById('jm-vacancies').textContent = postsStr;
-  document.getElementById('jm-status').textContent = vac.status || 'Active';
+  const rawStatus = vac.status || 'Active';
+  const statusMapHi = { Active: 'सक्रिय', 'Upcoming Cycle': 'आगामी चक्र', Declared: 'घोषित', Available: 'उपलब्ध', Closed: 'समाप्त' };
+  document.getElementById('jm-status').textContent = currentLang === 'hi' ? (statusMapHi[rawStatus] || rawStatus) : rawStatus;
 
   const evalResult = evaluateVacancy(vac);
   const eligEl = document.getElementById('jm-eligibility');
@@ -8949,7 +9499,8 @@ function openJobDetailsModal(jobId) {
     if (stages.length > 0) {
       stepperEl.innerHTML = stages.map(s => {
         const sTitle = (currentLang === 'en' && s.titleEn) ? s.titleEn : ((currentLang === 'hinglish' && s.titleHinglish) ? s.titleHinglish : (s.titleHi || s.name || s.title || s.stage));
-        const sDate = (currentLang === 'en' && s.dateEn) ? s.dateEn : ((currentLang === 'hinglish' && s.dateHinglish) ? s.dateHinglish : (s.dateHi || s.date || 'Check Notice'));
+        const dateFallback = currentLang === 'hi' ? 'विज्ञप्ति देखें' : 'Check Notice';
+        const sDate = (currentLang === 'en' && s.dateEn) ? s.dateEn : ((currentLang === 'hinglish' && s.dateHinglish) ? s.dateHinglish : (s.dateHi || s.date || dateFallback));
         const isCompleted = s.status === 'completed';
         const isActive = s.status === 'active';
         return `
@@ -8961,37 +9512,53 @@ function openJobDetailsModal(jobId) {
         `;
       }).join('');
     } else {
-      stepperEl.innerHTML = `<div style="font-size:11px;color:var(--text-dim);padding:8px 0;">भर्ती चक्र आधिकारिक सूचना के अनुसार सक्रिय है।</div>`;
+      stepperEl.innerHTML = `<div style="font-size:11px;color:var(--text-dim);padding:8px 0;">${currentLang === 'hi' ? 'भर्ती चक्र आधिकारिक सूचना के अनुसार सक्रिय है।' : (currentLang === 'hinglish' ? 'Recruitment cycle official notice ke hisaab se active hai.' : 'Recruitment cycle is active as per official notification.')}</div>`;
     }
   }
 
   // Qualification & DOB / Age Limit + Income Limit + Quotas
-  const eduStr = (currentLang === 'hi' && vac.minEduLabel_hi) ? vac.minEduLabel_hi : (vac.minEduLabel || vac.qualification || 'As per notice');
+  const eduFallback = currentLang === 'hi' ? 'नियमानुसार' : 'As per notice';
+  const eduStr = (currentLang === 'hi' && vac.minEduLabel_hi)
+    ? vac.minEduLabel_hi
+    : ((currentLang === 'hinglish' && vac.minEduLabel_hinglish) ? vac.minEduLabel_hinglish : (vac.minEduLabel || vac.qualification || eduFallback));
   document.getElementById('jm-qualification').textContent = eduStr;
 
   const ageEl = document.getElementById('jm-age-limit');
   if (ageEl) {
     if (vac.eligibility && (vac.eligibility.dob_min || vac.eligibility.dob_max)) {
-      ageEl.textContent = `DOB: ${formatDateDisplay(vac.eligibility.dob_min || '--')} – ${formatDateDisplay(vac.eligibility.dob_max || '--')}`;
+      const dobLbl = currentLang === 'hi' ? 'जन्मतिथि:' : 'DOB:';
+      ageEl.textContent = `${dobLbl} ${formatDateDisplay(vac.eligibility.dob_min || '--')} – ${formatDateDisplay(vac.eligibility.dob_max || '--')}`;
     } else if (vac.maxAge && typeof vac.maxAge === 'object') {
       const minAge = vac.minAge || 18;
       ageEl.textContent = `${minAge}–${vac.maxAge.GENERAL_MALE || 35} (UR) / ${vac.maxAge.BC_OBC2_MALE || 38} (OBC) / ${vac.maxAge.SC_MALE || 40} (SC/ST)`;
     } else {
-      ageEl.textContent = 'As per Official Notification Rules';
+      ageEl.textContent = currentLang === 'hi' ? 'आधिकारिक अधिसूचना के नियमानुसार' : 'As per Official Notification Rules';
     }
   }
 
   const catBox = document.getElementById('jm-category-box');
   if (catBox) {
-    const qText = (vac.eligibility && vac.eligibility.quotas) || 'SC/ST (+5 yrs), OBC-NCL (+3 yrs), EWS/PwD as per central/state rules';
-    const incText = (vac.eligibility && vac.eligibility.income_limit) ? ` · <strong>Income Ceiling:</strong> ${vac.eligibility.income_limit}` : '';
-    catBox.innerHTML = `<div><strong>🎯 पात्रता एवं आरक्षण (Eligibility & Quotas):</strong> ${evalResult.details}</div><div style="margin-top:4px;color:var(--text-dim);">${qText}${incText}</div>`;
+    const defaultQuotas = currentLang === 'hi'
+      ? 'केंद्रीय व राज्य नियमों के अनुसार SC/ST (+5 वर्ष), OBC-NCL (+3 वर्ष), EWS व दिव्यांग आरक्षण लागू।'
+      : (currentLang === 'hinglish'
+        ? 'Central/State rules ke hisaab se SC/ST (+5 yrs), OBC-NCL (+3 yrs), EWS/PwD relaxation lagu.'
+        : 'SC/ST (+5 yrs), OBC-NCL (+3 yrs), EWS/PwD relaxation applies per central/state rules.');
+    const qText = (currentLang === 'hi' && vac.eligibility && vac.eligibility.quotas_hi)
+      ? vac.eligibility.quotas_hi
+      : ((vac.eligibility && vac.eligibility.quotas) || defaultQuotas);
+    const incLbl = currentLang === 'hi' ? 'आय सीमा:' : 'Income Ceiling:';
+    const incText = (vac.eligibility && vac.eligibility.income_limit) ? ` · <strong>${incLbl}</strong> ${vac.eligibility.income_limit}` : '';
+    const eligBoxTitle = currentLang === 'hi' ? '🎯 पात्रता एवं आरक्षण:' : '🎯 Eligibility & Quotas:';
+    catBox.innerHTML = `<div><strong>${eligBoxTitle}</strong> ${evalResult.details}</div><div style="margin-top:4px;color:var(--text-dim);">${qText}${incText}</div>`;
   }
 
-  const startDateStr = (vac.timeline && vac.timeline.application_start) || vac.startDate || vac.start_date || 'Announced';
-  const lastDateStr = (vac.timeline && vac.timeline.application_end) || vac.lastDate || vac.last_date || 'Check Notice';
-  const examDateStr = (vac.timeline && vac.timeline.exam_date) || 'See Official Notice';
-  const feeStr = (currentLang === 'hi' && vac.fee_hi) ? vac.fee_hi : (vac.fee || 'As per notification');
+  const startDateStr = (vac.timeline && vac.timeline.application_start) || vac.startDate || vac.start_date || (currentLang === 'hi' ? 'घोषित' : 'Announced');
+  const lastDateStr = (vac.timeline && vac.timeline.application_end) || vac.lastDate || vac.last_date || (currentLang === 'hi' ? 'सूचना देखें' : 'Check Notice');
+  const examDateStr = (vac.timeline && vac.timeline.exam_date) || (d.jmSeeNotice || 'See Official Notice');
+  const feeFallback = currentLang === 'hi' ? 'अधिसूचना के अनुसार' : 'As per notification';
+  const feeStr = (currentLang === 'hi' && vac.fee_hi)
+    ? vac.fee_hi
+    : ((currentLang === 'hinglish' && vac.fee_hinglish) ? vac.fee_hinglish : (vac.fee || feeFallback));
 
   document.getElementById('jm-start-date').textContent = formatDateDisplay(startDateStr);
   document.getElementById('jm-last-date').textContent = formatDateDisplay(lastDateStr);
@@ -9016,11 +9583,14 @@ function openJobDetailsModal(jobId) {
 
   const docsListEl = document.getElementById('jm-docs-list');
   if (docsListEl) {
+    const readyTxt = d.docReady || (currentLang === 'hi' ? 'तैयार' : 'Ready');
+    const renewTxt = currentLang === 'hi' ? 'नवीनीकरण' : (currentLang === 'hinglish' ? 'Renew FY' : 'Renew FY');
+    const addTxt = currentLang === 'hi' ? '+ वॉल्ट में जोड़ें' : (currentLang === 'hinglish' ? '+ Vault Mein Jodein' : '+ Add in Vault');
     docsListEl.innerHTML = vaultEval.statuses.map(st => {
       const icon = st.ready ? '✅' : (st.expiredFY ? '⚠️' : '❌');
       const actionBadge = st.ready
-        ? `<span class="rd-badge" style="background:#dcfce7;color:#15803d;">Ready</span>`
-        : `<button type="button" onclick="closeJobDetailsModalSilently();switchTab('vault');openVaultEditModal('${st.key}');" class="rd-badge" style="background:#fef3c7;color:#b45309;border:none;cursor:pointer;">${st.expiredFY ? 'Renew FY' : '+ Add in Vault'}</button>`;
+        ? `<span class="rd-badge" style="background:#dcfce7;color:#15803d;">${readyTxt}</span>`
+        : `<button type="button" onclick="closeJobDetailsModalSilently();switchTab('vault');openVaultEditModal('${st.key}');" class="rd-badge" style="background:#fef3c7;color:#b45309;border:none;cursor:pointer;">${st.expiredFY ? renewTxt : addTxt}</button>`;
       return `
         <div class="rd-item">
           <span class="rd-check">${icon}</span>
@@ -9087,7 +9657,11 @@ function handleReportOutdatedInfo() {
   try { reported = JSON.parse(localStorage.getItem(REPORTED_KEY) || '[]'); } catch(e) {}
   if (!reported.includes(activeModalJobId)) reported.push(activeModalJobId);
   localStorage.setItem(REPORTED_KEY, JSON.stringify(reported));
-  showToast(currentLang === 'hi' ? "🚩 धन्यवाद! आधिकारिक स्रोत लिंक से ताज़ा तिथि अवश्य सत्यापित करें।" : "🚩 Flagged for review! Verify final dates on the official link above.");
+  showToast(currentLang === 'hi'
+    ? "🚩 धन्यवाद! आधिकारिक स्रोत लिंक से ताज़ा तिथि अवश्य सत्यापित करें।"
+    : (currentLang === 'hinglish'
+      ? "🚩 Shukriya! Official link par final dates zaroor verify karein."
+      : "🚩 Flagged for review! Verify final dates on the official link above."));
 }
 
 /* ============================================================
@@ -9097,25 +9671,40 @@ const WHATIF_TRACKS = {
   after_5_8: [
     {
       title: "JNVST (Navodaya Vidyalaya Class 6 / 9)",
+      title_hi: "नवोदय विद्यालय प्रवेश परीक्षा (JNVST कक्षा 6 / 9)",
       nodes: ["Class 5/8", "JNVST Exam", "Free CBSE Cl 6–12", "JEE/NEET/CUET Foundation"],
+      nodes_hi: ["कक्षा 5/8", "JNVST परीक्षा", "मुफ़्त CBSE कक्षा 6–12", "JEE/NEET/CUET तैयारी"],
       salary: "₹0 Fees + ₹6L–10L Residential Value",
+      salary_hi: "₹0 फीस + ₹6–10 लाख आवासीय शिक्षा मूल्य",
       desc: "75% ग्रामीण और 33% छात्रा आरक्षण। मुफ्त छात्रावास, भोजन व CBSE बोर्ड शिक्षा।",
+      desc_en: "75% Rural & 33% Girl reservation. Free hostel, meals & CBSE board education.",
+      desc_hinglish: "75% Rural aur 33% Girl quota. Free hostel, food & CBSE education.",
       docs: ["birth", "dom", "caste", "bonafide"],
       stageFilter: "class_1_8"
     },
     {
       title: "Sainik School (AISSEE) / Military School",
+      title_hi: "सैनिक स्कूल (AISSEE) व मिलिट्री स्कूल",
       nodes: ["Class 5/8", "AISSEE Exam", "CBSE Sainik School", "UPSC NDA Officer"],
+      nodes_hi: ["कक्षा 5/8", "AISSEE परीक्षा", "CBSE सैनिक स्कूल", "UPSC NDA अधिकारी"],
       salary: "Scholarship Slabs + Officer Track",
+      salary_hi: "छात्रवृत्ति सहायता + रक्षा अधिकारी मार्ग",
       desc: "सेना एवं रक्षा सेवाओं में अधिकारी बनने के लिए सर्वश्रेष्ठ प्रारंभिक अनुशासन व शिक्षा।",
+      desc_en: "Premier foundation & discipline pathway toward Defence Officer academies.",
+      desc_hinglish: "Defence Officer banne ke liye best residential school education.",
       docs: ["birth", "dom", "caste", "bonafide"],
       stageFilter: "class_1_8"
     },
     {
       title: "NMMSS National Scholarship (Class 8 → 9–12)",
+      title_hi: "NMMSS राष्ट्रीय छात्रवृत्ति (कक्षा 8 → 9–12)",
       nodes: ["Class 8 Govt School", "NMMS Exam", "Class 9–12 DBT", "Board & UG Prep"],
+      nodes_hi: ["सरकारी स्कूल कक्षा 8", "NMMS परीक्षा", "कक्षा 9–12 DBT", "बोर्ड व स्नातक तैयारी"],
       salary: "₹12,000 / Year (₹48,000 Total DBT)",
+      salary_hi: "₹12,000/वर्ष (कुल ₹48,000 DBT सहायता)",
       desc: "आर्थिक रूप से कमजोर मेधावी छात्रों को कक्षा 9 से 12 तक ₹1,000/माह छात्रवृत्ति।",
+      desc_en: "₹1,000/month Merit-cum-Means scholarship from Class 9 through Class 12.",
+      desc_hinglish: "Merit students ko Class 9 se 12 tak ₹1,000/month scholarship.",
       docs: ["income", "caste", "bonafide", "id"],
       stageFilter: "class_9_10"
     }
@@ -9123,33 +9712,53 @@ const WHATIF_TRACKS = {
   after_10: [
     {
       title: "10th → ITI (Electrician / Fitter / COPA — 2 Yrs)",
+      title_hi: "10वीं के बाद → ITI (इलेक्ट्रीशियन / फिटर / COPA — 2 वर्ष)",
       nodes: ["10th Pass", "Govt ITI", "RRB ALP / Technician", "PSU Apprentice"],
+      nodes_hi: ["10वीं पास", "सरकारी ITI", "रेलवे ALP / तकनीशियन", "PSU अप्रेंटिस"],
       salary: "₹28,000 – ₹58,000 / month Starting Govt Pay",
+      salary_hi: "₹28,000 – ₹58,000/माह प्रारंभिक सरकारी वेतन",
       desc: "कम समय में तकनीकी कौशल प्राप्त कर रेलवे लोको पायलट, टेक्नीशियन व बिजली विभाग में सीधी नौकरी।",
+      desc_en: "Short technical trade route into Railway ALP, Technicians & State Power Utilities.",
+      desc_hinglish: "Technical skill ke saath Railway ALP, Technician aur Bijli vibhag mein seedhi naukri.",
       docs: ["m10", "dom", "caste", "id"],
       stageFilter: "class_11_12"
     },
     {
       title: "10th → Polytechnic Diploma (3 Yrs Engg)",
+      title_hi: "10वीं के बाद → पॉलिटेक्निक डिप्लोमा (3 वर्षीय इंजीनियरिंग)",
       nodes: ["10th Pass", "DCECE / JEECUP", "3-Yr Diploma", "RRB JE / SSC JE / B.Tech LE"],
+      nodes_hi: ["10वीं पास", "DCECE / JEECUP", "3-वर्षीय डिप्लोमा", "रेलवे/SSC JE या B.Tech प्रवेश"],
       salary: "₹45,000 – ₹78,000 / month (Level-6 JE)",
+      salary_hi: "₹45,000 – ₹78,000/माह (लेवल-6 जूनियर इंजीनियर)",
       desc: "जूनियर इंजीनियर (रेलवे, SSC, DRDO STA-B, राज्य विभाग) या सीधे B.Tech 2nd ईयर प्रवेश।",
+      desc_en: "Qualifies for Junior Engineer (RRB/SSC JE, DRDO) or B.Tech 2nd-Year Lateral Entry.",
+      desc_hinglish: "RRB/SSC Junior Engineer ya direct B.Tech 2nd year lateral entry.",
       docs: ["m10", "dom", "caste", "income", "id"],
       stageFilter: "class_11_12"
     },
     {
       title: "10th → 12th PCM (Science Maths)",
+      title_hi: "10वीं के बाद → 12वीं विज्ञान (गणित / PCM)",
       nodes: ["10th Pass", "12th PCM", "JEE / NDA / CUET", "B.Tech CSE / Officer"],
+      nodes_hi: ["10वीं पास", "12वीं PCM", "JEE / NDA / CUET", "B.Tech CSE / अधिकारी"],
       salary: "₹60,000 – ₹1.8L+ / month (ISRO / DRDO / IT)",
+      salary_hi: "₹60,000 – ₹1.8 लाख+/माह (ISRO / DRDO / IT)",
       desc: "इंजीनियरिंग (IIT/NIT), NDA डिफेंस ऑफिसर, रेलवे, SSC CHSL व B.Tech IT के सभी रास्ते खुले रहते हैं।",
+      desc_en: "Keeps all doors open: Engineering (IIT/NIT), NDA, Railways, SSC CHSL & B.Tech IT.",
+      desc_hinglish: "IIT/NIT Engineering, NDA Officer, Railways, SSC CHSL sab options open rehte hain.",
       docs: ["m10", "m12", "caste", "id"],
       stageFilter: "class_11_12"
     },
     {
       title: "10th → Direct Uniformed & Defence Track",
+      title_hi: "10वीं के बाद → सीधी वर्दी व रक्षा सेवा भर्ती",
       nodes: ["10th Pass", "SSC GD / Agniveer / Police", "Central/State Force", "Departmental Promo"],
+      nodes_hi: ["10वीं पास", "SSC GD / अग्निवीर / पुलिस", "केंद्रीय/राज्य बल", "विभागीय पदोन्नति"],
       salary: "₹32,000 – ₹52,000 / month + Allowances",
+      salary_hi: "₹32,000 – ₹52,000/माह + सरकारी भत्ते",
       desc: "BSF, CISF, CRPF, बिहार/यूपी पुलिस कांस्टेबल एवं भारतीय सेना अग्निवीर सेवा।",
+      desc_en: "Direct selection path into CAPF (BSF/CISF/CRPF), State Police & Agniveer.",
+      desc_hinglish: "BSF, CISF, CRPF, State Police Constable aur Agniveer bharti track.",
       docs: ["m10", "dom", "caste", "id"],
       stageFilter: "class_9_10"
     }
@@ -9157,25 +9766,40 @@ const WHATIF_TRACKS = {
   after_12: [
     {
       title: "B.Tech CSE / Core Engineering (4 Years)",
+      title_hi: "B.Tech CSE / कोर इंजीनियरिंग (4 वर्ष)",
       nodes: ["12th PCM", "JEE Main / State CET", "B.Tech Degree", "ISRO / DRDO / NIC / GATE"],
+      nodes_hi: ["12वीं PCM", "JEE Main / राज्य CET", "B.Tech डिग्री", "ISRO / DRDO / NIC / GATE"],
       salary: "₹70,000 – ₹1.6L / month (Group-A / Core IT)",
+      salary_hi: "₹70,000 – ₹1.6 लाख/माह (ग्रुप-A / कोर IT)",
       desc: "सरकारी वैज्ञानिक/IT अधिकारी (ISRO, DRDO, NIC, BARC), बैंक IT (IBPS SO) एवं निजी सॉफ्टवेयर करियर।",
+      desc_en: "Unlocks Govt Scientist/Engineer roles (ISRO, DRDO, NIC, BARC), Bank IT & Software.",
+      desc_hinglish: "ISRO, DRDO, NIC Scientist-B, IBPS IT Officer aur Software Engineering career.",
       docs: ["m10", "m12", "caste", "income", "id"],
       stageFilter: "ug_btech"
     },
     {
       title: "Central / State Graduation (BA / B.Sc / B.Com)",
+      title_hi: "केंद्रीय / राज्य स्नातक डिग्री (BA / B.Sc / B.Com)",
       nodes: ["12th Any Stream", "CUET UG / Univ", "Bachelor Degree", "UPSC / BPSC / SSC CGL / PO"],
+      nodes_hi: ["12वीं कोई भी संकाय", "CUET UG / विश्वविद्यालय", "स्नातक डिग्री", "UPSC / BPSC / SSC CGL / PO"],
       salary: "₹55,000 – ₹1.4L / month (Admin & Banking)",
+      salary_hi: "₹55,000 – ₹1.4 लाख/माह (प्रशासन व बैंकिंग)",
       desc: "IAS/IPS (UPSC), BPSC SDM/DSP, आयकर निरीक्षक (SSC CGL), और IBPS/SBI बैंक पीओ का सीधा मार्ग।",
+      desc_en: "Direct eligibility for UPSC IAS/IPS, State PCS SDM/DSP, SSC CGL & Bank PO.",
+      desc_hinglish: "UPSC IAS/IPS, BPSC SDM/DSP, SSC CGL Inspector aur SBI/IBPS PO path.",
       docs: ["m10", "m12", "caste", "dom", "id"],
       stageFilter: "career_govt_tech"
     },
     {
       title: "UPSC NDA & Armed Forces Officer",
+      title_hi: "UPSC NDA व सशस्त्र बल राजपत्रित अधिकारी",
       nodes: ["12th Pass (16.5–19.5 yrs)", "UPSC NDA + SSB", "3-Yr Free NDA Degree", "Lieutenant / Pilot"],
+      nodes_hi: ["12वीं पास (16.5–19.5 वर्ष)", "UPSC NDA + SSB", "3-वर्षीय मुफ़्त NDA डिग्री", "लेफ्टिनेंट / पायलट"],
       salary: "₹85,000 – ₹1.3L / month (Level-10 Commissioned)",
+      salary_hi: "₹85,000 – ₹1.3 लाख/माह (लेवल-10 कमीशंड अधिकारी)",
       desc: "12वीं के तुरंत बाद बिना किसी कॉलेज ट्यूशन फीस के सीधे भारतीय थल, वायु या नौसेना में राजपत्रित अधिकारी।",
+      desc_en: "Become a Commissioned Officer in Army, Navy or Air Force right after 12th with zero tuition.",
+      desc_hinglish: "12th ke turant baad bina college fees Indian Army/Navy/Air Force Officer.",
       docs: ["m10", "m12", "birth", "dom", "id"],
       stageFilter: "class_11_12"
     }
@@ -9183,33 +9807,53 @@ const WHATIF_TRACKS = {
   after_btech: [
     {
       title: "ISRO / NIC / BARC Direct Scientific & IT Cadre",
+      title_hi: "ISRO / NIC / BARC सीधी वैज्ञानिक व IT कैडर भर्ती",
       nodes: ["B.Tech CS/EC/ME (65%+)", "ISRO / NIC / BARC Test", "Technical Interview", "Scientist / Engineer"],
+      nodes_hi: ["B.Tech CS/EC/ME (65%+)", "ISRO / NIC / BARC परीक्षा", "तकनीकी साक्षात्कार", "वैज्ञानिक / इंजीनियर"],
       salary: "₹85,000 – ₹1.25L / month (Pay Level-10)",
+      salary_hi: "₹85,000 – ₹1.25 लाख/माह (पे लेवल-10)",
       desc: "बिना GATE के भी ISRO ICRB, NIC Scientist 'B' और BARC OCES परीक्षा से सीधे ग्रुप-A वैज्ञानिक भर्ती।",
+      desc_en: "Direct Group-A Scientist recruitment via ISRO ICRB, NIC Scientist-B & BARC exams without GATE.",
+      desc_hinglish: "Bina GATE ke ISRO ICRB, NIC Scientist-B aur BARC OCES se Group-A Scientist job.",
       docs: ["tech", "m10", "m12", "caste", "id"],
       stageFilter: "career_govt_tech"
     },
     {
       title: "GATE CS/Core → DRDO Scientist 'B' & Maharatna PSUs",
+      title_hi: "GATE स्कोर → DRDO वैज्ञानिक 'B' व महारत्न PSU",
       nodes: ["B.Tech 3rd/4th Yr", "GATE Score", "DRDO / IOCL / ONGC / NTPC", "Executive / IIT M.Tech"],
+      nodes_hi: ["B.Tech 3rd/4th वर्ष", "GATE स्कोर", "DRDO / IOCL / ONGC / NTPC", "अधिकारी / IIT M.Tech"],
       salary: "₹95,000 – ₹1.6L / month (PSU & R&D)",
+      salary_hi: "₹95,000 – ₹1.6 लाख/माह (महारत्न PSU व अनुसंधान)",
       desc: "उच्च GATE रैंक से DRDO वैज्ञानिक 'B', महारत्न PSU (IOCL, PGCIL, NTPC) या IIT M.Tech (₹12,400/माह स्टाइपेंड)।",
+      desc_en: "High GATE score unlocks DRDO Scientist-B, Maharatna PSUs & IIT M.Tech (₹12,400/mo stipend).",
+      desc_hinglish: "GATE rank se DRDO Scientist-B, Maharatna PSU (IOCL/NTPC) ya IIT M.Tech stipend.",
       docs: ["tech", "m10", "m12", "caste", "id"],
       stageFilter: "ug_btech"
     },
     {
       title: "IBPS SO / SBI SO / RBI & SEBI IT Officer",
+      title_hi: "IBPS SO / SBI SO / RBI व SEBI विशेषज्ञ IT अधिकारी",
       nodes: ["B.Tech CS/IT or MCA", "SO Prelims + Prof Knowledge", "Interview", "Scale-I / Grade-A IT Officer"],
+      nodes_hi: ["B.Tech CS/IT या MCA", "SO प्रारंभिक + तकनीकी ज्ञान", "साक्षात्कार", "स्केल-I / ग्रेड-A IT अधिकारी"],
       salary: "₹75,000 – ₹1.55L / month (FinTech Banking)",
+      salary_hi: "₹75,000 – ₹1.55 लाख/माह (बैंकिंग व FinTech)",
       desc: "सार्वजनिक क्षेत्र के बैंकों व RBI/SEBI में विशेष IT एवं साइबर सुरक्षा अधिकारी कैडर।",
+      desc_en: "Specialist IT & Cyber Security Officer cadres in Public Sector Banks, RBI & SEBI.",
+      desc_hinglish: "SBI, IBPS SO, RBI aur SEBI mein IT & Cyber Security Specialist Officer job.",
       docs: ["tech", "m10", "m12", "caste", "id"],
       stageFilter: "career_govt_tech"
     },
     {
       title: "BPSC TRE Computer Science & State IT Cadre",
+      title_hi: "BPSC TRE कंप्यूटर विज्ञान शिक्षक व राज्य IT कैडर",
       nodes: ["B.Tech CS / MCA (+STET)", "BPSC TRE / BELTRON", "DV Check", "Permanent +2 Teacher / IT"],
+      nodes_hi: ["B.Tech CS / MCA (+STET)", "BPSC TRE / BELTRON परीक्षा", "दस्तावेज़ सत्यापन", "स्थायी +2 शिक्षक / IT अधिकारी"],
       salary: "₹45,000 – ₹62,000 / month (State Govt)",
+      salary_hi: "₹45,000 – ₹62,000/माह (राज्य सरकारी वेतन)",
       desc: "अपने गृह राज्य में स्थायी +2 कंप्यूटर साइंस शिक्षक या BELTRON / NIC राज्य स्तरीय प्रोग्रामर नौकरी।",
+      desc_en: "Permanent +2 Computer Science Teacher or BELTRON / State IT Programmer positions.",
+      desc_hinglish: "Home state mein +2 CS Teacher (STET/BPSC TRE) ya BELTRON Programmer job.",
       docs: ["tech", "m10", "m12", "dom", "caste", "id"],
       stageFilter: "career_govt_tech"
     }
@@ -9240,33 +9884,50 @@ function closeWhatIfSimulatorSilently() {
   document.body.style.overflow = '';
 }
 
+let activeWhatIfPivot = 'after_10';
 function renderWhatIfTracks(pivotKey, btnEl) {
+  if (pivotKey) activeWhatIfPivot = pivotKey;
+  else pivotKey = activeWhatIfPivot;
   document.querySelectorAll('#whatif-pivot-tabs .p-cat-btn').forEach(b => b.classList.remove('active'));
   if (btnEl) btnEl.classList.add('active');
+  else {
+    const fallbackBtn = document.querySelector(`#whatif-pivot-tabs .p-cat-btn[data-pivot="${pivotKey}"]`);
+    if (fallbackBtn) fallbackBtn.classList.add('active');
+  }
 
   const tracks = WHATIF_TRACKS[pivotKey] || WHATIF_TRACKS.after_10;
   const grid = document.getElementById('whatif-tracks-grid');
   if (!grid) return;
+  const isHi = currentLang === 'hi';
+  const isHg = currentLang === 'hinglish';
 
   grid.innerHTML = tracks.map(t => {
     const readyStats = t.docs.map(getVaultDocStatus);
     const readyCount = readyStats.filter(s => s.ready).length;
-    const nodesHtml = t.nodes.map((n, idx) => idx === 0 ? `<span>${n}</span>` : `<span>→</span> <span>${n}</span>`).join(' ');
+    const tTitle = (isHi && t.title_hi) ? t.title_hi : t.title;
+    const tSalary = (isHi && t.salary_hi) ? t.salary_hi : t.salary;
+    const tNodes = (isHi && t.nodes_hi) ? t.nodes_hi : t.nodes;
+    const nodesHtml = tNodes.map((n, idx) => idx === 0 ? `<span>${n}</span>` : `<span>→</span> <span>${n}</span>`).join(' ');
+    const trackDesc = isHi ? t.desc : (isHg ? (t.desc_hinglish || t.desc_en || t.desc) : (t.desc_en || t.desc));
+    const vaultStatTxt = isHi
+      ? `📁 वॉल्ट: ${readyCount}/${t.docs.length} दस्तावेज़ तैयार`
+      : `📁 Vault: ${readyCount}/${t.docs.length} Docs Ready`;
+    const btnTxt = isHi ? 'अवसर देखें →' : (isHg ? 'Opportunities Dekhein →' : 'Explore Opportunities →');
 
     return `
       <div class="whatif-path-card">
         <div style="display:flex;flex-direction:column;gap:6px;">
-          <span class="whatif-salary-pill">${t.salary}</span>
-          <h4 class="whatif-path-title">${t.title}</h4>
+          <span class="whatif-salary-pill">${tSalary}</span>
+          <h4 class="whatif-path-title">${tTitle}</h4>
           <div class="whatif-nodes">${nodesHtml}</div>
-          <p style="font-size:11.5px;color:var(--text-dim);margin:2px 0;">${t.desc}</p>
+          <p style="font-size:11.5px;color:var(--text-dim);margin:2px 0;">${trackDesc}</p>
         </div>
         <div style="display:flex;align-items:center;justify-content:space-between;padding-top:8px;border-top:1px dashed var(--border-color);gap:6px;">
           <span style="font-size:10.5px;font-weight:700;color:${readyCount === t.docs.length ? '#047857' : '#b45309'};">
-            📁 Vault: ${readyCount}/${t.docs.length} Docs Ready
+            ${vaultStatTxt}
           </span>
           <button class="btn-view-details-compact" onclick="exploreMatchingOpportunities('${t.stageFilter}')">
-            अवसर देखें →
+            ${btnTxt}
           </button>
         </div>
       </div>

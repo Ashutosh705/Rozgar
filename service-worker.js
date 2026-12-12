@@ -1,5 +1,5 @@
 // Rozgar Offline & Cache Service Worker
-const CACHE_NAME = 'rozgar-v8';
+const CACHE_NAME = 'rozgar-v9';
 const STATIC_ASSETS = [
   './manifest.json',
   './data/compass_opportunities.json',
