@@ -271,13 +271,16 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      gap: 10px;
+      max-width: 100%;
+      min-width: 0;
       font-size: 11.5px;
     }
     .profile-pill-info {
       font-weight: 600;
-      display: flex;
-      align-items: center;
-      gap: 5px;
+      display: block;
+      flex: 1;
+      min-width: 0;
       overflow: hidden;
       text-overflow: ellipsis;
       white-space: nowrap;
@@ -379,10 +382,10 @@
 
     /* Privacy Banner */
     .privacy-card {
-      background: var(--primary-light);
-      border: 1px solid var(--primary-border);
-      border-radius: var(--radius-xl);
-      padding: 4.5px 10px;
+      background: rgba(37, 99, 235, 0.05);
+      border: 1px solid rgba(59, 130, 246, 0.2);
+      border-radius: var(--radius-lg);
+      padding: 5px 10px;
       font-size: 11px;
       color: var(--text-main);
       display: flex;
@@ -397,17 +400,17 @@
     .sarkari-hub-container {
       display: flex;
       flex-direction: column;
-      gap: 4px;
-      margin-top: 3px;
+      gap: 5px;
+      margin-top: 4px;
     }
     .sarkari-hub-tabs {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
       gap: 4px;
-      background: var(--bg-card-subtle);
+      background: rgba(148, 163, 184, 0.08);
       padding: 3px;
-      border-radius: var(--radius-xl);
-      border: 1.5px solid var(--border-color);
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(148, 163, 184, 0.2);
     }
     .hub-tab {
       display: flex;
@@ -417,7 +420,7 @@
       padding: 5px 2px;
       background: transparent;
       border: 1px solid transparent;
-      border-radius: var(--radius-lg);
+      border-radius: var(--radius-md);
       cursor: pointer;
       color: var(--text-muted);
       font-weight: 700;
@@ -429,17 +432,18 @@
     }
     .hub-tab:hover {
       color: var(--text-main);
+      background: rgba(148, 163, 184, 0.08);
     }
     .hub-tab.active {
       background: var(--bg-card);
       color: var(--primary);
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-      border: 1px solid var(--border-color);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06);
+      border: 1px solid rgba(148, 163, 184, 0.25);
     }
     [data-theme="dark"] .hub-tab.active {
-      background: #1e293b;
-      color: #60a5fa;
-      border-color: #334155;
+      background: rgba(59, 130, 246, 0.14);
+      color: #93c5fd;
+      border-color: rgba(96, 165, 250, 0.32);
     }
     .hub-tab-icon {
       font-size: 13px;
@@ -448,7 +452,7 @@
     }
     .hub-tab-label {
       font-size: 9.2px;
-      font-weight: 800;
+      font-weight: 700;
       line-height: 1.15;
       max-width: 100%;
       white-space: normal;
@@ -458,20 +462,23 @@
       overflow-wrap: break-word;
     }
     .hub-tab-badge {
-      font-size: 8.5px;
-      font-weight: 800;
-      background: var(--bg-card-subtle);
-      border: 1px solid var(--border-color);
-      padding: 1px 5px;
+      font-size: 9.5px;
+      font-weight: 700;
+      background: transparent;
+      border: none;
+      padding: 0 2px;
       border-radius: 99px;
       color: var(--text-dim);
+      opacity: 0.78;
       margin-top: 0;
       flex-shrink: 0;
     }
     .hub-tab.active .hub-tab-badge {
       background: var(--primary);
       color: #ffffff;
-      border-color: var(--primary);
+      border-color: transparent;
+      padding: 1px 6px;
+      opacity: 1;
     }
 
     .vac-search-state-row {
@@ -483,8 +490,8 @@
     .vac-state-select {
       padding: 4.5px 9px;
       font-size: 11.5px;
-      font-weight: 700;
-      border: 1.5px solid var(--border-color);
+      font-weight: 600;
+      border: 1px solid rgba(148, 163, 184, 0.25);
       border-radius: var(--radius-md);
       background: var(--bg-card);
       color: var(--text-main);
@@ -495,7 +502,7 @@
     }
     .vac-state-select.is-active {
       border-color: var(--primary);
-      background: rgba(37, 99, 235, 0.08);
+      background: rgba(37, 99, 235, 0.1);
       color: var(--primary);
     }
     [data-theme="dark"] .vac-state-select.is-active {
@@ -508,20 +515,20 @@
       display: flex;
       gap: 4px;
       overflow-x: auto;
-      padding: 0;
+      padding: 1px 0;
       scrollbar-width: none;
       -webkit-overflow-scrolling: touch;
       align-items: center;
     }
     .vac-filter-bar::-webkit-scrollbar { display: none; }
     .vac-filter-btn {
-      background: var(--bg-card);
-      border: 1.5px solid var(--border-color);
+      background: transparent;
+      border: 1px solid rgba(148, 163, 184, 0.24);
       color: var(--text-muted);
       border-radius: 9999px;
-      padding: 3px 9px;
+      padding: 3px 8.5px;
       font-size: 10.5px;
-      font-weight: 700;
+      font-weight: 600;
       white-space: nowrap;
       cursor: pointer;
       transition: all 0.15s ease;
@@ -531,32 +538,36 @@
       flex-shrink: 0;
     }
     .vac-filter-btn:hover {
-      border-color: var(--primary);
+      border-color: rgba(59, 130, 246, 0.45);
+      background: rgba(148, 163, 184, 0.08);
       color: var(--text-main);
     }
     .vac-filter-btn.active {
       background: var(--primary);
       color: #ffffff;
       border-color: var(--primary);
-      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.25);
+      font-weight: 700;
+      box-shadow: none;
     }
     .vac-flt-count {
       font-size: 9.5px;
-      font-weight: 800;
-      padding: 1px 6px;
+      font-weight: 700;
+      padding: 0 1px;
       border-radius: 99px;
-      background: rgba(15, 23, 42, 0.08);
-      color: var(--text-muted);
-      line-height: 1.3;
+      background: transparent;
+      color: var(--text-dim);
+      opacity: 0.72;
+      line-height: 1.2;
       transition: all 0.15s ease;
     }
     [data-theme="dark"] .vac-flt-count {
-      background: rgba(255, 255, 255, 0.12);
-      color: var(--text-main);
+      background: transparent;
+      color: var(--text-muted);
     }
     .vac-filter-btn.active .vac-flt-count {
-      background: rgba(255, 255, 255, 0.24);
-      color: #ffffff;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.92);
+      opacity: 1;
     }
     .scope-active-strip {
       display: flex;
@@ -564,22 +575,24 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 3px 8px;
-      padding: 3px 9px;
-      border-radius: var(--radius-lg);
-      background: var(--bg-card-subtle);
-      border: 1px solid var(--border-color);
+      padding: 2px 4px;
+      border-radius: var(--radius-md);
+      background: transparent;
+      border: 1px solid transparent;
       font-size: 10.5px;
-      color: var(--text-muted);
+      color: var(--text-dim);
       line-height: 1.2;
     }
     .scope-active-strip.has-filters {
+      padding: 4px 9px;
       background: rgba(37, 99, 235, 0.07);
-      border-color: rgba(37, 99, 235, 0.28);
+      border-color: rgba(59, 130, 246, 0.24);
       color: var(--text-main);
     }
     .scope-active-strip.has-conflict {
+      padding: 4px 9px;
       background: rgba(245, 158, 11, 0.12);
-      border-color: rgba(245, 158, 11, 0.45);
+      border-color: rgba(245, 158, 11, 0.42);
       color: #92400e;
     }
     [data-theme="dark"] .scope-active-strip.has-filters {
@@ -2837,15 +2850,15 @@
        CRADLE-TO-CAREER COMPASS: MODES, STAGES & WHAT-IF UI
     ==================================================== */
     .compass-controls-card {
-      background: var(--bg-card);
-      border: 1.5px solid var(--border-color);
-      border-radius: var(--radius-xl);
-      padding: 5px 10px;
+      background: rgba(148, 163, 184, 0.06);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: var(--radius-lg);
+      padding: 6px 10px;
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: 5px;
       margin-top: 0;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.03);
+      box-shadow: none;
     }
     .compass-mode-strip {
       display: flex;
@@ -2856,8 +2869,8 @@
     }
     .mode-seg-wrap {
       display: inline-flex;
-      background: var(--bg-card-subtle);
-      border: 1px solid var(--border-color);
+      background: rgba(148, 163, 184, 0.1);
+      border: 1px solid rgba(148, 163, 184, 0.2);
       border-radius: 999px;
       padding: 2px;
       gap: 2px;
@@ -2869,7 +2882,7 @@
       background: transparent;
       color: var(--text-muted);
       font-size: 11px;
-      font-weight: 700;
+      font-weight: 600;
       padding: 3.5px 9px;
       border-radius: 999px;
       cursor: pointer;
@@ -2879,22 +2892,23 @@
     .mode-seg-btn.active {
       background: var(--primary);
       color: #ffffff;
-      box-shadow: 0 2px 6px rgba(30, 58, 138, 0.25);
+      font-weight: 700;
+      box-shadow: none;
     }
     .btn-whatif-launch {
       background: linear-gradient(135deg, #4f46e5, #2563eb);
       color: #ffffff;
       border: none;
       border-radius: 999px;
-      padding: 3.5px 10px;
+      padding: 4px 11px;
       font-size: 11px;
-      font-weight: 800;
+      font-weight: 700;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       gap: 5px;
       white-space: nowrap;
-      box-shadow: 0 2px 8px rgba(79, 70, 229, 0.25);
+      box-shadow: 0 1px 4px rgba(79, 70, 229, 0.22);
       transition: transform 0.15s ease;
     }
     .btn-whatif-launch:hover { transform: translateY(-1px); filter: brightness(1.06); }
@@ -2909,13 +2923,13 @@
     }
     .compass-stage-pills::-webkit-scrollbar { display: none; }
     .stage-pill-btn {
-      background: var(--bg-card-subtle);
-      border: 1.5px solid var(--border-color);
-      color: var(--text-main);
+      background: transparent;
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      color: var(--text-muted);
       border-radius: var(--radius-md);
-      padding: 3px 8.5px;
+      padding: 3px 8px;
       font-size: 10.5px;
-      font-weight: 700;
+      font-weight: 600;
       white-space: nowrap;
       cursor: pointer;
       transition: all 0.15s ease;
@@ -2923,16 +2937,20 @@
       align-items: center;
       gap: 4px;
     }
+    .stage-pill-btn:hover {
+      border-color: rgba(59, 130, 246, 0.45);
+      color: var(--text-main);
+    }
     .stage-pill-btn.active {
       background: rgba(37, 99, 235, 0.12);
-      border-color: var(--primary);
+      border-color: rgba(37, 99, 235, 0.48);
       color: var(--primary);
-      font-weight: 800;
+      font-weight: 700;
     }
     [data-theme="dark"] .stage-pill-btn.active {
-      background: rgba(59, 130, 246, 0.2);
-      color: #60a5fa;
-      border-color: #60a5fa;
+      background: rgba(59, 130, 246, 0.18);
+      color: #93c5fd;
+      border-color: rgba(96, 165, 250, 0.5);
     }
 
     /* 5-Column Responsive Hub Tabs */
@@ -3255,14 +3273,14 @@
           </div>
         </div>
         <!-- Sync metadata details -->
-        <div id="live-sync-meta-bar" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:2px 10px;font-size:10.5px;color:var(--text-muted);margin:0 0 2px;padding:0 2px;">
+        <div id="live-sync-meta-bar" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:2px 12px;font-size:10.5px;color:var(--text-muted);margin:0 0 3px;padding:0 4px;width:100%;box-sizing:border-box;">
           <span>
             <span id="txt-lbl-last-synced">अंतिम अपडेट:</span> 
             <strong id="live-sync-timestamp" style="color:var(--text-color);">जाँच जारी...</strong>
           </span>
-          <span style="display:inline-flex;align-items:center;gap:4px;">
+          <span style="display:inline-flex;align-items:center;gap:4px;max-width:100%;overflow-wrap:anywhere;text-align:right;">
             <span id="txt-lbl-source">स्रोत:</span> 
-            <strong id="txt-val-source" style="color:var(--primary-color);">6 लाइव जॉब पोर्टल (हर 6 घंटे में स्वतः सिंक)</strong>
+            <strong id="txt-val-source" style="color:var(--primary-color);">6 लाइव पोर्टल (हर 6 घंटे सिंक)</strong>
           </span>
         </div>
 
@@ -3270,7 +3288,7 @@
         <div class="compass-controls-card">
           <div class="compass-mode-strip">
             <div class="mode-seg-wrap" id="audience-mode-wrap">
-              <button class="mode-seg-btn active" data-mode="all" onclick="setAudienceMode('all', this)" id="btn-mode-all">🌐 संपूर्ण (All)</button>
+              <button class="mode-seg-btn active" data-mode="all" onclick="setAudienceMode('all', this)" id="btn-mode-all">🌐 सभी</button>
               <button class="mode-seg-btn" data-mode="parent" onclick="setAudienceMode('parent', this)" id="btn-mode-parent">👨‍👩‍👧 अभिभावक (Class 1–12)</button>
               <button class="mode-seg-btn" data-mode="student" onclick="setAudienceMode('student', this)" id="btn-mode-student">🎓 छात्र व करियर</button>
             </div>
@@ -3328,7 +3346,7 @@
             <div style="flex:1;min-width:170px;position:relative;">
               <span style="position:absolute;left:9px;top:50%;transform:translateY(-50%);font-size:12.5px;color:var(--text-dim);pointer-events:none;">🔍</span>
               <input type="text" id="vac-search-input" oninput="onVacancySearchInput(this.value)" placeholder="नवोदय, छात्रवृत्ति, GATE, ISRO, SSC, Railway खोजें..." 
-                style="width:100%;padding:4.5px 26px 4.5px 28px;font-size:12px;border:1.5px solid var(--border-color);border-radius:var(--radius-md);background:var(--bg-card);color:var(--text-main);outline:none;font-weight:600;" />
+                style="width:100%;padding:4.5px 26px 4.5px 28px;font-size:12px;border:1px solid rgba(148, 163, 184, 0.25);border-radius:var(--radius-md);background:var(--bg-card);color:var(--text-main);outline:none;font-weight:600;" />
               <button id="vac-search-clear" onclick="clearVacancySearch()" style="display:none;position:absolute;right:8px;top:50%;transform:translateY(-50%);border:none;background:none;font-size:12px;color:var(--text-dim);cursor:pointer;">✕</button>
             </div>
             <select id="vac-state-filter" class="vac-state-select" onchange="onVacancyStateFilterChange(this.value)" title="Filter by Region or State">
@@ -4306,7 +4324,7 @@ const I18N = {
 
     tabHome: "कम्पास",
     hubAdmissions: "प्रवेश व छात्रवृत्ति",
-    modeAll: "🌐 संपूर्ण (All)",
+    modeAll: "🌐 सभी",
     modeParent: "👨‍👩‍👧 अभिभावक (Cl 1–12)",
     modeStudent: "🎓 छात्र व करियर",
     btnWhatIf: "What-If करियर पथ",
@@ -4320,7 +4338,7 @@ const I18N = {
     stageCareer: "💼 करियर व PSC/Tech",
     stageLateral: "🏢 अनुभवी / लेटरल",
     filterVaultReady: "✅ दस्तावेज़ तैयार",
-    filterTechCse: "💻 ISRO/DRDO/IT",
+    filterTechCse: "💻 ISRO / IT",
     tabResizer: "स्टूडियो",
     tabVault: "वॉल्ट",
     tabPractice: "अभ्यास",
@@ -4341,10 +4359,10 @@ const I18N = {
     filterCentral: "केंद्रीय भर्ती",
     filterState: "राज्य स्तर",
     filterBihar: "बिहार स्पेशल",
-    filter10th: "10वीं / 10वीं पास",
-    filter12th: "12वीं / 12वीं पास",
+    filter10th: "10वीं पास",
+    filter12th: "12वीं पास",
     filterGrad: "स्नातक",
-    filterPg: "🎓 PG / शोध",
+    filterPg: "PG / शोध",
     filterRailway: "रेलवे",
     filterDefence: "🛡️ रक्षा व सेना",
 
@@ -4590,7 +4608,7 @@ const I18N = {
     syncOffline: "ऑफ़लाइन मोड",
     syncSyncing: "सिंक हो रहा है...",
     syncSourceLbl: "स्रोत:",
-    syncSourceVal: "6 लाइव सरकारी पोर्टल (हर 6 घंटे में स्वतः सिंक)",
+    syncSourceVal: "6 लाइव पोर्टल (हर 6 घंटे सिंक)",
     syncToday: "आज",
     syncOpportunities: "अवसर व भर्तियाँ",
     searchPlaceholder: "नवोदय, छात्रवृत्ति, GATE, ISRO, SSC, Railway खोजें...",
@@ -4691,7 +4709,7 @@ const I18N = {
 
     tabHome: "Compass",
     hubAdmissions: "Admissions & Grants",
-    modeAll: "🌐 All Stages",
+    modeAll: "🌐 All",
     modeParent: "👨‍👩‍👧 Parent (Class 1–12)",
     modeStudent: "🎓 Student & Career",
     btnWhatIf: "What-If Path Simulator",
@@ -4705,7 +4723,7 @@ const I18N = {
     stageCareer: "💼 Govt / CSE & Tech",
     stageLateral: "🏢 Lateral / PSU & Exp",
     filterVaultReady: "✅ Docs Ready",
-    filterTechCse: "💻 ISRO/DRDO/IT",
+    filterTechCse: "💻 ISRO / IT",
     tabResizer: "Studio",
     tabVault: "Vault",
     tabPractice: "Practice",
@@ -4725,10 +4743,10 @@ const I18N = {
     filterTracked: "📌 Tracked",
     filterCentral: "Central Govt",
     filterState: "State Govt",
-    filter10th: "Class 10th / 10th Pass",
-    filter12th: "Class 12th / 12th Pass",
+    filter10th: "10th Pass",
+    filter12th: "12th Pass",
     filterGrad: "Graduate",
-    filterPg: "🎓 PG / Research",
+    filterPg: "PG / Research",
     filterRailway: "Railways",
     filterDefence: "🛡️ Defence",
 
@@ -4974,7 +4992,7 @@ const I18N = {
     syncOffline: "Offline Mode",
     syncSyncing: "Syncing...",
     syncSourceLbl: "Source:",
-    syncSourceVal: "6 Live Govt Portals (Auto-synced every 6 hrs)",
+    syncSourceVal: "6 Live Portals (Auto-sync 6h)",
     syncToday: "Today",
     syncOpportunities: "Opportunities",
     searchPlaceholder: "Search Navodaya, Scholarships, GATE, ISRO, SSC, Railway...",
@@ -5075,7 +5093,7 @@ const I18N = {
 
     tabHome: "Compass",
     hubAdmissions: "Admissions & Grants",
-    modeAll: "🌐 Sabhi Stages",
+    modeAll: "🌐 Sabhi",
     modeParent: "👨‍👩‍👧 Parent (Class 1–12)",
     modeStudent: "🎓 Student & Career",
     btnWhatIf: "What-If Career Path",
@@ -5089,7 +5107,7 @@ const I18N = {
     stageCareer: "💼 Govt / CSE & Tech",
     stageLateral: "🏢 Lateral / PSU & Exp",
     filterVaultReady: "✅ Docs Ready",
-    filterTechCse: "💻 ISRO/DRDO/IT",
+    filterTechCse: "💻 ISRO / IT",
     tabResizer: "Studio",
     tabVault: "Vault",
     tabPractice: "Practice",
@@ -5109,10 +5127,10 @@ const I18N = {
     filterTracked: "📌 Tracked",
     filterCentral: "Central Jobs",
     filterState: "State Jobs",
-    filter10th: "Class 10th / 10th Pass",
-    filter12th: "Class 12th / 12th Pass",
+    filter10th: "10th Pass",
+    filter12th: "12th Pass",
     filterGrad: "Graduate",
-    filterPg: "🎓 PG / Research",
+    filterPg: "PG / Research",
     filterRailway: "Railways",
     filterDefence: "🛡️ Defence / Sena",
 
@@ -5358,7 +5376,7 @@ const I18N = {
     syncOffline: "Offline Mode",
     syncSyncing: "Syncing...",
     syncSourceLbl: "Source:",
-    syncSourceVal: "6 Live Govt Portals (Har 6 ghante auto-sync)",
+    syncSourceVal: "6 Live Portals (6h auto-sync)",
     syncToday: "Aaj",
     syncOpportunities: "Opportunities",
     searchPlaceholder: "Navodaya, Scholarship, GATE, ISRO, SSC, Railway khojein...",
@@ -6045,7 +6063,7 @@ function applyLanguage(lang) {
   const lblSrc = document.getElementById('txt-lbl-source');
   if (lblSrc) lblSrc.textContent = d.syncSourceLbl || 'Source:';
   const valSrc = document.getElementById('txt-val-source');
-  if (valSrc) valSrc.textContent = d.syncSourceVal || '6 Live Govt Portals (Auto-synced every 6 hrs)';
+  if (valSrc) valSrc.textContent = d.syncSourceVal || '6 Live Portals (Auto-sync 6h)';
   if (typeof updateLiveSyncUI === 'function') updateLiveSyncUI(navigator.onLine);
 
   // Instant Search & All <select> Option Localization
@@ -6734,10 +6752,10 @@ function renderActiveScopeStrip() {
         : `🔎 Active filters (${shownCount} matched) — tap a chip to remove:`);
   } else {
     msg = currentLang === 'hi'
-      ? '💡 राज्य ड्रॉपडाउन + केंद्रीय/राज्य पिल साथ काम करते हैं: राज्य चुनने पर राज्य + केंद्रीय दोनों दिखते हैं।'
+      ? '💡 राज्य और केंद्रीय/राज्य पिल साथ काम करते हैं (जैसे बिहार + राज्य स्तर = केवल बिहार)।'
       : (currentLang === 'hinglish'
-        ? '💡 State selector + Central/State pills stack hote hain: State chunne par State + Central dono dikhte hain.'
-        : '💡 State selector & Central/State pills stack together — pick a state to include State + Central, or add State Govt pill for state-only.');
+        ? '💡 State dropdown + Central/State pills stack hote hain (jaise Bihar + State = Bihar-only).'
+        : '💡 State dropdown combines with Central/State pills (e.g., Bihar + State Govt = Bihar-only).');
   }
 
   const chips = [];
