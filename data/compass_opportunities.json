@@ -62,7 +62,9 @@
       "qualification_required": "Child Age 5 to 7 Years as on March 31",
       "qualification_required_hi": "31 मार्च को बच्चे की आयु 5 से 7 वर्ष के बीच (कमजोर / अलाभकारी वर्ग)",
       "quotas": "25% seats reserved in private unaided schools for EWS / Disadvantaged Group",
-      "income_limit": "Under ₹2,00,000 / year (State EWS/BPL limit)"
+      "income_limit": "Under ₹2,00,000 / year (State EWS/BPL limit)",
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "birth",
@@ -74,6 +76,12 @@
     "downstream_scope": "Free quality schooling Class 1–8 without tuition fees",
     "downstream_scope_hi": "कक्षा 1 से 8 तक निजी स्कूल में बिना फीस के निःशुल्क शिक्षा",
     "downstream_scope_hinglish": "Free quality schooling Class 1–8 without tuition fees",
+    "promotion_path": "Academic Progression → Board Merit → National Scholarship & Entrance Track",
+    "promotion_path_hi": "शैक्षणिक प्रगति → बोर्ड मेरिट → राष्ट्रीय छात्रवृत्ति एवं प्रवेश परीक्षा मार्ग",
+    "promotion_path_hinglish": "Academic Progression → Board Merit → National Exam Track",
+    "experience_rules": "Freshers eligible · Child Age 5 to 7 Years as on March 31",
+    "experience_rules_hi": "फ्रेशर्स पात्र · 31 मार्च को बच्चे की आयु 5 से 7 वर्ष के बीच (कमजोर / अलाभकारी वर्ग)",
+    "experience_rules_hinglish": "Freshers eligible · Child Age 5 to 7 Years as on March 31",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://gyandeep-rte.bihar.gov.in",
@@ -82,7 +90,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://gyandeep-rte.bihar.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -201,7 +209,9 @@
       "qualification_required": "Minimum 6 Years completed as on 31 March for Class 1",
       "qualification_required_hi": "कक्षा 1 के लिए 31 मार्च को न्यूनतम 6 वर्ष आयु पूर्ण",
       "quotas": "RTE 25%, SC 15%, ST 7.5%, OBC-NCL 27%, Single Girl Child quota",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "birth",
@@ -212,6 +222,12 @@
     "downstream_scope": "Class 1–12 CBSE Central schooling + JEE/NEET/NDA peer ecosystem",
     "downstream_scope_hi": "कक्षा 1 से 12 तक CBSE केंद्रीय शिक्षा और उच्च प्रतियोगी माहौल",
     "downstream_scope_hinglish": "Class 1–12 CBSE Central schooling + JEE/NEET/NDA peer ecosystem",
+    "promotion_path": "Academic Progression → Board Merit → National Scholarship & Entrance Track",
+    "promotion_path_hi": "शैक्षणिक प्रगति → बोर्ड मेरिट → राष्ट्रीय छात्रवृत्ति एवं प्रवेश परीक्षा मार्ग",
+    "promotion_path_hinglish": "Academic Progression → Board Merit → National Exam Track",
+    "experience_rules": "Freshers eligible · Minimum 6 Years completed as on 31 March for Class 1",
+    "experience_rules_hi": "फ्रेशर्स पात्र · कक्षा 1 के लिए 31 मार्च को न्यूनतम 6 वर्ष आयु पूर्ण",
+    "experience_rules_hinglish": "Freshers eligible · Minimum 6 Years completed as on 31 March for Class 1",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://kvsonlineadmission.kvs.gov.in",
@@ -220,7 +236,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://kvsonlineadmission.kvs.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -341,7 +357,9 @@
       "qualification_required": "Studying in Class 5 in recognized school in the same district",
       "qualification_required_hi": "उसी जिले के मान्यता प्राप्त विद्यालय में कक्षा 5 में अध्ययनरत",
       "quotas": "75% Rural quota, 33% Girls, SC/ST/OBC-NCL reservation per district",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "birth",
@@ -353,6 +371,12 @@
     "downstream_scope": "Free residential CBSE education Class 6–12 + JEE/NEET/CUET foundation",
     "downstream_scope_hi": "कक्षा 6–12 निःशुल्क आवासीय CBSE शिक्षा + JEE/NEET/CUET फाउंडेशन",
     "downstream_scope_hinglish": "Free residential CBSE education Class 6–12 + JEE/NEET/CUET foundation",
+    "promotion_path": "Academic Progression → Board Merit → National Scholarship & Entrance Track",
+    "promotion_path_hi": "शैक्षणिक प्रगति → बोर्ड मेरिट → राष्ट्रीय छात्रवृत्ति एवं प्रवेश परीक्षा मार्ग",
+    "promotion_path_hinglish": "Academic Progression → Board Merit → National Exam Track",
+    "experience_rules": "Freshers eligible · Studying in Class 5 in recognized school in the same district",
+    "experience_rules_hi": "फ्रेशर्स पात्र · उसी जिले के मान्यता प्राप्त विद्यालय में कक्षा 5 में अध्ययनरत",
+    "experience_rules_hinglish": "Freshers eligible · Studying in Class 5 in recognized school in the same district",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://navodaya.gov.in",
@@ -361,7 +385,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://navodaya.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -483,7 +507,9 @@
       "qualification_required": "Age 10–12 Years as on March 31, passing Class 5",
       "qualification_required_hi": "31 मार्च को आयु 10 से 12 वर्ष, कक्षा 5 उत्तीर्ण",
       "quotas": "67% Home State, 33% Other State; Defence/Ex-Servicemen, OBC-NCL, SC, ST quotas",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "birth",
@@ -495,6 +521,12 @@
     "downstream_scope": "Officer-oriented CBSE curriculum leading to UPSC NDA & Armed Forces",
     "downstream_scope_hi": "UPSC NDA व भारतीय रक्षा बलों में अधिकारी बनने की सीधी राह",
     "downstream_scope_hinglish": "Officer-oriented CBSE curriculum leading to UPSC NDA & Armed Forces",
+    "promotion_path": "Academic Progression → Board Merit → National Scholarship & Entrance Track",
+    "promotion_path_hi": "शैक्षणिक प्रगति → बोर्ड मेरिट → राष्ट्रीय छात्रवृत्ति एवं प्रवेश परीक्षा मार्ग",
+    "promotion_path_hinglish": "Academic Progression → Board Merit → National Exam Track",
+    "experience_rules": "Freshers eligible · Age 10–12 Years as on March 31, passing Class 5",
+    "experience_rules_hi": "फ्रेशर्स पात्र · 31 मार्च को आयु 10 से 12 वर्ष, कक्षा 5 उत्तीर्ण",
+    "experience_rules_hinglish": "Freshers eligible · Age 10–12 Years as on March 31, passing Class 5",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://exams.nta.ac.in/AISSEE/",
@@ -503,7 +535,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://exams.nta.ac.in/AISSEE/",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -625,7 +657,9 @@
       "qualification_required": "Age 10–12 Years, Class 5 passed before admission",
       "qualification_required_hi": "आयु 10–12 वर्ष एवं कक्षा 5 उत्तीर्ण",
       "quotas": "70% Wards of JCOs/ORs, 30% Civilians/Officers + SC/ST/OBC",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "birth",
@@ -637,6 +671,12 @@
     "downstream_scope": "Full boarding defence leadership schooling leading to NDA Khadakwasla",
     "downstream_scope_hi": "सैन्य अनुशासन युक्त शिक्षा और सीधे NDA खड़कवासला की तैयारी",
     "downstream_scope_hinglish": "Full boarding defence leadership schooling leading to NDA Khadakwasla",
+    "promotion_path": "Academic Progression → Board Merit → National Scholarship & Entrance Track",
+    "promotion_path_hi": "शैक्षणिक प्रगति → बोर्ड मेरिट → राष्ट्रीय छात्रवृत्ति एवं प्रवेश परीक्षा मार्ग",
+    "promotion_path_hinglish": "Academic Progression → Board Merit → National Exam Track",
+    "experience_rules": "Freshers eligible · Age 10–12 Years, Class 5 passed before admission",
+    "experience_rules_hi": "फ्रेशर्स पात्र · आयु 10–12 वर्ष एवं कक्षा 5 उत्तीर्ण",
+    "experience_rules_hinglish": "Freshers eligible · Age 10–12 Years, Class 5 passed before admission",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://rashtriyamilitaryschools.edu.in",
@@ -645,7 +685,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://rashtriyamilitaryschools.edu.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -766,7 +806,9 @@
       "qualification_required": "Class 1–10 regular student with valid Aadhaar-seeded bank account",
       "qualification_required_hi": "कक्षा 1–10 के नियमित छात्र (आधार-सीडेड बैंक खाता अनिवार्य)",
       "quotas": "SC / ST / OBC / EBC / Minority students within income ceiling",
-      "income_limit": "₹2,50,000 / year"
+      "income_limit": "₹2,50,000 / year",
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "income",
@@ -778,6 +820,12 @@
     "downstream_scope": "Covers school books & uniform costs, ensures continuity into Class 10+",
     "downstream_scope_hi": "स्कूल शुल्क व किताबों का खर्च कवर कर उच्च शिक्षा की नींव रखता है",
     "downstream_scope_hinglish": "Covers school books & uniform costs, ensures continuity into Class 10+",
+    "promotion_path": "Academic Progression → Board Merit → National Scholarship & Entrance Track",
+    "promotion_path_hi": "शैक्षणिक प्रगति → बोर्ड मेरिट → राष्ट्रीय छात्रवृत्ति एवं प्रवेश परीक्षा मार्ग",
+    "promotion_path_hinglish": "Academic Progression → Board Merit → National Exam Track",
+    "experience_rules": "Freshers eligible · Class 1–10 regular student with valid Aadhaar-seeded bank account",
+    "experience_rules_hi": "फ्रेशर्स पात्र · कक्षा 1–10 के नियमित छात्र (आधार-सीडेड बैंक खाता अनिवार्य)",
+    "experience_rules_hinglish": "Freshers eligible · Class 1–10 regular student with valid Aadhaar-seeded bank account",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://scholarships.gov.in",
@@ -786,7 +834,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://scholarships.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -906,7 +954,9 @@
       "qualification_required": "Enrolled in Class 6, 7 or 8 with curiosity in STEM",
       "qualification_required_hi": "कक्षा 6, 7 या 8 में अध्ययनरत (विज्ञान व गणित में रुचि)",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "bonafide",
@@ -915,6 +965,12 @@
     "downstream_scope": "Builds analytical base for NMMS Class 8, NTSE, JEE & KVPY-INSPIRE",
     "downstream_scope_hi": "NMMS, JEE व राष्ट्रीय विज्ञान प्रतियोगिताओं के लिए तार्किक आधार निर्माण",
     "downstream_scope_hinglish": "Builds analytical base for NMMS Class 8, NTSE, JEE & KVPY-INSPIRE",
+    "promotion_path": "Academic Progression → Board Merit → National Scholarship & Entrance Track",
+    "promotion_path_hi": "शैक्षणिक प्रगति → बोर्ड मेरिट → राष्ट्रीय छात्रवृत्ति एवं प्रवेश परीक्षा मार्ग",
+    "promotion_path_hinglish": "Academic Progression → Board Merit → National Exam Track",
+    "experience_rules": "Freshers eligible · Enrolled in Class 6, 7 or 8 with curiosity in STEM",
+    "experience_rules_hi": "फ्रेशर्स पात्र · कक्षा 6, 7 या 8 में अध्ययनरत (विज्ञान व गणित में रुचि)",
+    "experience_rules_hinglish": "Freshers eligible · Enrolled in Class 6, 7 or 8 with curiosity in STEM",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://olympiads.hbcse.tifr.res.in",
@@ -923,7 +979,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://olympiads.hbcse.tifr.res.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -1044,7 +1100,9 @@
       "qualification_required": "Studying in Class 8 in Govt / Govt-Aided School (Min 55% in Class 7)",
       "qualification_required_hi": "सरकारी/सहायता प्राप्त स्कूल में कक्षा 8 में अध्ययनरत (कक्षा 7 में 55% अंक)",
       "quotas": "SC/ST 5% marks relaxation (50% in Class 7); state district-wise quota",
-      "income_limit": "Annual Parental Income below ₹3,50,000"
+      "income_limit": "Annual Parental Income below ₹3,50,000",
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "income",
@@ -1055,6 +1113,12 @@
     "downstream_scope": "₹12,000/year guaranteed for Class 9, 10, 11, 12 to finish school smoothly",
     "downstream_scope_hi": "कक्षा 9 से 12 तक लगातार 4 वर्षों तक ₹12,000 प्रतिवर्ष सीधे बैंक खाते में",
     "downstream_scope_hinglish": "₹12,000/year guaranteed for Class 9, 10, 11, 12 to finish school smoothly",
+    "promotion_path": "Academic Progression → Board Merit → National Scholarship & Entrance Track",
+    "promotion_path_hi": "शैक्षणिक प्रगति → बोर्ड मेरिट → राष्ट्रीय छात्रवृत्ति एवं प्रवेश परीक्षा मार्ग",
+    "promotion_path_hinglish": "Academic Progression → Board Merit → National Exam Track",
+    "experience_rules": "Freshers eligible · Studying in Class 8 in Govt / Govt-Aided School (Min 55% in Class 7)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · सरकारी/सहायता प्राप्त स्कूल में कक्षा 8 में अध्ययनरत (कक्षा 7 में 55% अंक)",
+    "experience_rules_hinglish": "Freshers eligible · Studying in Class 8 in Govt / Govt-Aided School (Min 55% in Class 7)",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://scholarships.gov.in",
@@ -1063,7 +1127,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://scholarships.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -1184,7 +1248,9 @@
       "qualification_required": "Studying in Class 8 in recognized school in same district",
       "qualification_required_hi": "संबंधित जिले के मान्यता प्राप्त स्कूल में कक्षा 8 में अध्ययनरत",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "birth",
@@ -1196,6 +1262,12 @@
     "downstream_scope": "Free Class 9–12 CBSE boarding education + career coaching support",
     "downstream_scope_hi": "कक्षा 9 से 12 तक निःशुल्क आवासीय CBSE शिक्षा व करियर मार्गदर्शन",
     "downstream_scope_hinglish": "Free Class 9–12 CBSE boarding education + career coaching support",
+    "promotion_path": "Academic Progression → Board Merit → National Scholarship & Entrance Track",
+    "promotion_path_hi": "शैक्षणिक प्रगति → बोर्ड मेरिट → राष्ट्रीय छात्रवृत्ति एवं प्रवेश परीक्षा मार्ग",
+    "promotion_path_hinglish": "Academic Progression → Board Merit → National Exam Track",
+    "experience_rules": "Freshers eligible · Studying in Class 8 in recognized school in same district",
+    "experience_rules_hi": "फ्रेशर्स पात्र · संबंधित जिले के मान्यता प्राप्त स्कूल में कक्षा 8 में अध्ययनरत",
+    "experience_rules_hinglish": "Freshers eligible · Studying in Class 8 in recognized school in same district",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://navodaya.gov.in",
@@ -1204,7 +1276,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://navodaya.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -1326,7 +1398,9 @@
       "qualification_required": "Age 13–15 Years as on March 31, passing Class 8",
       "qualification_required_hi": "31 मार्च को आयु 13 से 15 वर्ष, कक्षा 8 उत्तीर्ण",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "birth",
@@ -1338,6 +1412,12 @@
     "downstream_scope": "Structured Science & NDA Officer Training from Class 9 to 12",
     "downstream_scope_hi": "कक्षा 9 से 12 तक विज्ञान और NDA ऑफिसर एंट्री की विशेष तैयारी",
     "downstream_scope_hinglish": "Structured Science & NDA Officer Training from Class 9 to 12",
+    "promotion_path": "Academic Progression → Board Merit → National Scholarship & Entrance Track",
+    "promotion_path_hi": "शैक्षणिक प्रगति → बोर्ड मेरिट → राष्ट्रीय छात्रवृत्ति एवं प्रवेश परीक्षा मार्ग",
+    "promotion_path_hinglish": "Academic Progression → Board Merit → National Exam Track",
+    "experience_rules": "Freshers eligible · Age 13–15 Years as on March 31, passing Class 8",
+    "experience_rules_hi": "फ्रेशर्स पात्र · 31 मार्च को आयु 13 से 15 वर्ष, कक्षा 8 उत्तीर्ण",
+    "experience_rules_hinglish": "Freshers eligible · Age 13–15 Years as on March 31, passing Class 8",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://exams.nta.ac.in/AISSEE/",
@@ -1346,7 +1426,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://exams.nta.ac.in/AISSEE/",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -1467,7 +1547,9 @@
       "qualification_required": "OBC/EBC/DNT student in Class 9 or 11 (60%+ in Class 8/10)",
       "qualification_required_hi": "कक्षा 9 या 11 में अध्ययनरत OBC/EBC/DNT छात्र (पूर्व कक्षा में 60%+ अंक)",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": "Annual Income <= ₹2,50,000"
+      "income_limit": "Annual Income <= ₹2,50,000",
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "income",
@@ -1479,6 +1561,12 @@
     "downstream_scope": "Covers tuition & hostel fees at top empanelled schools up to Class 12",
     "downstream_scope_hi": "शीर्ष आवासीय/प्राइवेट स्कूलों में कक्षा 12 तक पूरी फीस और हॉस्टल सहायता",
     "downstream_scope_hinglish": "Covers tuition & hostel fees at top empanelled schools up to Class 12",
+    "promotion_path": "Academic Progression → Board Merit → National Scholarship & Entrance Track",
+    "promotion_path_hi": "शैक्षणिक प्रगति → बोर्ड मेरिट → राष्ट्रीय छात्रवृत्ति एवं प्रवेश परीक्षा मार्ग",
+    "promotion_path_hinglish": "Academic Progression → Board Merit → National Exam Track",
+    "experience_rules": "Freshers eligible · OBC/EBC/DNT student in Class 9 or 11 (60%+ in Class 8/10)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · कक्षा 9 या 11 में अध्ययनरत OBC/EBC/DNT छात्र (पूर्व कक्षा में 60%+ अंक)",
+    "experience_rules_hinglish": "Freshers eligible · OBC/EBC/DNT student in Class 9 or 11 (60%+ in Class 8/10)",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://scholarships.gov.in",
@@ -1487,7 +1575,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://scholarships.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -1607,7 +1695,9 @@
       "qualification_required": "BSEB 10th Matric 1st Division Pass (2nd Div SC/ST ₹8,000)",
       "qualification_required_hi": "बिहार बोर्ड 10वीं (मैट्रिक) प्रथम श्रेणी से उत्तीर्ण (SC/ST द्वितीय श्रेणी ₹8,000)",
       "quotas": "Bihar Domicile BSEB Matric Students (Unmarried)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -1619,6 +1709,12 @@
     "downstream_scope": "Supports purchase of 11th/Polytechnic/ITI books and exam forms",
     "downstream_scope_hi": "11वीं, पॉलिटेक्निक या ITI एडमिशन एवं किताबों की फीस में तुरंत मदद",
     "downstream_scope_hinglish": "Supports purchase of 11th/Polytechnic/ITI books and exam forms",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · BSEB 10th Matric 1st Division Pass (2nd Div SC/ST ₹8,000)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · बिहार बोर्ड 10वीं (मैट्रिक) प्रथम श्रेणी से उत्तीर्ण (SC/ST द्वितीय श्रेणी ₹8,000)",
+    "experience_rules_hinglish": "Freshers eligible · BSEB 10th Matric 1st Division Pass (2nd Div SC/ST ₹8,000)",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://medhasoft.bihar.gov.in",
@@ -1627,7 +1723,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://medhasoft.bihar.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -1747,7 +1843,9 @@
       "qualification_required": "UP Resident studying in Class 9 or 10 (Income within limit)",
       "qualification_required_hi": "उत्तर प्रदेश निवासी एवं कक्षा 9/10 का नियमित छात्र",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": "₹2,00,000 (Gen/OBC/Min) / ₹2,50,000 (SC/ST)"
+      "income_limit": "₹2,00,000 (Gen/OBC/Min) / ₹2,50,000 (SC/ST)",
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "dom",
@@ -1759,6 +1857,12 @@
     "downstream_scope": "Funds Class 9-10 education and board exam registration expenses",
     "downstream_scope_hi": "कक्षा 9–10 की शिक्षा और बोर्ड परीक्षा शुल्क सहायता",
     "downstream_scope_hinglish": "Funds Class 9-10 education and board exam registration expenses",
+    "promotion_path": "Academic Progression → Board Merit → National Scholarship & Entrance Track",
+    "promotion_path_hi": "शैक्षणिक प्रगति → बोर्ड मेरिट → राष्ट्रीय छात्रवृत्ति एवं प्रवेश परीक्षा मार्ग",
+    "promotion_path_hinglish": "Academic Progression → Board Merit → National Exam Track",
+    "experience_rules": "Freshers eligible · UP Resident studying in Class 9 or 10 (Income within limit)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · उत्तर प्रदेश निवासी एवं कक्षा 9/10 का नियमित छात्र",
+    "experience_rules_hinglish": "Freshers eligible · UP Resident studying in Class 9 or 10 (Income within limit)",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://scholarship.up.gov.in",
@@ -1767,7 +1871,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://scholarship.up.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -1900,7 +2004,9 @@
       "qualification_required": "10th Matriculation Pass (Science & Maths for Engineering Trades)",
       "qualification_required_hi": "10वीं पास (इंजीनियरिंग ट्रेड के लिए गणित व विज्ञान सहित)",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -1911,6 +2017,12 @@
     "downstream_scope": "Opens Railway RRB ALP, Technician, PSU Apprentices, Ordnance & Govt Skill Posts",
     "downstream_scope_hi": "रेलवे ALP, टेक्नीशियन, PSU अपरेंटिस व राज्य तकनीकी नौकरियाँ खुलती हैं",
     "downstream_scope_hinglish": "Opens Railway RRB ALP, Technician, PSU Apprentices, Ordnance & Govt Skill Posts",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · 10th Matriculation Pass (Science & Maths for Engineering Trades)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · 10वीं पास (इंजीनियरिंग ट्रेड के लिए गणित व विज्ञान सहित)",
+    "experience_rules_hinglish": "Freshers eligible · 10th Matriculation Pass (Science & Maths for Engineering Trades)",
     "what_if_tag": "after_10th_iti",
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://ncvtmis.gov.in",
@@ -1919,7 +2031,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://ncvtmis.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -2052,7 +2164,9 @@
       "qualification_required": "10th Pass with min 35%–50% marks (Lateral Entry in 2nd Yr via 12th/ITI)",
       "qualification_required_hi": "10वीं पास (सीधे 2nd ईयर में प्रवेश के लिए 12वीं PCM या ITI)",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -2064,6 +2178,12 @@
     "downstream_scope": "3-Year Diploma opens RRB JE, SSC JE, DRDO STA-B, State JE & Direct B.Tech Lateral Entry",
     "downstream_scope_hi": "रेलवे JE, SSC JE, DRDO STA-B व सीधे B.Tech 2nd Year लेटरल एंट्री",
     "downstream_scope_hinglish": "3-Year Diploma opens RRB JE, SSC JE, DRDO STA-B, State JE & Direct B.Tech Lateral Entry",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · 10th Pass with min 35%–50% marks (Lateral Entry in 2nd Yr via 12th/ITI)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · 10वीं पास (सीधे 2nd ईयर में प्रवेश के लिए 12वीं PCM या ITI)",
+    "experience_rules_hinglish": "Freshers eligible · 10th Pass with min 35%–50% marks (Lateral Entry in 2nd Yr via 12th/ITI)",
     "what_if_tag": "after_10th_polytechnic",
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://bceceboard.bihar.gov.in",
@@ -2072,7 +2192,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://bceceboard.bihar.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -2192,7 +2312,9 @@
       "qualification_required": "Class 12 Passing/Appearing with Physics, Chemistry, Mathematics (PCM)",
       "qualification_required_hi": "भौतिकी, रसायन, गणित (PCM) सहित कक्षा 12वीं उत्तीर्ण/अध्ययनरत",
       "quotas": "OBC-NCL 27%, EWS 10%, SC 15%, ST 7.5%, PwD 5% + Home State NIT Quota",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -2204,6 +2326,12 @@
     "downstream_scope": "B.Tech CSE/ECE/Core -> GATE, ISRO, DRDO, NIC, PSU & Core Product Software Careers",
     "downstream_scope_hi": "B.Tech (CSE/Core) -> ISRO, DRDO, NIC, GATE, PSUs और टॉप टेक करियर",
     "downstream_scope_hinglish": "B.Tech CSE/ECE/Core -> GATE, ISRO, DRDO, NIC, PSU & Core Product Software Careers",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · Class 12 Passing/Appearing with Physics, Chemistry, Mathematics (PCM)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · भौतिकी, रसायन, गणित (PCM) सहित कक्षा 12वीं उत्तीर्ण/अध्ययनरत",
+    "experience_rules_hinglish": "Freshers eligible · Class 12 Passing/Appearing with Physics, Chemistry, Mathematics (PCM)",
     "what_if_tag": "after_12th_btech",
     "presetKey": "SSC_PHOTO",
     "officialApplyUrl": "https://jeemain.nta.nic.in",
@@ -2212,7 +2340,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://jeemain.nta.nic.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -2345,7 +2473,9 @@
       "qualification_required": "Class 12 PCB with English (50% Gen / 40% Reserved)",
       "qualification_required_hi": "जीवविज्ञान (PCB) एवं अंग्रेजी के साथ कक्षा 12वीं",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -2357,6 +2487,12 @@
     "downstream_scope": "Medical Officer, Govt Hospital Doctor, Armed Forces Medical Services (AFMC), Research",
     "downstream_scope_hi": "MBBS डॉक्टर, सरकारी चिकित्सा अधिकारी, AFMC सैन्य डॉक्टर व मेडिकल रिसर्च",
     "downstream_scope_hinglish": "Medical Officer, Govt Hospital Doctor, Armed Forces Medical Services (AFMC), Research",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · Class 12 PCB with English (50% Gen / 40% Reserved)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · जीवविज्ञान (PCB) एवं अंग्रेजी के साथ कक्षा 12वीं",
+    "experience_rules_hinglish": "Freshers eligible · Class 12 PCB with English (50% Gen / 40% Reserved)",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://neet.nta.nic.in",
@@ -2365,7 +2501,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://neet.nta.nic.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -2485,7 +2621,9 @@
       "qualification_required": "Class 12 Pass in Arts, Science, or Commerce (No upper age limit)",
       "qualification_required_hi": "कला, विज्ञान या वाणिज्य किसी भी संकाय से 12वीं उत्तीर्ण",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -2496,6 +2634,12 @@
     "downstream_scope": "Top Central Univ BA/B.Sc/B.Com/BCA leading to UPSC, BPSC, SSC CGL, CAT & Banking",
     "downstream_scope_hi": "प्रतिष्ठित केंद्रीय विश्वविद्यालय से डिग्री -> UPSC, BPSC, SSC CGL, बैंक व CAT",
     "downstream_scope_hinglish": "Top Central Univ BA/B.Sc/B.Com/BCA leading to UPSC, BPSC, SSC CGL, CAT & Banking",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · Class 12 Pass in Arts, Science, or Commerce (No upper age limit)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · कला, विज्ञान या वाणिज्य किसी भी संकाय से 12वीं उत्तीर्ण",
+    "experience_rules_hinglish": "Freshers eligible · Class 12 Pass in Arts, Science, or Commerce (No upper age limit)",
     "what_if_tag": "after_12th_grad",
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://exams.nta.ac.in/CUET-UG/",
@@ -2504,7 +2648,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://exams.nta.ac.in/CUET-UG/",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -2637,7 +2781,9 @@
       "qualification_required": "Class 12 Pass (PCM required for Air Force & Navy; Any stream for Army Wing)",
       "qualification_required_hi": "12वीं पास (एयरफोर्स/नेवी हेतु PCM, आर्मी हेतु कोई भी विषय)",
       "quotas": "Permanent Commission for Unmarried Male & Female Candidates",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -2649,6 +2795,12 @@
     "downstream_scope": "Free 3-Yr NDA Graduation + Commissioned Lieutenant / Sub-Lt / Flying Officer",
     "downstream_scope_hi": "3-वर्षीय निःशुल्क स्नातक डिग्री और सीधे सेना में कमिशंड लेफ्टिनेंट पद",
     "downstream_scope_hinglish": "Free 3-Yr NDA Graduation + Commissioned Lieutenant / Sub-Lt / Flying Officer",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · Class 12 Pass (PCM required for Air Force & Navy; Any stream for Army Wing)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · 12वीं पास (एयरफोर्स/नेवी हेतु PCM, आर्मी हेतु कोई भी विषय)",
+    "experience_rules_hinglish": "Freshers eligible · Class 12 Pass (PCM required for Air Force & Navy; Any stream for Army Wing)",
     "what_if_tag": null,
     "presetKey": "SSC_PHOTO",
     "officialApplyUrl": "https://upsconline.nic.in",
@@ -2657,7 +2809,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://upsconline.nic.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -2778,7 +2930,9 @@
       "qualification_required": "Enrolled post-Class 10 (11th, 12th, ITI, Diploma, B.Tech, B.A/B.Sc) with valid FY Income & Caste",
       "qualification_required_hi": "10वीं के बाद किसी भी मान्यता प्राप्त कोर्स (11वीं, ITI, पॉलिटेक्निक, B.Tech, स्नातक) में नामांकित",
       "quotas": "SC / ST / OBC-NCL / EBC / Minority (Requires CURRENT Financial Year Income & NCL!)",
-      "income_limit": "Annual Family Income <= ₹2,50,000–₹3,00,000 (State specific)"
+      "income_limit": "Annual Family Income <= ₹2,50,000–₹3,00,000 (State specific)",
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -2791,6 +2945,12 @@
     "downstream_scope": "Makes ITI, Polytechnic, B.Tech & Degree financially stress-free for families",
     "downstream_scope_hi": "परिवार पर आर्थिक बोझ डाले बिना ITI, पॉलिटेक्निक, स्नातक व B.Tech की पढ़ाई पूरी करवाता है",
     "downstream_scope_hinglish": "Makes ITI, Polytechnic, B.Tech & Degree financially stress-free for families",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · Enrolled post-Class 10 (11th, 12th, ITI, Diploma, B.Tech, B.A/B.Sc) with valid FY Income & Caste",
+    "experience_rules_hi": "फ्रेशर्स पात्र · 10वीं के बाद किसी भी मान्यता प्राप्त कोर्स (11वीं, ITI, पॉलिटेक्निक, B.Tech, स्नातक) में नामांकित",
+    "experience_rules_hinglish": "Freshers eligible · Enrolled post-Class 10 (11th, 12th, ITI, Diploma, B.Tech, B.A/B.Sc) with valid FY Income & Caste",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://pmsonline.bihar.gov.in",
@@ -2799,7 +2959,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://pmsonline.bihar.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -2920,7 +3080,9 @@
       "qualification_required": "Top 1% in Class 12 Board Exam pursuing Natural/Basic Sciences (B.Sc/BS/Int M.Sc)",
       "qualification_required_hi": "12वीं बोर्ड में शीर्ष 1% मेरिट और B.Sc/Integrated M.Sc में नामांकन",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m12",
@@ -2931,6 +3093,12 @@
     "downstream_scope": "Supports Basic Science research towards ISRO, BARC, CSIR-NET & PhD fellowships",
     "downstream_scope_hi": "ISRO, BARC, CSIR-NET व उच्च वैज्ञानिक शोध करियर के लिए मजबूत वित्तीय आधार",
     "downstream_scope_hinglish": "Supports Basic Science research towards ISRO, BARC, CSIR-NET & PhD fellowships",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · Top 1% in Class 12 Board Exam pursuing Natural/Basic Sciences (B.Sc/BS/Int M.Sc)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · 12वीं बोर्ड में शीर्ष 1% मेरिट और B.Sc/Integrated M.Sc में नामांकन",
+    "experience_rules_hinglish": "Freshers eligible · Top 1% in Class 12 Board Exam pursuing Natural/Basic Sciences (B.Sc/BS/Int M.Sc)",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://online-inspire.gov.in",
@@ -2939,7 +3107,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://online-inspire.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -3059,7 +3227,9 @@
       "qualification_required": "Unmarried Girl passing BSEB 12th Inter in any division",
       "qualification_required_hi": "बिहार बोर्ड इंटर (12वीं) उत्तीर्ण अविवाहित छात्रा (प्रथम/द्वितीय/तृतीय श्रेणी सभी)",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m12",
@@ -3070,6 +3240,12 @@
     "downstream_scope": "Funds UG college admission (B.Sc/B.Tech/BA/B.Com) & exam prep",
     "downstream_scope_hi": "कॉलेज स्नातक प्रवेश एवं प्रतियोगी परीक्षाओं की तैयारी हेतु सहायता",
     "downstream_scope_hinglish": "Funds UG college admission (B.Sc/B.Tech/BA/B.Com) & exam prep",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · Unmarried Girl passing BSEB 12th Inter in any division",
+    "experience_rules_hi": "फ्रेशर्स पात्र · बिहार बोर्ड इंटर (12वीं) उत्तीर्ण अविवाहित छात्रा (प्रथम/द्वितीय/तृतीय श्रेणी सभी)",
+    "experience_rules_hinglish": "Freshers eligible · Unmarried Girl passing BSEB 12th Inter in any division",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://medhasoft.bihar.gov.in",
@@ -3078,7 +3254,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://medhasoft.bihar.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -3198,7 +3374,9 @@
       "qualification_required": "Girl admitted to 1st Year (or 2nd Yr Lateral) AICTE approved Degree/Diploma",
       "qualification_required_hi": "AICTE मान्यता प्राप्त डिप्लोमा या B.Tech प्रथम/द्वितीय वर्ष में प्रवेशित छात्रा",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": "Annual Family Income <= ₹8,00,000"
+      "income_limit": "Annual Family Income <= ₹8,00,000",
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -3211,6 +3389,12 @@
     "downstream_scope": "Supports B.Tech/Diploma completion towards GATE, ISRO, DRDO, NIC & PSU Engineering roles",
     "downstream_scope_hi": "B.Tech/डिप्लोमा की पढ़ाई कर ISRO, DRDO, NIC व PSU इंजीनियरिंग करियर में सहायक",
     "downstream_scope_hinglish": "Supports B.Tech/Diploma completion towards GATE, ISRO, DRDO, NIC & PSU Engineering roles",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · Girl admitted to 1st Year (or 2nd Yr Lateral) AICTE approved Degree/Diploma",
+    "experience_rules_hi": "फ्रेशर्स पात्र · AICTE मान्यता प्राप्त डिप्लोमा या B.Tech प्रथम/द्वितीय वर्ष में प्रवेशित छात्रा",
+    "experience_rules_hinglish": "Freshers eligible · Girl admitted to 1st Year (or 2nd Yr Lateral) AICTE approved Degree/Diploma",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://scholarships.gov.in",
@@ -3219,7 +3403,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://scholarships.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -3339,7 +3523,9 @@
       "qualification_required": "Specially-abled (>=40% disability) admitted in AICTE Diploma/B.Tech",
       "qualification_required_hi": "न्यूनतम 40% दिव्यांगता के साथ AICTE डिप्लोमा/डिग्री में नामांकित",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": "Annual Family Income <= ₹8,00,000"
+      "income_limit": "Annual Family Income <= ₹8,00,000",
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -3351,6 +3537,12 @@
     "downstream_scope": "Empowers engineering students for PwD-reserved PSU, NIC & Civil Services cadres",
     "downstream_scope_hi": "PSU, NIC व सिविल सेवाओं के PwD आरक्षित पदों हेतु तकनीकी सशक्तिकरण",
     "downstream_scope_hinglish": "Empowers engineering students for PwD-reserved PSU, NIC & Civil Services cadres",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · Specially-abled (>=40% disability) admitted in AICTE Diploma/B.Tech",
+    "experience_rules_hi": "फ्रेशर्स पात्र · न्यूनतम 40% दिव्यांगता के साथ AICTE डिप्लोमा/डिग्री में नामांकित",
+    "experience_rules_hinglish": "Freshers eligible · Specially-abled (>=40% disability) admitted in AICTE Diploma/B.Tech",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://scholarships.gov.in",
@@ -3359,7 +3551,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://scholarships.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -3479,7 +3671,9 @@
       "qualification_required": "Above 80th percentile in Class 12 Board pursuing Regular UG/PG",
       "qualification_required_hi": "12वीं बोर्ड में 80 परसेंटाइल से अधिक अंक और नियमित कॉलेज डिग्री में अध्ययनरत",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": "Parental Income <= ₹4,50,000 / year"
+      "income_limit": "Parental Income <= ₹4,50,000 / year",
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m12",
@@ -3491,6 +3685,12 @@
     "downstream_scope": "Reduces UG tuition burden during preparation for GATE, UPSC, BPSC, SSC CGL",
     "downstream_scope_hi": "स्नातक पढ़ाई के साथ GATE, UPSC, BPSC या SSC CGL तैयारी का आर्थिक सहयोग",
     "downstream_scope_hinglish": "Reduces UG tuition burden during preparation for GATE, UPSC, BPSC, SSC CGL",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · Above 80th percentile in Class 12 Board pursuing Regular UG/PG",
+    "experience_rules_hi": "फ्रेशर्स पात्र · 12वीं बोर्ड में 80 परसेंटाइल से अधिक अंक और नियमित कॉलेज डिग्री में अध्ययनरत",
+    "experience_rules_hinglish": "Freshers eligible · Above 80th percentile in Class 12 Board pursuing Regular UG/PG",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://scholarships.gov.in",
@@ -3499,7 +3699,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://scholarships.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -3561,13 +3761,15 @@
     "sector": "tech",
     "tags": [
       "tech",
+      "pg_research",
       "central"
     ],
     "stage": [
       "ug_btech",
+      "pg_research",
       "career_govt_tech"
     ],
-    "stage_label": "B.Tech 3rd/4th Yr & Grad",
+    "stage_label": "B.Tech / GATE PG & PSU",
     "state_scope": [
       "ALL_INDIA"
     ],
@@ -3620,18 +3822,27 @@
       "qualification_required": "Currently in 3rd/Final Year or completed B.E./B.Tech/M.Sc/MCA",
       "qualification_required_hi": "B.Tech 3rd/4th ईयर में अध्ययनरत या स्नातक (B.E./B.Tech/MCA/M.Sc)",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
       "m12",
       "tech",
+      "degree_pg",
       "caste",
       "id"
     ],
     "downstream_scope": "Direct shortlisting for DRDO Scientist B, IOCL, ONGC, NTPC, PGCIL, BARC + IIT/IISc M.Tech",
     "downstream_scope_hi": "DRDO Scientist B, महारत्न PSUs (NTPC/ONGC/PGCIL/IOCL), BARC व IIT M.Tech के रास्ते खुलते हैं",
     "downstream_scope_hinglish": "Direct shortlisting for DRDO Scientist B, IOCL, ONGC, NTPC, PGCIL, BARC + IIT/IISc M.Tech",
+    "promotion_path": "B.Tech/M.Sc + GATE → IIT M.Tech / Ph.D (PMRF) or Maharatna PSU Executive → Chief General Manager",
+    "promotion_path_hi": "GATE स्कोर → IIT M.Tech/Ph.D या महारत्न PSU कार्यकारी अधिकारी → मुख्य महाप्रबंधक",
+    "promotion_path_hinglish": "GATE Score → IIT M.Tech/PhD ya PSU Executive → Chief General Manager",
+    "experience_rules": "Freshers eligible · Currently in 3rd/Final Year or completed B.E./B.Tech/M.Sc/MCA",
+    "experience_rules_hi": "फ्रेशर्स पात्र · B.Tech 3rd/4th ईयर में अध्ययनरत या स्नातक (B.E./B.Tech/MCA/M.Sc)",
+    "experience_rules_hinglish": "Freshers eligible · Currently in 3rd/Final Year or completed B.E./B.Tech/M.Sc/MCA",
     "what_if_tag": "after_btech_gate",
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://gate2027.iitk.ac.in",
@@ -3640,7 +3851,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://gate2027.iitk.ac.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -3759,7 +3970,9 @@
       "qualification_required": "B.Sc / BCA / BIT with Maths or Statistics (60% Gen / 55% SC/ST)",
       "qualification_required_hi": "गणित/सांख्यिकी के साथ B.Sc / BCA स्नातक (60% सामान्य / 55% SC/ST)",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -3771,6 +3984,12 @@
     "downstream_scope": "B.Tech equivalent MCA degree opening ISRO, NIC, PSUs, Software Engineering & BPSC TRE CS",
     "downstream_scope_hi": "MCA के बाद B.Tech के समतुल्य ISRO, NIC, बैंकिंग IT व सॉफ्टवेयर इंजीनियरिंग करियर",
     "downstream_scope_hinglish": "B.Tech equivalent MCA degree opening ISRO, NIC, PSUs, Software Engineering & BPSC TRE CS",
+    "promotion_path": "Probation / Group-A-B Entry → Senior Scale → Gazetted / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक चयन (ग्रुप A/B) → सीनियर स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Entry Group A/B → Senior Scale → Departmental Promotion",
+    "experience_rules": "Freshers eligible · B.Sc / BCA / BIT with Maths or Statistics (60% Gen / 55% SC/ST)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · गणित/सांख्यिकी के साथ B.Sc / BCA स्नातक (60% सामान्य / 55% SC/ST)",
+    "experience_rules_hinglish": "Freshers eligible · B.Sc / BCA / BIT with Maths or Statistics (60% Gen / 55% SC/ST)",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://nimcet.admissions.nic.in",
@@ -3779,7 +3998,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://nimcet.admissions.nic.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -3900,7 +4119,9 @@
       "qualification_required": "Pre-final / Final year B.Tech (CSE/ECE/ME/EE) / M.Sc with 75%+ or 7.5+ CGPA",
       "qualification_required_hi": "B.Tech 3rd/4th ईयर (7.5+ CGPA) — कॉलेज से बोनाफाइड NOC आवश्यक",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "bonafide",
@@ -3912,6 +4133,12 @@
     "downstream_scope": "Boosts technical resume for ISRO ICRB, DRDO Scientist B, BARC & Core R&D interviews",
     "downstream_scope_hi": "ISRO, DRDO व BARC साक्षात्कार में प्रोजेक्ट अनुभव से निर्णायक बढ़त",
     "downstream_scope_hinglish": "Boosts technical resume for ISRO ICRB, DRDO Scientist B, BARC & Core R&D interviews",
+    "promotion_path": "Probation / Group-A-B Entry → Senior Scale → Gazetted / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक चयन (ग्रुप A/B) → सीनियर स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Entry Group A/B → Senior Scale → Departmental Promotion",
+    "experience_rules": "Freshers eligible · Pre-final / Final year B.Tech (CSE/ECE/ME/EE) / M.Sc with 75%+ or 7.5+ CGPA",
+    "experience_rules_hi": "फ्रेशर्स पात्र · B.Tech 3rd/4th ईयर (7.5+ CGPA) — कॉलेज से बोनाफाइड NOC आवश्यक",
+    "experience_rules_hinglish": "Freshers eligible · Pre-final / Final year B.Tech (CSE/ECE/ME/EE) / M.Sc with 75%+ or 7.5+ CGPA",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://www.isro.gov.in/Students.html",
@@ -3920,7 +4147,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://www.isro.gov.in/Students.html",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -4053,7 +4280,9 @@
       "qualification_required": "B.E./B.Tech First Class (Min 65% / 6.84 CGPA) in CSE, ECE, or Mechanical",
       "qualification_required_hi": "CSE / ECE / मैकेनिकल में प्रथम श्रेणी B.E./B.Tech (न्यूनतम 65% या 6.84 CGPA)",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "tech",
@@ -4065,6 +4294,12 @@
     "downstream_scope": "Gazetted Space Scientist role with fast-track promotion to Scientist 'SD/SE/SF'",
     "downstream_scope_hi": "भारत के स्पेस मिशन में ग्रुप-A राजपत्रित वैज्ञानिक के रूप में करियर",
     "downstream_scope_hinglish": "Gazetted Space Scientist role with fast-track promotion to Scientist 'SD/SE/SF'",
+    "promotion_path": "Probation / Group-A-B Entry → Senior Scale → Gazetted / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक चयन (ग्रुप A/B) → सीनियर स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Entry Group A/B → Senior Scale → Departmental Promotion",
+    "experience_rules": "Freshers eligible · B.E./B.Tech First Class (Min 65% / 6.84 CGPA) in CSE, ECE, or Mechanical",
+    "experience_rules_hi": "फ्रेशर्स पात्र · CSE / ECE / मैकेनिकल में प्रथम श्रेणी B.E./B.Tech (न्यूनतम 65% या 6.84 CGPA)",
+    "experience_rules_hinglish": "Freshers eligible · B.E./B.Tech First Class (Min 65% / 6.84 CGPA) in CSE, ECE, or Mechanical",
     "what_if_tag": "after_btech_agencies",
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://www.isro.gov.in/Careers.html",
@@ -4073,7 +4308,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -4207,7 +4442,9 @@
       "qualification_required": "First Class Bachelor's in Engg/Tech (CS/ECE/ME) + Valid GATE Score",
       "qualification_required_hi": "संबंधित ब्रांच (CS/ECE/ME) में प्रथम श्रेणी B.Tech + वैध GATE स्कोरकार्ड",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "tech",
@@ -4219,6 +4456,12 @@
     "downstream_scope": "Class-1 Defence Scientist developing sovereign aerospace, AI & missile systems",
     "downstream_scope_hi": "भारत के रक्षा अनुसंधान (AI, रडार, मिसाइल सिस्टम) में ग्रुप-A राजपत्रित वैज्ञानिक",
     "downstream_scope_hinglish": "Class-1 Defence Scientist developing sovereign aerospace, AI & missile systems",
+    "promotion_path": "Probation / Group-A-B Entry → Senior Scale → Gazetted / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक चयन (ग्रुप A/B) → सीनियर स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Entry Group A/B → Senior Scale → Departmental Promotion",
+    "experience_rules": "Freshers eligible · First Class Bachelor's in Engg/Tech (CS/ECE/ME) + Valid GATE Score",
+    "experience_rules_hi": "फ्रेशर्स पात्र · संबंधित ब्रांच (CS/ECE/ME) में प्रथम श्रेणी B.Tech + वैध GATE स्कोरकार्ड",
+    "experience_rules_hinglish": "Freshers eligible · First Class Bachelor's in Engg/Tech (CS/ECE/ME) + Valid GATE Score",
     "what_if_tag": "after_btech_agencies",
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://rac.gov.in",
@@ -4227,7 +4470,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://rac.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -4360,7 +4603,9 @@
       "qualification_required": "B.E./B.Tech (CSE/IT/ECE) or MCA / M.Sc IT (No GATE needed for NIC written)",
       "qualification_required_hi": "B.E./B.Tech (CSE/IT/ECE) या MCA / M.Sc IT उत्तीर्ण",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "tech",
@@ -4372,6 +4617,12 @@
     "downstream_scope": "Architects national digital platforms (e-Courts, Aadhaar, UPI/DBT infra, Govt Portals)",
     "downstream_scope_hi": "भारत सरकार के डिजिटल पोर्टल्स व e-Governance इंफ्रास्ट्रक्चर का संचालन",
     "downstream_scope_hinglish": "Architects national digital platforms (e-Courts, Aadhaar, UPI/DBT infra, Govt Portals)",
+    "promotion_path": "Probation / Group-A-B Entry → Senior Scale → Gazetted / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक चयन (ग्रुप A/B) → सीनियर स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Entry Group A/B → Senior Scale → Departmental Promotion",
+    "experience_rules": "Freshers eligible · B.E./B.Tech (CSE/IT/ECE) or MCA / M.Sc IT (No GATE needed for NIC written)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · B.E./B.Tech (CSE/IT/ECE) या MCA / M.Sc IT उत्तीर्ण",
+    "experience_rules_hinglish": "Freshers eligible · B.E./B.Tech (CSE/IT/ECE) or MCA / M.Sc IT (No GATE needed for NIC written)",
     "what_if_tag": "after_btech_agencies",
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://www.nielit.gov.in",
@@ -4380,7 +4631,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://www.nielit.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -4513,7 +4764,9 @@
       "qualification_required": "B.E./B.Tech or M.Sc (Min 60%) — Both BARC Test & GATE Route available",
       "qualification_required_hi": "न्यूनतम 60% के साथ B.Tech / M.Sc (BARC टेस्ट या GATE दोनों विकल्प)",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "tech",
@@ -4525,6 +4778,12 @@
     "downstream_scope": "1-Yr BARC Training School (₹55k/mo stipend) -> Group-A Scientific Officer 'C'",
     "downstream_scope_hi": "1 वर्ष की उच्च ट्रेनिंग (₹55,000 स्टाइपेंड) के बाद ग्रुप-A वैज्ञानिक अधिकारी पद",
     "downstream_scope_hinglish": "1-Yr BARC Training School (₹55k/mo stipend) -> Group-A Scientific Officer 'C'",
+    "promotion_path": "Probation / Group-A-B Entry → Senior Scale → Gazetted / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक चयन (ग्रुप A/B) → सीनियर स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Entry Group A/B → Senior Scale → Departmental Promotion",
+    "experience_rules": "Freshers eligible · B.E./B.Tech or M.Sc (Min 60%) — Both BARC Test & GATE Route available",
+    "experience_rules_hi": "फ्रेशर्स पात्र · न्यूनतम 60% के साथ B.Tech / M.Sc (BARC टेस्ट या GATE दोनों विकल्प)",
+    "experience_rules_hinglish": "Freshers eligible · B.E./B.Tech or M.Sc (Min 60%) — Both BARC Test & GATE Route available",
     "what_if_tag": "after_btech_agencies",
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://www.barconlineexam.com",
@@ -4533,7 +4792,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://www.barconlineexam.com",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -4666,7 +4925,9 @@
       "qualification_required": "First Class B.E./B.Tech or MCA/M.Sc in Computer Science/IT/Electronics",
       "qualification_required_hi": "कंप्यूटर साइंस / IT / इलेक्ट्रॉनिक्स में प्रथम श्रेणी B.Tech या MCA",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "tech",
@@ -4678,6 +4939,12 @@
     "downstream_scope": "Hands-on AI, PARAM supercomputing, and MeitY cybersecurity software development",
     "downstream_scope_hi": "सुपरकंप्यूटिंग, AI और सरकारी साइबर सुरक्षा प्रोजेक्ट्स में इंजीनियर करियर",
     "downstream_scope_hinglish": "Hands-on AI, PARAM supercomputing, and MeitY cybersecurity software development",
+    "promotion_path": "Probation / Group-A-B Entry → Senior Scale → Gazetted / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक चयन (ग्रुप A/B) → सीनियर स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Entry Group A/B → Senior Scale → Departmental Promotion",
+    "experience_rules": "Freshers eligible · First Class B.E./B.Tech or MCA/M.Sc in Computer Science/IT/Electronics",
+    "experience_rules_hi": "फ्रेशर्स पात्र · कंप्यूटर साइंस / IT / इलेक्ट्रॉनिक्स में प्रथम श्रेणी B.Tech या MCA",
+    "experience_rules_hinglish": "Freshers eligible · First Class B.E./B.Tech or MCA/M.Sc in Computer Science/IT/Electronics",
     "what_if_tag": "after_btech_agencies",
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://www.cdac.in/index.aspx?id=current_jobs",
@@ -4686,7 +4953,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://www.cdac.in/index.aspx?id=current_jobs",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -4819,7 +5086,9 @@
       "qualification_required": "4-Year Engg/Tech Degree in CS/IT/ECE OR Post Grad in CS/IT/MCA",
       "qualification_required_hi": "CS / IT / ECE में 4-वर्षीय B.Tech या MCA / DOEACC B-Level",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "tech",
@@ -4831,6 +5100,12 @@
     "downstream_scope": "Fast banking officer career track (IT Infrastructure, Core Banking & Cyber Risk)",
     "downstream_scope_hi": "सरकारी बैंक में सीधे स्केल-I ऑफिसर (कोर बैंकिंग व साइबर सुरक्षा)",
     "downstream_scope_hinglish": "Fast banking officer career track (IT Infrastructure, Core Banking & Cyber Risk)",
+    "promotion_path": "Probation / Group-A-B Entry → Senior Scale → Gazetted / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक चयन (ग्रुप A/B) → सीनियर स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Entry Group A/B → Senior Scale → Departmental Promotion",
+    "experience_rules": "Freshers eligible · 4-Year Engg/Tech Degree in CS/IT/ECE OR Post Grad in CS/IT/MCA",
+    "experience_rules_hi": "फ्रेशर्स पात्र · CS / IT / ECE में 4-वर्षीय B.Tech या MCA / DOEACC B-Level",
+    "experience_rules_hinglish": "Freshers eligible · 4-Year Engg/Tech Degree in CS/IT/ECE OR Post Grad in CS/IT/MCA",
     "what_if_tag": "after_btech_banking",
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://www.ibps.in",
@@ -4839,7 +5114,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://www.ibps.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -4972,7 +5247,9 @@
       "qualification_required": "B.E./B.Tech (Any branch for SEBI Gen; CS/IT for IT Stream)",
       "qualification_required_hi": "B.Tech (कंप्यूटर साइंस / IT स्ट्रीम हेतु इंजीनियरिंग डिग्री)",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "tech",
@@ -4984,6 +5261,12 @@
     "downstream_scope": "Elite financial regulatory technology leadership in Mumbai & metro centres",
     "downstream_scope_hi": "देश की शीर्ष वित्तीय नियामक संस्थाओं में सर्वोच्च स्तर का IT करियर",
     "downstream_scope_hinglish": "Elite financial regulatory technology leadership in Mumbai & metro centres",
+    "promotion_path": "Probation / Group-A-B Entry → Senior Scale → Gazetted / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक चयन (ग्रुप A/B) → सीनियर स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Entry Group A/B → Senior Scale → Departmental Promotion",
+    "experience_rules": "Freshers eligible · B.E./B.Tech (Any branch for SEBI Gen; CS/IT for IT Stream)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · B.Tech (कंप्यूटर साइंस / IT स्ट्रीम हेतु इंजीनियरिंग डिग्री)",
+    "experience_rules_hinglish": "Freshers eligible · B.E./B.Tech (Any branch for SEBI Gen; CS/IT for IT Stream)",
     "what_if_tag": "after_btech_banking",
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://www.sebi.gov.in",
@@ -4992,7 +5275,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://www.sebi.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -5127,7 +5410,9 @@
       "qualification_required": "3-Year Polytechnic Diploma or B.E./B.Tech in Engineering/CS/IT",
       "qualification_required_hi": "संबंधित इंजीनियरिंग ट्रेड में 3-वर्षीय पॉलिटेक्निक डिप्लोमा या B.Tech / BCA+PGDCA",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "tech",
@@ -5139,6 +5424,12 @@
     "downstream_scope": "Promotions to Senior Section Engineer (SSE) and Group-B Assistant Engineer",
     "downstream_scope_hi": "सीनियर सेक्शन इंजीनियर (SSE) व ग्रुप-B रेलवे अधिकारी पदोन्नति मार्ग",
     "downstream_scope_hinglish": "Promotions to Senior Section Engineer (SSE) and Group-B Assistant Engineer",
+    "promotion_path": "Probation / Group-A-B Entry → Senior Scale → Gazetted / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक चयन (ग्रुप A/B) → सीनियर स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Entry Group A/B → Senior Scale → Departmental Promotion",
+    "experience_rules": "Freshers eligible · 3-Year Polytechnic Diploma or B.E./B.Tech in Engineering/CS/IT",
+    "experience_rules_hi": "फ्रेशर्स पात्र · संबंधित इंजीनियरिंग ट्रेड में 3-वर्षीय पॉलिटेक्निक डिप्लोमा या B.Tech / BCA+PGDCA",
+    "experience_rules_hinglish": "Freshers eligible · 3-Year Polytechnic Diploma or B.E./B.Tech in Engineering/CS/IT",
     "what_if_tag": "after_10th_polytechnic",
     "presetKey": "RRB_PHOTO",
     "officialApplyUrl": "https://www.rrbapply.gov.in",
@@ -5147,7 +5438,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://www.rrbapply.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -5279,7 +5570,9 @@
       "qualification_required": "B.E./B.Tech (CS/IT) or MCA + Bihar STET Paper-II for BPSC TRE; 12th/B.Tech for BELTRON",
       "qualification_required_hi": "B.Tech (CS/IT) या MCA + STET पेपर-2 (शिक्षक हेतु); BELTRON DEO/प्रोग्रामर हेतु ग्रेजुएशन/कंप्यूटर",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "tech",
@@ -5292,6 +5585,12 @@
     "downstream_scope": "Permanent state-cadre PGT Computer Science teacher or district NIC/Collectorate IT post",
     "downstream_scope_hi": "स्थायी सरकारी +2 कंप्यूटर साइंस शिक्षक या राज्य कलेक्ट्रेट/विभागीय IT कैडर नौकरी",
     "downstream_scope_hinglish": "Permanent state-cadre PGT Computer Science teacher or district NIC/Collectorate IT post",
+    "promotion_path": "Probation / Group-A-B Entry → Senior Scale → Gazetted / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक चयन (ग्रुप A/B) → सीनियर स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Entry Group A/B → Senior Scale → Departmental Promotion",
+    "experience_rules": "Freshers eligible · B.E./B.Tech (CS/IT) or MCA + Bihar STET Paper-II for BPSC TRE; 12th/B.Tech for BELTRON",
+    "experience_rules_hi": "फ्रेशर्स पात्र · B.Tech (CS/IT) या MCA + STET पेपर-2 (शिक्षक हेतु); BELTRON DEO/प्रोग्रामर हेतु ग्रेजुएशन/कंप्यूटर",
+    "experience_rules_hinglish": "Freshers eligible · B.E./B.Tech (CS/IT) or MCA + Bihar STET Paper-II for BPSC TRE; 12th/B.Tech for BELTRON",
     "what_if_tag": "after_btech_state_it",
     "presetKey": "BSSC_PHOTO",
     "officialApplyUrl": "https://bpsc.bih.nic.in",
@@ -5300,7 +5599,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://bpsc.bih.nic.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -5432,7 +5731,9 @@
       "qualification_required": "Bachelor's Degree in any stream from a recognized university",
       "qualification_required_hi": "मान्यता प्राप्त विश्वविद्यालय से किसी भी विषय में स्नातक डिग्री",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "tech",
@@ -5445,6 +5746,12 @@
     "downstream_scope": "District Magistrate (IAS), Superintendent of Police (IPS), Foreign Diplomat (IFS)",
     "downstream_scope_hi": "जिलाधिकारी (IAS), पुलिस अधीक्षक (IPS), भारतीय विदेश सेवा (IFS) अधिकारी",
     "downstream_scope_hinglish": "District Magistrate (IAS), Superintendent of Police (IPS), Foreign Diplomat (IFS)",
+    "promotion_path": "Probation / Group-A-B Entry → Senior Scale → Gazetted / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक चयन (ग्रुप A/B) → सीनियर स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Entry Group A/B → Senior Scale → Departmental Promotion",
+    "experience_rules": "Freshers eligible · Bachelor's Degree in any stream from a recognized university",
+    "experience_rules_hi": "फ्रेशर्स पात्र · मान्यता प्राप्त विश्वविद्यालय से किसी भी विषय में स्नातक डिग्री",
+    "experience_rules_hinglish": "Freshers eligible · Bachelor's Degree in any stream from a recognized university",
     "what_if_tag": "after_12th_grad",
     "presetKey": "SSC_PHOTO",
     "officialApplyUrl": "https://upsconline.nic.in",
@@ -5453,7 +5760,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://upsconline.nic.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -5585,7 +5892,9 @@
       "qualification_required": "Bachelor's Degree from any recognized university",
       "qualification_required_hi": "किसी भी विषय में स्नातक उत्तीर्ण",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -5596,6 +5905,12 @@
     "downstream_scope": "Inspector (Income Tax / GST / CBI), ASO in MEA/CSS, Audit Officer",
     "downstream_scope_hi": "आयकर व GST निरीक्षक, CBI, विदेश मंत्रालय ASO एवं लेखा अधिकारी",
     "downstream_scope_hinglish": "Inspector (Income Tax / GST / CBI), ASO in MEA/CSS, Audit Officer",
+    "promotion_path": "Probation / Group-A-B Entry → Senior Scale → Gazetted / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक चयन (ग्रुप A/B) → सीनियर स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Entry Group A/B → Senior Scale → Departmental Promotion",
+    "experience_rules": "Freshers eligible · Bachelor's Degree from any recognized university",
+    "experience_rules_hi": "फ्रेशर्स पात्र · किसी भी विषय में स्नातक उत्तीर्ण",
+    "experience_rules_hinglish": "Freshers eligible · Bachelor's Degree from any recognized university",
     "what_if_tag": "after_12th_grad",
     "presetKey": "SSC_PHOTO",
     "officialApplyUrl": "https://ssc.gov.in",
@@ -5604,7 +5919,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://ssc.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -5724,7 +6039,9 @@
       "qualification_required": "Rural Government/Private recognized school Class 5 student in UP",
       "qualification_required_hi": "उत्तर प्रदेश के ग्रामीण क्षेत्र के विद्यालय में कक्षा 5 में अध्ययनरत छात्र/छात्रा",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": "Annual Rural Family Income <= ₹2,00,000"
+      "income_limit": "Annual Rural Family Income <= ₹2,00,000",
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "birth",
@@ -5736,6 +6053,12 @@
     "downstream_scope": "Free Class 6–12 residential schooling + direct Ivy League / IIT / Top University mentoring",
     "downstream_scope_hi": "कक्षा 6–12 तक मुफ्त विश्वस्तरीय शिक्षा व IIT / शीर्ष विश्वविद्यालय मार्गदर्शन",
     "downstream_scope_hinglish": "Free Class 6–12 residential schooling + direct Ivy League / IIT / Top University mentoring",
+    "promotion_path": "Academic Progression → Board Merit → National Scholarship & Entrance Track",
+    "promotion_path_hi": "शैक्षणिक प्रगति → बोर्ड मेरिट → राष्ट्रीय छात्रवृत्ति एवं प्रवेश परीक्षा मार्ग",
+    "promotion_path_hinglish": "Academic Progression → Board Merit → National Exam Track",
+    "experience_rules": "Freshers eligible · Rural Government/Private recognized school Class 5 student in UP",
+    "experience_rules_hi": "फ्रेशर्स पात्र · उत्तर प्रदेश के ग्रामीण क्षेत्र के विद्यालय में कक्षा 5 में अध्ययनरत छात्र/छात्रा",
+    "experience_rules_hinglish": "Freshers eligible · Rural Government/Private recognized school Class 5 student in UP",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://www.vidyagyan.in",
@@ -5744,7 +6067,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://www.vidyagyan.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -5878,7 +6201,9 @@
       "qualification_required": "Bihar resident 12th/Polytechnic pass admitted in NAAC/NIRF/AICTE UG/B.Tech/MBBS/Polytechnic",
       "qualification_required_hi": "बिहार निवासी 12वीं पास छात्र जो मान्यता प्राप्त B.Tech / पॉलिटेक्निक / स्नातक कोर्स में नामांकित हैं",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -5890,6 +6215,12 @@
     "downstream_scope": "Enables pursuing B.Tech/Polytechnic/MBA without dropping out due to tuition fees",
     "downstream_scope_hi": "बिना आर्थिक तंगी के इंजीनियरिंग, पॉलिटेक्निक व उच्च तकनीकी डिग्री पूरी करना संभव",
     "downstream_scope_hinglish": "Enables pursuing B.Tech/Polytechnic/MBA without dropping out due to tuition fees",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · Bihar resident 12th/Polytechnic pass admitted in NAAC/NIRF/AICTE UG/B.Tech/MBBS/Polytechnic",
+    "experience_rules_hi": "फ्रेशर्स पात्र · बिहार निवासी 12वीं पास छात्र जो मान्यता प्राप्त B.Tech / पॉलिटेक्निक / स्नातक कोर्स में नामांकित हैं",
+    "experience_rules_hinglish": "Freshers eligible · Bihar resident 12th/Polytechnic pass admitted in NAAC/NIRF/AICTE UG/B.Tech/MBBS/Polytechnic",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://www.7nishchay-yuvaupmission.bihar.gov.in",
@@ -5898,7 +6229,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://www.7nishchay-yuvaupmission.bihar.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -6031,7 +6362,9 @@
       "qualification_required": "12th Standard Pass (Science/Maths preferred for DEO in CAG)",
       "qualification_required_hi": "किसी मान्यता प्राप्त बोर्ड से 12वीं (इंटरमीडिएट) उत्तीर्ण",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -6042,6 +6375,12 @@
     "downstream_scope": "Stable Central Govt Level-2/Level-4 job with departmental promotion to Section Officer",
     "downstream_scope_hi": "केंद्र सरकार के मंत्रालयों में स्थायी नौकरी व विभागीय परीक्षा से अधिकारी पदोन्नति",
     "downstream_scope_hinglish": "Stable Central Govt Level-2/Level-4 job with departmental promotion to Section Officer",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · 12th Standard Pass (Science/Maths preferred for DEO in CAG)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · किसी मान्यता प्राप्त बोर्ड से 12वीं (इंटरमीडिएट) उत्तीर्ण",
+    "experience_rules_hinglish": "Freshers eligible · 12th Standard Pass (Science/Maths preferred for DEO in CAG)",
     "what_if_tag": "after_12th_govt",
     "presetKey": "SSC_PHOTO",
     "officialApplyUrl": "https://ssc.gov.in",
@@ -6050,7 +6389,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://ssc.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -6185,7 +6524,9 @@
       "qualification_required": "10th Matriculation Pass + State Domicile for State-Wise CAPF Cutoff",
       "qualification_required_hi": "10वीं (मैट्रिक) उत्तीर्ण + राज्यवार मेरिट हेतु निवास प्रमाण पत्र अनिवार्य",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -6196,6 +6537,12 @@
     "downstream_scope": "Respectable uniformed central defence force service + 25% permanent retention / ex-serviceman quotas",
     "downstream_scope_hi": "देश सेवा के साथ केंद्रीय सुरक्षा बलों में स्थायी नौकरी व भूतपूर्व सैनिक आरक्षण लाभ",
     "downstream_scope_hinglish": "Respectable uniformed central defence force service + 25% permanent retention / ex-serviceman quotas",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · 10th Matriculation Pass + State Domicile for State-Wise CAPF Cutoff",
+    "experience_rules_hi": "फ्रेशर्स पात्र · 10वीं (मैट्रिक) उत्तीर्ण + राज्यवार मेरिट हेतु निवास प्रमाण पत्र अनिवार्य",
+    "experience_rules_hinglish": "Freshers eligible · 10th Matriculation Pass + State Domicile for State-Wise CAPF Cutoff",
     "what_if_tag": "after_10th_defence",
     "presetKey": "SSC_PHOTO",
     "officialApplyUrl": "https://ssc.gov.in",
@@ -6204,7 +6551,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://ssc.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -6325,7 +6672,9 @@
       "qualification_required": "Enrolled in AICTE approved Diploma or B.Tech Degree meeting Swanath criteria",
       "qualification_required_hi": "AICTE डिप्लोमा या B.Tech पाठ्यक्रम में नामांकित पात्र छात्र",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": "Annual Family Income <= ₹8,00,000"
+      "income_limit": "Annual Family Income <= ₹8,00,000",
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -6336,6 +6685,12 @@
     "downstream_scope": "Financial shield for students completing Polytechnic Diploma or B.Tech engineering",
     "downstream_scope_hi": "आर्थिक बाधा के बिना पॉलिटेक्निक या B.Tech इंजीनियरिंग शिक्षा पूरी करने में सहायक",
     "downstream_scope_hinglish": "Financial shield for students completing Polytechnic Diploma or B.Tech engineering",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · Enrolled in AICTE approved Diploma or B.Tech Degree meeting Swanath criteria",
+    "experience_rules_hi": "फ्रेशर्स पात्र · AICTE डिप्लोमा या B.Tech पाठ्यक्रम में नामांकित पात्र छात्र",
+    "experience_rules_hinglish": "Freshers eligible · Enrolled in AICTE approved Diploma or B.Tech Degree meeting Swanath criteria",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://scholarships.gov.in",
@@ -6344,7 +6699,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://scholarships.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -6477,7 +6832,9 @@
       "qualification_required": "Bachelor's Degree (Engineering Degree mandatory for INA; Physics+Maths 12th/Grad for AFA)",
       "qualification_required_hi": "स्नातक डिग्री (नेवल अकादमी हेतु B.Tech, एयरफोर्स हेतु 12वीं Physics/Maths या इंजीनियरिंग)",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "tech",
@@ -6489,6 +6846,12 @@
     "downstream_scope": "Direct Group-A Commissioned Lieutenant / Flying Officer / Sub-Lieutenant post",
     "downstream_scope_hi": "भारतीय सेना, नौसेना व वायुसेना में सीधे लेफ्टिनेंट / समकक्ष राजपत्रित अधिकारी पद",
     "downstream_scope_hinglish": "Direct Group-A Commissioned Lieutenant / Flying Officer / Sub-Lieutenant post",
+    "promotion_path": "Probation / Group-A-B Entry → Senior Scale → Gazetted / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक चयन (ग्रुप A/B) → सीनियर स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Entry Group A/B → Senior Scale → Departmental Promotion",
+    "experience_rules": "Freshers eligible · Bachelor's Degree (Engineering Degree mandatory for INA; Physics+Maths 12th/Grad for AFA)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · स्नातक डिग्री (नेवल अकादमी हेतु B.Tech, एयरफोर्स हेतु 12वीं Physics/Maths या इंजीनियरिंग)",
+    "experience_rules_hinglish": "Freshers eligible · Bachelor's Degree (Engineering Degree mandatory for INA; Physics+Maths 12th/Grad for AFA)",
     "what_if_tag": "after_btech_agencies",
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://upsconline.nic.in",
@@ -6497,7 +6860,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://upsconline.nic.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -6629,7 +6992,9 @@
       "qualification_required": "Bachelor's Degree in any discipline from recognized university",
       "qualification_required_hi": "किसी भी विषय में स्नातक डिग्री उत्तीर्ण",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "tech",
@@ -6641,6 +7006,12 @@
     "downstream_scope": "Managerial banking career with rapid progression to Branch Head, Chief Manager & GM",
     "downstream_scope_hi": "बैंक स्केल-I अधिकारी से सीधे शाखा प्रबंधक व उच्च बैंकिंग प्रबंधन का मार्ग",
     "downstream_scope_hinglish": "Managerial banking career with rapid progression to Branch Head, Chief Manager & GM",
+    "promotion_path": "Probation / Group-A-B Entry → Senior Scale → Gazetted / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक चयन (ग्रुप A/B) → सीनियर स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Entry Group A/B → Senior Scale → Departmental Promotion",
+    "experience_rules": "Freshers eligible · Bachelor's Degree in any discipline from recognized university",
+    "experience_rules_hi": "फ्रेशर्स पात्र · किसी भी विषय में स्नातक डिग्री उत्तीर्ण",
+    "experience_rules_hinglish": "Freshers eligible · Bachelor's Degree in any discipline from recognized university",
     "what_if_tag": "after_12th_grad",
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://www.ibps.in",
@@ -6649,7 +7020,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://www.ibps.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -6770,7 +7141,9 @@
       "qualification_required": "Resident of UP / Odisha enrolled in 11th, 12th, ITI, Polytechnic, UG, or B.Tech",
       "qualification_required_hi": "संबंधित राज्य के निवासी जो 11वीं, 12वीं, ITI, डिप्लोमा या B.Tech में अध्ययनरत हैं",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": "Annual Family Income <= ₹2,50,000"
+      "income_limit": "Annual Family Income <= ₹2,50,000",
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "dom",
@@ -6783,6 +7156,12 @@
     "downstream_scope": "Covers higher education tuition fees seamlessly across state universities & polytechnics",
     "downstream_scope_hi": "राज्य विश्वविद्यालयों, ITI व इंजीनियरिंग कॉलेजों का शैक्षणिक खर्च कवर करता है",
     "downstream_scope_hinglish": "Covers higher education tuition fees seamlessly across state universities & polytechnics",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · Resident of UP / Odisha enrolled in 11th, 12th, ITI, Polytechnic, UG, or B.Tech",
+    "experience_rules_hi": "फ्रेशर्स पात्र · संबंधित राज्य के निवासी जो 11वीं, 12वीं, ITI, डिप्लोमा या B.Tech में अध्ययनरत हैं",
+    "experience_rules_hinglish": "Freshers eligible · Resident of UP / Odisha enrolled in 11th, 12th, ITI, Polytechnic, UG, or B.Tech",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://scholarship.up.gov.in",
@@ -6791,7 +7170,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://scholarship.up.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -6914,7 +7293,9 @@
       "qualification_required": "Class 5 passed (for Cl 6 lottery), Class 8 (Cl 9 SET), Class 10 (Cl 11 SET)",
       "qualification_required_hi": "कक्षा 6 हेतु 5वीं पास (ई-लॉटरी), कक्षा 9 व 11 हेतु प्रवेश परीक्षा (SET)",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "birth",
@@ -6926,6 +7307,12 @@
     "downstream_scope": "Historic affordable BHU school education leading into BHU/IIT-BHU/Central Univ tracks",
     "downstream_scope_hi": "अति कम शुल्क में BHU की प्रतिष्ठित स्कूली शिक्षा और उच्च प्रतियोगी तैयारी",
     "downstream_scope_hinglish": "Historic affordable BHU school education leading into BHU/IIT-BHU/Central Univ tracks",
+    "promotion_path": "Academic Progression → Board Merit → National Scholarship & Entrance Track",
+    "promotion_path_hi": "शैक्षणिक प्रगति → बोर्ड मेरिट → राष्ट्रीय छात्रवृत्ति एवं प्रवेश परीक्षा मार्ग",
+    "promotion_path_hinglish": "Academic Progression → Board Merit → National Exam Track",
+    "experience_rules": "Freshers eligible · Class 5 passed (for Cl 6 lottery), Class 8 (Cl 9 SET), Class 10 (Cl 11 SET)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · कक्षा 6 हेतु 5वीं पास (ई-लॉटरी), कक्षा 9 व 11 हेतु प्रवेश परीक्षा (SET)",
+    "experience_rules_hinglish": "Freshers eligible · Class 5 passed (for Cl 6 lottery), Class 8 (Cl 9 SET), Class 10 (Cl 11 SET)",
     "what_if_tag": null,
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://bhuonline.in",
@@ -6934,7 +7321,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://bhuonline.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -6995,13 +7382,15 @@
     "category": "entrance",
     "sector": "general",
     "tags": [
+      "pg_research",
       "central"
     ],
     "stage": [
       "ug_btech",
+      "pg_research",
       "career_govt_tech"
     ],
-    "stage_label": "UG Final / Grad",
+    "stage_label": "UG / PG MBA Management",
     "state_scope": [
       "ALL_INDIA"
     ],
@@ -7054,7 +7443,9 @@
       "qualification_required": "Bachelor's Degree with min 50% (45% for SC/ST/PwD); Final yr eligible",
       "qualification_required_hi": "न्यूनतम 50% (SC/ST हेतु 45%) अंकों के साथ स्नातक उत्तीर्ण/अंतिम वर्ष",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -7066,6 +7457,12 @@
     "downstream_scope": "Public Sector Management, RBI/SEBI Finance, Consulting & Product Leadership",
     "downstream_scope_hi": "PSU प्रबंधन, वित्तीय नियामक संस्थाएं, बैंकिंग व कॉर्पोरेट नेतृत्व करियर",
     "downstream_scope_hinglish": "Public Sector Management, RBI/SEBI Finance, Consulting & Product Leadership",
+    "promotion_path": "Fellowship / Entry Cadre → Senior Researcher / Asst. Prof → Group-A Head",
+    "promotion_path_hi": "फेलोशिप / एंट्री कैडर → सीनियर रिसर्चर / असिस्टेंट प्रोफेसर → ग्रुप-A प्रमुख",
+    "promotion_path_hinglish": "Fellowship / Entry Cadre → Senior Researcher / Asst Prof → Group-A Head",
+    "experience_rules": "Freshers eligible · Bachelor's Degree with min 50% (45% for SC/ST/PwD); Final yr eligible",
+    "experience_rules_hi": "फ्रेशर्स पात्र · न्यूनतम 50% (SC/ST हेतु 45%) अंकों के साथ स्नातक उत्तीर्ण/अंतिम वर्ष",
+    "experience_rules_hinglish": "Freshers eligible · Bachelor's Degree with min 50% (45% for SC/ST/PwD); Final yr eligible",
     "what_if_tag": "after_12th_grad",
     "presetKey": "GEN_PHOTO",
     "officialApplyUrl": "https://iimcat.ac.in",
@@ -7074,7 +7471,7 @@
     "status": "Upcoming Cycle",
     "verification": {
       "official_url": "https://iimcat.ac.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "upcoming_cycle"
     },
     "lifecycle": [
@@ -7209,7 +7606,9 @@
       "qualification_required": "10th + ITI (ALP/Tech), 12th Pass (NTPC UG), or Graduation (NTPC Station Master/Goods Guard)",
       "qualification_required_hi": "10वीं + ITI (ALP/टेक्नीशियन), 12वीं (NTPC UG) या स्नातक (स्टेशन मास्टर व क्लर्क)",
       "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
-      "income_limit": null
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
     },
     "required_vault_docs": [
       "m10",
@@ -7221,6 +7620,12 @@
     "downstream_scope": "Permanent Central Railway Service (Station Master, Loco Pilot, Technician, TC)",
     "downstream_scope_hi": "भारतीय रेल में स्थायी नौकरी (स्टेशन मास्टर, लोको पायलट, टेक्नीशियन व क्लर्क)",
     "downstream_scope_hinglish": "Permanent Central Railway Service (Station Master, Loco Pilot, Technician, TC)",
+    "promotion_path": "Foundation Post → LDCE Departmental Exam → Supervisor / Officer Cadre",
+    "promotion_path_hi": "प्रारंभिक पद → विभागीय LDCE परीक्षा → सुपरवाइज़र / अधिकारी कैडर",
+    "promotion_path_hinglish": "Initial Post → LDCE Exam → Supervisor / Officer Cadre",
+    "experience_rules": "Freshers eligible · 10th + ITI (ALP/Tech), 12th Pass (NTPC UG), or Graduation (NTPC Station Master/Goods Guard)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · 10वीं + ITI (ALP/टेक्नीशियन), 12वीं (NTPC UG) या स्नातक (स्टेशन मास्टर व क्लर्क)",
+    "experience_rules_hinglish": "Freshers eligible · 10th + ITI (ALP/Tech), 12th Pass (NTPC UG), or Graduation (NTPC Station Master/Goods Guard)",
     "what_if_tag": "after_10th_iti",
     "presetKey": "RRB_PHOTO",
     "officialApplyUrl": "https://www.rrbapply.gov.in",
@@ -7229,7 +7634,7 @@
     "status": "Active",
     "verification": {
       "official_url": "https://www.rrbapply.gov.in",
-      "last_verified": "2026-12-12",
+      "last_verified": "2026-12-13",
       "status": "open_now"
     },
     "lifecycle": [
@@ -7272,6 +7677,1588 @@
         "dateEn": "Check Official Calendar",
         "dateHi": "Check Official Calendar",
         "dateHinglish": "Check Official Calendar"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Result / DBT",
+        "titleHi": "परिणाम / DBT",
+        "titleHinglish": "Result / DBT",
+        "dateEn": "2-3 Months Post Exam",
+        "dateHi": "2-3 Months Post Exam",
+        "dateHinglish": "2-3 Months Post Exam"
+      }
+    ]
+  },
+  {
+    "id": "ugc-net-jrf-assistant-prof-2027",
+    "category": "entrance",
+    "sector": "general",
+    "tags": [
+      "pg_research",
+      "central"
+    ],
+    "stage": [
+      "pg_research",
+      "career_govt_tech"
+    ],
+    "stage_label": "PG / NET & JRF Research",
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "title": "NTA UGC-NET & JRF (Ph.D Fellowship & Assistant Professor Eligibility)",
+    "title_hi": "NTA UGC-NET व JRF — शोध फेलोशिप (₹37k–₹42k) एवं असिस्टेंट प्रोफेसर पात्रता",
+    "title_hinglish": "NTA UGC-NET / JRF (Asst. Prof & Ph.D Track)",
+    "conducting_body": "National Testing Agency (NTA) / UGC",
+    "organization": "National Testing Agency (NTA) / UGC",
+    "org": "National Testing Agency (NTA) / UGC",
+    "org_hi": "राष्ट्रीय परीक्षा एजेंसी (NTA) / UGC",
+    "org_hinglish": "National Testing Agency (NTA) / UGC",
+    "audience_mode": [
+      "student"
+    ],
+    "vacancies": "JRF ₹37k–₹42k/mo + All-India Asst. Professor Eligibility",
+    "vacancies_hi": "JRF ₹37,000–₹42,000 माह फेलोशिप + असिस्टेंट प्रोफेसर पात्रता",
+    "vacancies_hinglish": "JRF ₹37k–₹42k/mo + All-India Asst. Professor Eligibility",
+    "posts": "JRF ₹37k–₹42k/mo + All-India Asst. Professor Eligibility",
+    "startDate": "2026-10-10",
+    "start_date": "2026-10-10",
+    "lastDate": "2027-01-25",
+    "last_date": "2027-01-25",
+    "cutoffDate": "2026-07-01",
+    "cutoff_date": "2026-07-01",
+    "minEducation": "PG",
+    "qualification": "Master's Degree (M.A./M.Sc/M.Com/MCA/M.Tech) with min 55% (50% OBC-NCL/SC/ST/PwD)",
+    "minEduLabel": "Master's Degree (M.A./M.Sc/M.Com/MCA/M.Tech) with min 55% (50% OBC-NCL/SC/ST/PwD)",
+    "minEduLabel_hi": "स्नातकोत्तर उपाधि (MA/MSc/MCom/MCA/MTech) न्यूनतम 55% (आरक्षित वर्ग 50%) अंक",
+    "minEduLabel_hinglish": "Master's Degree (M.A./M.Sc/M.Com/MCA/M.Tech) with min 55% (50% OBC-NCL/SC/ST/PwD)",
+    "minAge": 5,
+    "maxAge": null,
+    "fee": "₹1,150 (Gen) / ₹600 (EWS/OBC-NCL) / ₹325 (SC/ST/PwD)",
+    "fee_hi": "₹1,150 (सामान्य) / ₹600 (EWS/OBC-NCL) / ₹325 (SC/ST)",
+    "fee_hinglish": "₹1,150 (Gen) / ₹600 (EWS/OBC-NCL) / ₹325 (SC/ST/PwD)",
+    "timeline": {
+      "doc_prep_alert_days_before": 60,
+      "application_start": "2026-10-10",
+      "application_end": "2027-01-25",
+      "correction_window": "Check Portal",
+      "admit_card_window": "15 Days Before Exam",
+      "exam_date": "Dec / Jun Cycle (CBT)",
+      "result_dbt_window": "2-3 Months Post Exam"
+    },
+    "eligibility": {
+      "dob_min": null,
+      "dob_max": null,
+      "qualification_required": "Master's Degree (M.A./M.Sc/M.Com/MCA/M.Tech) with min 55% (50% OBC-NCL/SC/ST/PwD)",
+      "qualification_required_hi": "स्नातकोत्तर उपाधि (MA/MSc/MCom/MCA/MTech) न्यूनतम 55% (आरक्षित वर्ग 50%) अंक",
+      "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "required_vault_docs": [
+      "degree_pg",
+      "tech",
+      "m10",
+      "m12",
+      "caste",
+      "id"
+    ],
+    "downstream_scope": "Funded Ph.D at Central/IIT Universities + Direct eligibility for Level-10 Assistant Professor",
+    "downstream_scope_hi": "केंद्रीय विश्वविद्यालयों व IIT से सवेतन Ph.D तथा लेवल-10 असिस्टेंट प्रोफेसर भर्ती की पात्रता",
+    "downstream_scope_hinglish": "Funded Ph.D at Central/IIT Universities + Direct eligibility for Level-10 Assistant Professor",
+    "promotion_path": "UGC-JRF (₹37k/mo) → SRF (₹42k/mo) → Assistant Professor (Level-10) → Associate Prof → Professor",
+    "promotion_path_hi": "UGC-JRF → SRF फेलोशिप → असिस्टेंट प्रोफेसर (लेवल-10) → एसोसिएट प्रोफेसर → विभागाध्यक्ष",
+    "promotion_path_hinglish": "UGC-JRF → SRF → Assistant Professor (Level-10) → Associate Prof → Professor",
+    "experience_rules": "Freshers eligible · Master's Degree (M.A./M.Sc/M.Com/MCA/M.Tech) with min 55% (50% OBC-NCL/SC/ST/PwD)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · स्नातकोत्तर उपाधि (MA/MSc/MCom/MCA/MTech) न्यूनतम 55% (आरक्षित वर्ग 50%) अंक",
+    "experience_rules_hinglish": "Freshers eligible · Master's Degree (M.A./M.Sc/M.Com/MCA/M.Tech) with min 55% (50% OBC-NCL/SC/ST/PwD)",
+    "what_if_tag": null,
+    "presetKey": "GEN_PHOTO",
+    "officialApplyUrl": "https://ugcnet.nta.ac.in",
+    "apply_link": "https://ugcnet.nta.ac.in",
+    "source": "Compass Verified Calendar",
+    "status": "Active",
+    "verification": {
+      "official_url": "https://ugcnet.nta.ac.in",
+      "last_verified": "2026-12-13",
+      "status": "open_now"
+    },
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Form Window",
+        "titleHi": "आवेदन अवधि",
+        "titleHinglish": "Form Window",
+        "dateEn": "2026-10-10 to 2027-01-25",
+        "dateHi": "2026-10-10 से 2027-01-25",
+        "dateHinglish": "2026-10-10 - 2027-01-25"
+      },
+      {
+        "stage": "correction",
+        "status": "upcoming",
+        "titleEn": "Correction",
+        "titleHi": "त्रुटि सुधार",
+        "titleHinglish": "Correction",
+        "dateEn": "Check Portal",
+        "dateHi": "Check Portal",
+        "dateHinglish": "Check Portal"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र",
+        "titleHinglish": "Admit Card",
+        "dateEn": "15 Days Before Exam",
+        "dateHi": "15 Days Before Exam",
+        "dateHinglish": "15 Days Before Exam"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Exam / Verification",
+        "titleHi": "परीक्षा / सत्यापन",
+        "titleHinglish": "Exam Date",
+        "dateEn": "Dec / Jun Cycle (CBT)",
+        "dateHi": "Dec / Jun Cycle (CBT)",
+        "dateHinglish": "Dec / Jun Cycle (CBT)"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Result / DBT",
+        "titleHi": "परिणाम / DBT",
+        "titleHinglish": "Result / DBT",
+        "dateEn": "2-3 Months Post Exam",
+        "dateHi": "2-3 Months Post Exam",
+        "dateHinglish": "2-3 Months Post Exam"
+      }
+    ]
+  },
+  {
+    "id": "csir-ugc-net-science-tech-jrf-2027",
+    "category": "entrance",
+    "sector": "general",
+    "tags": [
+      "pg_research",
+      "central"
+    ],
+    "stage": [
+      "pg_research",
+      "ug_btech"
+    ],
+    "stage_label": "CSIR NET Science/Tech",
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "title": "CSIR-UGC NET JRF (M.Sc / B.Tech — CSIR Labs, IIT Ph.D & Lectureship)",
+    "title_hi": "CSIR-UGC NET व JRF — विज्ञान व टेक शोध (CSIR लैब्स, IIT Ph.D व लेक्चररशिप)",
+    "title_hinglish": "CSIR-NET JRF Fellowship (M.Sc / Integrated BS-MS / B.Tech)",
+    "conducting_body": "Council of Scientific & Industrial Research (CSIR) / NTA",
+    "organization": "Council of Scientific & Industrial Research (CSIR) / NTA",
+    "org": "Council of Scientific & Industrial Research (CSIR) / NTA",
+    "org_hi": "वैज्ञानिक एवं औद्योगिक अनुसंधान परिषद (CSIR) / NTA",
+    "org_hinglish": "Council of Scientific & Industrial Research (CSIR) / NTA",
+    "audience_mode": [
+      "student"
+    ],
+    "vacancies": "JRF + CSIR Lab Research Fellows",
+    "vacancies_hi": "CSIR वैज्ञानिक प्रयोगशाला फेलोशिप व शोध पद",
+    "vacancies_hinglish": "JRF + CSIR Lab Research Fellows",
+    "posts": "JRF + CSIR Lab Research Fellows",
+    "startDate": "2026-11-05",
+    "start_date": "2026-11-05",
+    "lastDate": "2027-01-30",
+    "last_date": "2027-01-30",
+    "cutoffDate": "2026-07-01",
+    "cutoff_date": "2026-07-01",
+    "minEducation": "PG",
+    "qualification": "M.Sc or Integrated BS-MS / B.E. / B.Tech / B.Pharm with 55% (50% Reserved)",
+    "minEduLabel": "M.Sc or Integrated BS-MS / B.E. / B.Tech / B.Pharm with 55% (50% Reserved)",
+    "minEduLabel_hi": "M.Sc / समकक्ष या B.E./B.Tech (55% सामान्य / 50% आरक्षित वर्ग)",
+    "minEduLabel_hinglish": "M.Sc or Integrated BS-MS / B.E. / B.Tech / B.Pharm with 55% (50% Reserved)",
+    "minAge": 5,
+    "maxAge": null,
+    "fee": "₹1,150 (Gen) / ₹600 (OBC-NCL/EWS) / ₹325 (SC/ST/PwD)",
+    "fee_hi": "₹1,150 (सामान्य) / ₹600 (OBC-NCL/EWS) / ₹325 (SC/ST)",
+    "fee_hinglish": "₹1,150 (Gen) / ₹600 (OBC-NCL/EWS) / ₹325 (SC/ST/PwD)",
+    "timeline": {
+      "doc_prep_alert_days_before": 60,
+      "application_start": "2026-11-05",
+      "application_end": "2027-01-30",
+      "correction_window": "Check Portal",
+      "admit_card_window": "15 Days Before Exam",
+      "exam_date": "Feb / Jul Cycle",
+      "result_dbt_window": "2-3 Months Post Exam"
+    },
+    "eligibility": {
+      "dob_min": null,
+      "dob_max": null,
+      "qualification_required": "M.Sc or Integrated BS-MS / B.E. / B.Tech / B.Pharm with 55% (50% Reserved)",
+      "qualification_required_hi": "M.Sc / समकक्ष या B.E./B.Tech (55% सामान्य / 50% आरक्षित वर्ग)",
+      "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "required_vault_docs": [
+      "degree_pg",
+      "tech",
+      "m10",
+      "m12",
+      "caste",
+      "id"
+    ],
+    "downstream_scope": "Doctoral research in CSIR national labs, IISc/IITs + DRDO/ISRO Scientist R&D pathways",
+    "downstream_scope_hi": "CSIR राष्ट्रीय प्रयोगशालाओं व IIT में शोध फेलोशिप + DRDO/ISRO वैज्ञानिक करियर आधार",
+    "downstream_scope_hinglish": "Doctoral research in CSIR national labs, IISc/IITs + DRDO/ISRO Scientist R&D pathways",
+    "promotion_path": "CSIR-JRF → SRF → CSIR Scientist 'B' / Research Scientist → Principal Scientist",
+    "promotion_path_hi": "CSIR-JRF → SRF → CSIR वैज्ञानिक 'B' → सीनियर प्रिंसिपल साइंटिस्ट",
+    "promotion_path_hinglish": "CSIR-JRF → SRF → CSIR Scientist 'B' → Principal Scientist",
+    "experience_rules": "Freshers eligible · M.Sc or Integrated BS-MS / B.E. / B.Tech / B.Pharm with 55% (50% Reserved)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · M.Sc / समकक्ष या B.E./B.Tech (55% सामान्य / 50% आरक्षित वर्ग)",
+    "experience_rules_hinglish": "Freshers eligible · M.Sc or Integrated BS-MS / B.E. / B.Tech / B.Pharm with 55% (50% Reserved)",
+    "what_if_tag": null,
+    "presetKey": "GEN_PHOTO",
+    "officialApplyUrl": "https://csirnet.nta.ac.in",
+    "apply_link": "https://csirnet.nta.ac.in",
+    "source": "Compass Verified Calendar",
+    "status": "Active",
+    "verification": {
+      "official_url": "https://csirnet.nta.ac.in",
+      "last_verified": "2026-12-13",
+      "status": "open_now"
+    },
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Form Window",
+        "titleHi": "आवेदन अवधि",
+        "titleHinglish": "Form Window",
+        "dateEn": "2026-11-05 to 2027-01-30",
+        "dateHi": "2026-11-05 से 2027-01-30",
+        "dateHinglish": "2026-11-05 - 2027-01-30"
+      },
+      {
+        "stage": "correction",
+        "status": "upcoming",
+        "titleEn": "Correction",
+        "titleHi": "त्रुटि सुधार",
+        "titleHinglish": "Correction",
+        "dateEn": "Check Portal",
+        "dateHi": "Check Portal",
+        "dateHinglish": "Check Portal"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र",
+        "titleHinglish": "Admit Card",
+        "dateEn": "15 Days Before Exam",
+        "dateHi": "15 Days Before Exam",
+        "dateHinglish": "15 Days Before Exam"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Exam / Verification",
+        "titleHi": "परीक्षा / सत्यापन",
+        "titleHinglish": "Exam Date",
+        "dateEn": "Feb / Jul Cycle",
+        "dateHi": "Feb / Jul Cycle",
+        "dateHinglish": "Feb / Jul Cycle"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Result / DBT",
+        "titleHi": "परिणाम / DBT",
+        "titleHinglish": "Result / DBT",
+        "dateEn": "2-3 Months Post Exam",
+        "dateHi": "2-3 Months Post Exam",
+        "dateHinglish": "2-3 Months Post Exam"
+      }
+    ]
+  },
+  {
+    "id": "pmrf-iit-iisc-direct-phd-fellowship-2027",
+    "category": "scholarship",
+    "sector": "general",
+    "tags": [
+      "pg_research",
+      "central"
+    ],
+    "stage": [
+      "pg_research",
+      "ug_btech"
+    ],
+    "stage_label": "PMRF IIT/IISc Ph.D",
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "title": "Prime Minister's Research Fellowship (PMRF) — IIT / IISc / NIT Ph.D Grant",
+    "title_hi": "प्रधानमंत्री रिसर्च फेलोशिप (PMRF) — IIT / IISc Ph.D हेतु ₹70k–₹80k/माह ग्रांट",
+    "title_hinglish": "PMRF Research Fellowship (B.Tech / M.Tech Direct Ph.D)",
+    "conducting_body": "Ministry of Education / IITs & IISc Bengaluru",
+    "organization": "Ministry of Education / IITs & IISc Bengaluru",
+    "org": "Ministry of Education / IITs & IISc Bengaluru",
+    "org_hi": "शिक्षा मंत्रालय / IITs व IISc बेंगलुरु",
+    "org_hinglish": "Ministry of Education / IITs & IISc Bengaluru",
+    "audience_mode": [
+      "student"
+    ],
+    "vacancies": "National Elite Doctoral Fellowships",
+    "vacancies_hi": "राष्ट्रीय उच्चस्तरीय डॉक्टोरल शोध फेलोशिप",
+    "vacancies_hinglish": "National Elite Doctoral Fellowships",
+    "posts": "National Elite Doctoral Fellowships",
+    "startDate": "2026-12-01",
+    "start_date": "2026-12-01",
+    "lastDate": "2027-02-20",
+    "last_date": "2027-02-20",
+    "cutoffDate": "2026-07-01",
+    "cutoff_date": "2026-07-01",
+    "minEducation": "GRADUATE",
+    "qualification": "B.Tech/M.Tech/M.Sc (8.0+ CGPA or valid GATE >= 650) admitted to IIT/IISc Ph.D",
+    "minEduLabel": "B.Tech/M.Tech/M.Sc (8.0+ CGPA or valid GATE >= 650) admitted to IIT/IISc Ph.D",
+    "minEduLabel_hi": "IIT/IISc/NIT से 8.0+ CGPA के साथ B.Tech/M.Tech या उच्च GATE स्कोर (Ph.D नामांकन)",
+    "minEduLabel_hinglish": "B.Tech/M.Tech/M.Sc (8.0+ CGPA or valid GATE >= 650) admitted to IIT/IISc Ph.D",
+    "minAge": 5,
+    "maxAge": null,
+    "fee": "₹0 (₹70,000–₹80,000/mo Fellowship + ₹2 Lakh/Yr Contingency Grant)",
+    "fee_hi": "₹0 (₹70,000–₹80,000 माह फेलोशिप + ₹2 लाख वार्षिक रिसर्च ग्रांट)",
+    "fee_hinglish": "₹0 (₹70,000–₹80,000/mo Fellowship + ₹2 Lakh/Yr Contingency Grant)",
+    "timeline": {
+      "doc_prep_alert_days_before": 60,
+      "application_start": "2026-12-01",
+      "application_end": "2027-02-20",
+      "correction_window": "Check Portal",
+      "admit_card_window": "15 Days Before Exam",
+      "exam_date": "IIT/IISc Research Selection",
+      "result_dbt_window": "2-3 Months Post Exam"
+    },
+    "eligibility": {
+      "dob_min": null,
+      "dob_max": null,
+      "qualification_required": "B.Tech/M.Tech/M.Sc (8.0+ CGPA or valid GATE >= 650) admitted to IIT/IISc Ph.D",
+      "qualification_required_hi": "IIT/IISc/NIT से 8.0+ CGPA के साथ B.Tech/M.Tech या उच्च GATE स्कोर (Ph.D नामांकन)",
+      "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "required_vault_docs": [
+      "degree_pg",
+      "tech",
+      "m12",
+      "m10",
+      "id"
+    ],
+    "downstream_scope": "Premier global AI/DeepTech R&D, IIT/NIT Assistant Professor & Senior PSU Innovation Leads",
+    "downstream_scope_hi": "IIT/NIT फैकल्टी, प्रमुख R&D केंद्र व ग्लोबल डीप-टेक लीडरशिप का मार्ग",
+    "downstream_scope_hinglish": "Premier global AI/DeepTech R&D, IIT/NIT Assistant Professor & Senior PSU Innovation Leads",
+    "promotion_path": "PMRF Ph.D Fellow → Post-Doc / IIT Faculty / Scientist 'C/D' → Principal Investigator",
+    "promotion_path_hi": "PMRF Ph.D फेलो → पोस्ट-डॉक / IIT फैकल्टी / वैज्ञानिक 'C/D' → प्रमुख अन्वेषक",
+    "promotion_path_hinglish": "PMRF PhD Fellow → Post-Doc / IIT Faculty / Scientist C/D",
+    "experience_rules": "Freshers eligible · B.Tech/M.Tech/M.Sc (8.0+ CGPA or valid GATE >= 650) admitted to IIT/IISc Ph.D",
+    "experience_rules_hi": "फ्रेशर्स पात्र · IIT/IISc/NIT से 8.0+ CGPA के साथ B.Tech/M.Tech या उच्च GATE स्कोर (Ph.D नामांकन)",
+    "experience_rules_hinglish": "Freshers eligible · B.Tech/M.Tech/M.Sc (8.0+ CGPA or valid GATE >= 650) admitted to IIT/IISc Ph.D",
+    "what_if_tag": null,
+    "presetKey": "GEN_PHOTO",
+    "officialApplyUrl": "https://www.pmrf.in",
+    "apply_link": "https://www.pmrf.in",
+    "source": "Compass Verified Calendar",
+    "status": "Active",
+    "verification": {
+      "official_url": "https://www.pmrf.in",
+      "last_verified": "2026-12-13",
+      "status": "open_now"
+    },
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Form Window",
+        "titleHi": "आवेदन अवधि",
+        "titleHinglish": "Form Window",
+        "dateEn": "2026-12-01 to 2027-02-20",
+        "dateHi": "2026-12-01 से 2027-02-20",
+        "dateHinglish": "2026-12-01 - 2027-02-20"
+      },
+      {
+        "stage": "correction",
+        "status": "upcoming",
+        "titleEn": "Correction",
+        "titleHi": "त्रुटि सुधार",
+        "titleHinglish": "Correction",
+        "dateEn": "Check Portal",
+        "dateHi": "Check Portal",
+        "dateHinglish": "Check Portal"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र",
+        "titleHinglish": "Admit Card",
+        "dateEn": "15 Days Before Exam",
+        "dateHi": "15 Days Before Exam",
+        "dateHinglish": "15 Days Before Exam"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Exam / Verification",
+        "titleHi": "परीक्षा / सत्यापन",
+        "titleHinglish": "Exam Date",
+        "dateEn": "IIT/IISc Research Selection",
+        "dateHi": "IIT/IISc Research Selection",
+        "dateHinglish": "IIT/IISc Research Selection"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Result / DBT",
+        "titleHi": "परिणाम / DBT",
+        "titleHinglish": "Result / DBT",
+        "dateEn": "2-3 Months Post Exam",
+        "dateHi": "2-3 Months Post Exam",
+        "dateHinglish": "2-3 Months Post Exam"
+      }
+    ]
+  },
+  {
+    "id": "coap-ccmt-iit-nit-mtech-2027",
+    "category": "school_admission",
+    "sector": "school",
+    "tags": [
+      "pg_research",
+      "central"
+    ],
+    "stage": [
+      "pg_research",
+      "ug_btech"
+    ],
+    "stage_label": "M.Tech COAP / CCMT PG",
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "title": "IIT COAP & NIT CCMT M.Tech / M.Des Centralized PG Admission Counselling",
+    "title_hi": "IIT COAP व NIT CCMT — M.Tech / ME केंद्रीकृत स्नातकोत्तर प्रवेश काउंसलिंग",
+    "title_hinglish": "IIT COAP & NIT CCMT M.Tech PG Admissions (GATE)",
+    "conducting_body": "IIT COAP / NIT CCMT Portal",
+    "organization": "IIT COAP / NIT CCMT Portal",
+    "org": "IIT COAP / NIT CCMT Portal",
+    "org_hi": "IIT COAP एवं NIT CCMT समन्वय पोर्टल",
+    "org_hinglish": "IIT COAP / NIT CCMT Portal",
+    "audience_mode": [
+      "student"
+    ],
+    "vacancies": "IITs, NITs, IIITs PG Seats + ₹12,400/mo Stipend",
+    "vacancies_hi": "IIT/NIT/IIIT M.Tech सीटें + ₹12,400 माह AICTE स्टाइपेंड",
+    "vacancies_hinglish": "IITs, NITs, IIITs PG Seats + ₹12,400/mo Stipend",
+    "posts": "IITs, NITs, IIITs PG Seats + ₹12,400/mo Stipend",
+    "startDate": "2027-03-15",
+    "start_date": "2027-03-15",
+    "lastDate": "2027-05-30",
+    "last_date": "2027-05-30",
+    "cutoffDate": "2026-07-01",
+    "cutoff_date": "2026-07-01",
+    "minEducation": "GRADUATE",
+    "qualification": "B.E./B.Tech/M.Sc with Valid GATE Score (Min 60% / 6.5 CGPA Gen)",
+    "minEduLabel": "B.E./B.Tech/M.Sc with Valid GATE Score (Min 60% / 6.5 CGPA Gen)",
+    "minEduLabel_hi": "वैध GATE स्कोर सहित B.E./B.Tech/M.Sc (न्यूनतम 60% / 6.5 CGPA)",
+    "minEduLabel_hinglish": "B.E./B.Tech/M.Sc with Valid GATE Score (Min 60% / 6.5 CGPA Gen)",
+    "minAge": 5,
+    "maxAge": null,
+    "fee": "₹3,500 CCMT Reg / ₹0 COAP",
+    "fee_hi": "₹3,500 CCMT पंजीकरण / ₹0 COAP पोर्टल",
+    "fee_hinglish": "₹3,500 CCMT Reg / ₹0 COAP",
+    "timeline": {
+      "doc_prep_alert_days_before": 60,
+      "application_start": "2027-03-15",
+      "application_end": "2027-05-30",
+      "correction_window": "Check Portal",
+      "admit_card_window": "15 Days Before Exam",
+      "exam_date": "GATE Score Rounds May–Jul",
+      "result_dbt_window": "2-3 Months Post Exam"
+    },
+    "eligibility": {
+      "dob_min": null,
+      "dob_max": null,
+      "qualification_required": "B.E./B.Tech/M.Sc with Valid GATE Score (Min 60% / 6.5 CGPA Gen)",
+      "qualification_required_hi": "वैध GATE स्कोर सहित B.E./B.Tech/M.Sc (न्यूनतम 60% / 6.5 CGPA)",
+      "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "required_vault_docs": [
+      "tech",
+      "degree_pg",
+      "m12",
+      "m10",
+      "caste",
+      "id"
+    ],
+    "downstream_scope": "High-tier AI/VLSI/Data placements, ISRO/DRDO Scientist R&D, or CSIR/IIT Ph.D bridge",
+    "downstream_scope_hi": "शीर्ष AI/VLSI प्लेसमेंट, ISRO/DRDO वैज्ञानिक रिसर्च व Ph.D प्रवेश का सेतु",
+    "downstream_scope_hinglish": "High-tier AI/VLSI/Data placements, ISRO/DRDO Scientist R&D, or CSIR/IIT Ph.D bridge",
+    "promotion_path": "B.Tech + GATE → IIT/NIT M.Tech → Scientist 'SC/B' or Lead R&D Architect / Ph.D",
+    "promotion_path_hi": "B.Tech + GATE → IIT/NIT M.Tech → वैज्ञानिक 'SC/B' या सीनियर R&D आर्किटेक्ट",
+    "promotion_path_hinglish": "B.Tech + GATE → IIT/NIT M.Tech → Scientist B/SC ya Senior R&D Lead",
+    "experience_rules": "Freshers eligible · B.E./B.Tech/M.Sc with Valid GATE Score (Min 60% / 6.5 CGPA Gen)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · वैध GATE स्कोर सहित B.E./B.Tech/M.Sc (न्यूनतम 60% / 6.5 CGPA)",
+    "experience_rules_hinglish": "Freshers eligible · B.E./B.Tech/M.Sc with Valid GATE Score (Min 60% / 6.5 CGPA Gen)",
+    "what_if_tag": null,
+    "presetKey": "GEN_PHOTO",
+    "officialApplyUrl": "https://ccmt.admissions.nic.in",
+    "apply_link": "https://ccmt.admissions.nic.in",
+    "source": "Compass Verified Calendar",
+    "status": "Upcoming Cycle",
+    "verification": {
+      "official_url": "https://ccmt.admissions.nic.in",
+      "last_verified": "2026-12-13",
+      "status": "upcoming_cycle"
+    },
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "upcoming",
+        "titleEn": "Form Window",
+        "titleHi": "आवेदन अवधि",
+        "titleHinglish": "Form Window",
+        "dateEn": "2027-03-15 to 2027-05-30",
+        "dateHi": "2027-03-15 से 2027-05-30",
+        "dateHinglish": "2027-03-15 - 2027-05-30"
+      },
+      {
+        "stage": "correction",
+        "status": "upcoming",
+        "titleEn": "Correction",
+        "titleHi": "त्रुटि सुधार",
+        "titleHinglish": "Correction",
+        "dateEn": "Check Portal",
+        "dateHi": "Check Portal",
+        "dateHinglish": "Check Portal"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र",
+        "titleHinglish": "Admit Card",
+        "dateEn": "15 Days Before Exam",
+        "dateHi": "15 Days Before Exam",
+        "dateHinglish": "15 Days Before Exam"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Exam / Verification",
+        "titleHi": "परीक्षा / सत्यापन",
+        "titleHinglish": "Exam Date",
+        "dateEn": "GATE Score Rounds May–Jul",
+        "dateHi": "GATE Score Rounds May–Jul",
+        "dateHinglish": "GATE Score Rounds May–Jul"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Result / DBT",
+        "titleHi": "परिणाम / DBT",
+        "titleHinglish": "Result / DBT",
+        "dateEn": "2-3 Months Post Exam",
+        "dateHi": "2-3 Months Post Exam",
+        "dateHinglish": "2-3 Months Post Exam"
+      }
+    ]
+  },
+  {
+    "id": "state-psc-integrated-officer-2027",
+    "category": "govt_job",
+    "sector": "general",
+    "tags": [
+      "pg_research",
+      "central"
+    ],
+    "stage": [
+      "career_govt_tech",
+      "pg_research"
+    ],
+    "stage_label": "State PSC (SDM / DSP)",
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "title": "State PSC Combined Civil Services (BPSC / UPPSC / RPSC / MPPSC — SDM, DSP)",
+    "title_hi": "राज्य लोक सेवा आयोग संयुक्त परीक्षा (BPSC / UPPSC / RPSC — SDM, DSP अधिकारी)",
+    "title_hinglish": "State PSC Combined Civil Services (BPSC/UPPSC SDM & DSP)",
+    "conducting_body": "State Public Service Commissions (BPSC / UPPSC / RPSC)",
+    "organization": "State Public Service Commissions (BPSC / UPPSC / RPSC)",
+    "org": "State Public Service Commissions (BPSC / UPPSC / RPSC)",
+    "org_hi": "राज्य लोक सेवा आयोग (BPSC / UPPSC / RPSC / MPPSC)",
+    "org_hinglish": "State Public Service Commissions (BPSC / UPPSC / RPSC)",
+    "audience_mode": [
+      "student"
+    ],
+    "vacancies": "State Executive Gazetted Cadres",
+    "vacancies_hi": "राज्य प्रशासनिक राजपत्रित अधिकारी पद (SDM, DSP, BDO)",
+    "vacancies_hinglish": "State Executive Gazetted Cadres",
+    "posts": "State Executive Gazetted Cadres",
+    "startDate": "2026-09-10",
+    "start_date": "2026-09-10",
+    "lastDate": "2027-01-20",
+    "last_date": "2027-01-20",
+    "cutoffDate": "2026-07-01",
+    "cutoff_date": "2026-07-01",
+    "minEducation": "GRADUATE",
+    "qualification": "Bachelor's / Master's Degree from recognized university (Specialist posts need PG)",
+    "minEduLabel": "Bachelor's / Master's Degree from recognized university (Specialist posts need PG)",
+    "minEduLabel_hi": "किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक / स्नातकोत्तर उपाधि",
+    "minEduLabel_hinglish": "Bachelor's / Master's Degree from recognized university (Specialist posts need PG)",
+    "minAge": 21,
+    "maxAge": {
+      "GENERAL_MALE": 37,
+      "GENERAL_FEMALE": 39,
+      "EWS_MALE": 37,
+      "EWS_FEMALE": 39,
+      "BC_OBC2_MALE": 40,
+      "BC_OBC2_FEMALE": 40,
+      "EBC_OBC1_MALE": 40,
+      "EBC_OBC1_FEMALE": 40,
+      "SC_MALE": 42,
+      "SC_FEMALE": 42,
+      "ST_MALE": 42,
+      "ST_FEMALE": 42
+    },
+    "fee": "₹600–₹750 (Gen) / ₹150–₹200 (State SC/ST/Female)",
+    "fee_hi": "₹600–₹750 (सामान्य) / ₹150–₹200 (राज्य महिला/SC/ST)",
+    "fee_hinglish": "₹600–₹750 (Gen) / ₹150–₹200 (State SC/ST/Female)",
+    "timeline": {
+      "doc_prep_alert_days_before": 60,
+      "application_start": "2026-09-10",
+      "application_end": "2027-01-20",
+      "correction_window": "Check Portal",
+      "admit_card_window": "15 Days Before Exam",
+      "exam_date": "Prelims + Mains + Interview",
+      "result_dbt_window": "2-3 Months Post Exam"
+    },
+    "eligibility": {
+      "dob_min": null,
+      "dob_max": null,
+      "qualification_required": "Bachelor's / Master's Degree from recognized university (Specialist posts need PG)",
+      "qualification_required_hi": "किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक / स्नातकोत्तर उपाधि",
+      "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "required_vault_docs": [
+      "degree_pg",
+      "m10",
+      "m12",
+      "dom",
+      "caste",
+      "id"
+    ],
+    "downstream_scope": "Sub-Divisional Magistrate (SDM), Dy. SP, Commercial Tax Officer with IAS/IPS promotion track",
+    "downstream_scope_hi": "SDM, DSP, राज्य कर अधिकारी पद एवं सेवा काल के बाद IAS/IPS संवर्ग में पदोन्नति",
+    "downstream_scope_hinglish": "Sub-Divisional Magistrate (SDM), Dy. SP, Commercial Tax Officer with IAS/IPS promotion track",
+    "promotion_path": "SDM / DSP (Level-9/10) → ADM / Addl. SP (Selection Grade) → IAS / IPS Promotion Cadre",
+    "promotion_path_hi": "SDM / DSP (लेवल-10) → ADM / अपर पुलिस अधीक्षक → IAS / IPS संवर्ग पदोन्नति",
+    "promotion_path_hinglish": "SDM / DSP → ADM / Addl. SP → IAS / IPS Promotion Cadre",
+    "experience_rules": "Freshers eligible · Bachelor's / Master's Degree from recognized university (Specialist posts need PG)",
+    "experience_rules_hi": "फ्रेशर्स पात्र · किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक / स्नातकोत्तर उपाधि",
+    "experience_rules_hinglish": "Freshers eligible · Bachelor's / Master's Degree from recognized university (Specialist posts need PG)",
+    "what_if_tag": null,
+    "presetKey": "GEN_PHOTO",
+    "officialApplyUrl": "https://bpsc.bih.nic.in",
+    "apply_link": "https://bpsc.bih.nic.in",
+    "source": "Compass Verified Calendar",
+    "status": "Active",
+    "verification": {
+      "official_url": "https://bpsc.bih.nic.in",
+      "last_verified": "2026-12-13",
+      "status": "open_now"
+    },
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Form Window",
+        "titleHi": "आवेदन अवधि",
+        "titleHinglish": "Form Window",
+        "dateEn": "2026-09-10 to 2027-01-20",
+        "dateHi": "2026-09-10 से 2027-01-20",
+        "dateHinglish": "2026-09-10 - 2027-01-20"
+      },
+      {
+        "stage": "correction",
+        "status": "upcoming",
+        "titleEn": "Correction",
+        "titleHi": "त्रुटि सुधार",
+        "titleHinglish": "Correction",
+        "dateEn": "Check Portal",
+        "dateHi": "Check Portal",
+        "dateHinglish": "Check Portal"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र",
+        "titleHinglish": "Admit Card",
+        "dateEn": "15 Days Before Exam",
+        "dateHi": "15 Days Before Exam",
+        "dateHinglish": "15 Days Before Exam"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Exam / Verification",
+        "titleHi": "परीक्षा / सत्यापन",
+        "titleHinglish": "Exam Date",
+        "dateEn": "Prelims + Mains + Interview",
+        "dateHi": "Prelims + Mains + Interview",
+        "dateHinglish": "Prelims + Mains + Interview"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Result / DBT",
+        "titleHi": "परिणाम / DBT",
+        "titleHinglish": "Result / DBT",
+        "dateEn": "2-3 Months Post Exam",
+        "dateHi": "2-3 Months Post Exam",
+        "dateHinglish": "2-3 Months Post Exam"
+      }
+    ]
+  },
+  {
+    "id": "university-assistant-associate-prof-2026",
+    "category": "govt_job",
+    "sector": "general",
+    "tags": [
+      "pg_research",
+      "lateral",
+      "central"
+    ],
+    "stage": [
+      "pg_research",
+      "lateral_exp"
+    ],
+    "stage_label": "NET/Ph.D Faculty Cadre",
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "title": "Central & State University Assistant Professor / Associate Professor Recruitment",
+    "title_hi": "केंद्रीय व राज्य विश्वविद्यालय असिस्टेंट व एसोसिएट प्रोफेसर भर्ती",
+    "title_hinglish": "University Assistant / Associate Professor (NET/Ph.D)",
+    "conducting_body": "UGC / Central Universities / State Higher Education Commission",
+    "organization": "UGC / Central Universities / State Higher Education Commission",
+    "org": "UGC / Central Universities / State Higher Education Commission",
+    "org_hi": "UGC / केंद्रीय व राज्य उच्च शिक्षा सेवा आयोग",
+    "org_hinglish": "UGC / Central Universities / State Higher Education Commission",
+    "audience_mode": [
+      "student"
+    ],
+    "vacancies": "Academic Level-10 to Level-13A Faculty Posts",
+    "vacancies_hi": "अकादमिक लेवल-10 से 13A विश्वविद्यालय प्राध्यापक पद",
+    "vacancies_hinglish": "Academic Level-10 to Level-13A Faculty Posts",
+    "posts": "Academic Level-10 to Level-13A Faculty Posts",
+    "startDate": "2026-10-20",
+    "start_date": "2026-10-20",
+    "lastDate": "2027-01-18",
+    "last_date": "2027-01-18",
+    "cutoffDate": "2026-07-01",
+    "cutoff_date": "2026-07-01",
+    "minEducation": "PG",
+    "qualification": "Master's Degree (55%) + UGC/CSIR NET or Ph.D (8 Yrs experience for Assoc. Professor)",
+    "minEduLabel": "Master's Degree (55%) + UGC/CSIR NET or Ph.D (8 Yrs experience for Assoc. Professor)",
+    "minEduLabel_hi": "मास्टर डिग्री (55%) + UGC/CSIR NET या Ph.D (एसोसिएट प्रोफेसर हेतु 8 वर्ष अनुभव)",
+    "minEduLabel_hinglish": "Master's Degree (55%) + UGC/CSIR NET or Ph.D (8 Yrs experience for Assoc. Professor)",
+    "minAge": 22,
+    "maxAge": {
+      "GENERAL_MALE": 45,
+      "GENERAL_FEMALE": 47,
+      "EWS_MALE": 45,
+      "EWS_FEMALE": 47,
+      "BC_OBC2_MALE": 48,
+      "BC_OBC2_FEMALE": 48,
+      "EBC_OBC1_MALE": 48,
+      "EBC_OBC1_FEMALE": 48,
+      "SC_MALE": 50,
+      "SC_FEMALE": 50,
+      "ST_MALE": 50,
+      "ST_FEMALE": 50
+    },
+    "fee": "₹1,000–₹2,000 (Gen/OBC) / ₹500–₹0 (SC/ST/Women)",
+    "fee_hi": "₹1,000–₹2,000 (सामान्य/OBC) / ₹0–₹500 (महिला/SC/ST)",
+    "fee_hinglish": "₹1,000–₹2,000 (Gen/OBC) / ₹500–₹0 (SC/ST/Women)",
+    "timeline": {
+      "doc_prep_alert_days_before": 60,
+      "application_start": "2026-10-20",
+      "application_end": "2027-01-18",
+      "correction_window": "Check Portal",
+      "admit_card_window": "15 Days Before Exam",
+      "exam_date": "Written Screening / API Interview",
+      "result_dbt_window": "2-3 Months Post Exam"
+    },
+    "eligibility": {
+      "dob_min": null,
+      "dob_max": null,
+      "qualification_required": "Master's Degree (55%) + UGC/CSIR NET or Ph.D (8 Yrs experience for Assoc. Professor)",
+      "qualification_required_hi": "मास्टर डिग्री (55%) + UGC/CSIR NET या Ph.D (एसोसिएट प्रोफेसर हेतु 8 वर्ष अनुभव)",
+      "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
+      "income_limit": null,
+      "experience_years": 0,
+      "noc_required": true
+    },
+    "required_vault_docs": [
+      "degree_pg",
+      "exp_cert",
+      "noc",
+      "caste",
+      "id"
+    ],
+    "downstream_scope": "Permanent academic research faculty under UGC 7th CPC Level-10 to Level-14 Professor scale",
+    "downstream_scope_hi": "UGC 7वें वेतनमान में स्थायी प्राध्यापक करियर, शोध मार्गदर्शन व डीन/कुलपति तक प्रगति",
+    "downstream_scope_hinglish": "Permanent academic research faculty under UGC 7th CPC Level-10 to Level-14 Professor scale",
+    "promotion_path": "Assistant Professor (Level-10) → Stage-2/3 (Level-12) → Associate Prof (Level-13A) → Professor",
+    "promotion_path_hi": "असिस्टेंट प्रोफेसर (लेवल-10) → सीनियर स्केल (लेवल-12) → एसोसिएट प्रोफेसर → प्रोफेसर (लेवल-14)",
+    "promotion_path_hinglish": "Asst. Professor (L-10) → Senior Scale (L-12) → Assoc. Prof → Professor (L-14)",
+    "experience_rules": "Master's + NET/Ph.D for Asst. Prof (0 yrs); 8 Yrs teaching/research exp + NOC for Assoc. Prof.",
+    "experience_rules_hi": "असिस्टेंट प्रोफेसर हेतु PG+NET/Ph.D (0 वर्ष); एसोसिएट प्रोफेसर हेतु 8 वर्ष अनुभव व NOC अनिवार्य।",
+    "experience_rules_hinglish": "Asst. Prof ke liye PG+NET/PhD; Assoc. Prof ke liye 8 yrs exp + NOC zaroori.",
+    "what_if_tag": null,
+    "presetKey": "GEN_PHOTO",
+    "officialApplyUrl": "https://curec.nta.ac.in",
+    "apply_link": "https://curec.nta.ac.in",
+    "source": "Compass Verified Calendar",
+    "status": "Active",
+    "verification": {
+      "official_url": "https://curec.nta.ac.in",
+      "last_verified": "2026-12-13",
+      "status": "open_now"
+    },
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Form Window",
+        "titleHi": "आवेदन अवधि",
+        "titleHinglish": "Form Window",
+        "dateEn": "2026-10-20 to 2027-01-18",
+        "dateHi": "2026-10-20 से 2027-01-18",
+        "dateHinglish": "2026-10-20 - 2027-01-18"
+      },
+      {
+        "stage": "correction",
+        "status": "upcoming",
+        "titleEn": "Correction",
+        "titleHi": "त्रुटि सुधार",
+        "titleHinglish": "Correction",
+        "dateEn": "Check Portal",
+        "dateHi": "Check Portal",
+        "dateHinglish": "Check Portal"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र",
+        "titleHinglish": "Admit Card",
+        "dateEn": "15 Days Before Exam",
+        "dateHi": "15 Days Before Exam",
+        "dateHinglish": "15 Days Before Exam"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Exam / Verification",
+        "titleHi": "परीक्षा / सत्यापन",
+        "titleHinglish": "Exam Date",
+        "dateEn": "Written Screening / API Interview",
+        "dateHi": "Written Screening / API Interview",
+        "dateHinglish": "Written Screening / API Interview"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Result / DBT",
+        "titleHi": "परिणाम / DBT",
+        "titleHinglish": "Result / DBT",
+        "dateEn": "2-3 Months Post Exam",
+        "dateHi": "2-3 Months Post Exam",
+        "dateHinglish": "2-3 Months Post Exam"
+      }
+    ]
+  },
+  {
+    "id": "drdo-isro-lateral-scientist-cd-2026",
+    "category": "tech_role",
+    "sector": "defence",
+    "tags": [
+      "defence",
+      "tech",
+      "pg_research",
+      "lateral",
+      "central"
+    ],
+    "stage": [
+      "pg_research",
+      "career_govt_tech",
+      "lateral_exp"
+    ],
+    "stage_label": "Lateral R&D (3+ Yrs Exp)",
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "title": "DRDO / ISRO / MeitY Experienced Scientist 'C' & 'D' (Lateral R&D Entry)",
+    "title_hi": "DRDO / ISRO / MeitY अनुभवी वैज्ञानिक 'C' व 'D' (लेटरल R&D व सीनियर टेक भर्ती)",
+    "title_hinglish": "DRDO / MeitY Scientist 'C/D' Lateral Entry (3+ Yrs Exp)",
+    "conducting_body": "DRDO RAC / MeitY / NIC Senior Scientific Recruitment",
+    "organization": "DRDO RAC / MeitY / NIC Senior Scientific Recruitment",
+    "org": "DRDO RAC / MeitY / NIC Senior Scientific Recruitment",
+    "org_hi": "DRDO RAC / इलेक्ट्रॉनिकी और IT मंत्रालय (MeitY)",
+    "org_hinglish": "DRDO RAC / MeitY / NIC Senior Scientific Recruitment",
+    "audience_mode": [
+      "student"
+    ],
+    "vacancies": "Pay Level-11 / Level-12 Lateral Scientist Posts",
+    "vacancies_hi": "पे लेवल-11 व 12 अनुभवी वैज्ञानिक व टेक लीड पद",
+    "vacancies_hinglish": "Pay Level-11 / Level-12 Lateral Scientist Posts",
+    "posts": "Pay Level-11 / Level-12 Lateral Scientist Posts",
+    "startDate": "2026-11-10",
+    "start_date": "2026-11-10",
+    "lastDate": "2027-01-25",
+    "last_date": "2027-01-25",
+    "cutoffDate": "2026-07-01",
+    "cutoff_date": "2026-07-01",
+    "minEducation": "PG",
+    "qualification": "First Class B.E./B.Tech/M.Tech/Ph.D in CS/ECE/AI + 3–7 Yrs R&D / Industry Experience",
+    "minEduLabel": "First Class B.E./B.Tech/M.Tech/Ph.D in CS/ECE/AI + 3–7 Yrs R&D / Industry Experience",
+    "minEduLabel_hi": "प्रथम श्रेणी B.Tech/M.Tech/Ph.D + 3 से 7 वर्ष का सॉफ्टवेयर/R&D अनुभव व NOC",
+    "minEduLabel_hinglish": "First Class B.E./B.Tech/M.Tech/Ph.D in CS/ECE/AI + 3–7 Yrs R&D / Industry Experience",
+    "minAge": 25,
+    "maxAge": {
+      "GENERAL_MALE": 45,
+      "GENERAL_FEMALE": 47,
+      "EWS_MALE": 45,
+      "EWS_FEMALE": 47,
+      "BC_OBC2_MALE": 48,
+      "BC_OBC2_FEMALE": 48,
+      "EBC_OBC1_MALE": 48,
+      "EBC_OBC1_FEMALE": 48,
+      "SC_MALE": 50,
+      "SC_FEMALE": 50,
+      "ST_MALE": 50,
+      "ST_FEMALE": 50
+    },
+    "fee": "₹100–₹500 (Exempted SC/ST/PwD/Women)",
+    "fee_hi": "₹100–₹500 (SC/ST/दिव्यांग/महिला निःशुल्क)",
+    "fee_hinglish": "₹100–₹500 (Exempted SC/ST/PwD/Women)",
+    "timeline": {
+      "doc_prep_alert_days_before": 60,
+      "application_start": "2026-11-10",
+      "application_end": "2027-01-25",
+      "correction_window": "Check Portal",
+      "admit_card_window": "15 Days Before Exam",
+      "exam_date": "Experience Screening + Interview",
+      "result_dbt_window": "2-3 Months Post Exam"
+    },
+    "eligibility": {
+      "dob_min": null,
+      "dob_max": null,
+      "qualification_required": "First Class B.E./B.Tech/M.Tech/Ph.D in CS/ECE/AI + 3–7 Yrs R&D / Industry Experience",
+      "qualification_required_hi": "प्रथम श्रेणी B.Tech/M.Tech/Ph.D + 3 से 7 वर्ष का सॉफ्टवेयर/R&D अनुभव व NOC",
+      "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
+      "income_limit": null,
+      "experience_years": 3,
+      "noc_required": true
+    },
+    "required_vault_docs": [
+      "degree_pg",
+      "tech",
+      "exp_cert",
+      "noc",
+      "caste",
+      "id"
+    ],
+    "downstream_scope": "Lateral mid-career entry directly at Level-11/12 heading critical R&D systems & national projects",
+    "downstream_scope_hi": "करियर के मध्य में सीधे पे लेवल-11/12 पर राष्ट्रीय R&D व साइबर सुरक्षा प्रोजेक्ट नेतृत्व",
+    "downstream_scope_hinglish": "Lateral mid-career entry directly at Level-11/12 heading critical R&D systems & national projects",
+    "promotion_path": "Scientist 'C' (Level-11) → Scientist 'D' (Level-12) → Scientist 'E/F' → Lab Director",
+    "promotion_path_hi": "वैज्ञानिक 'C' (लेवल-11) → वैज्ञानिक 'D' (लेवल-12) → वैज्ञानिक 'E/F' → लैब निदेशक",
+    "promotion_path_hinglish": "Scientist 'C' (L-11) → Scientist 'D' (L-12) → Scientist 'E/F' → Lab Director",
+    "experience_rules": "First Class B.E./B.Tech/M.Tech/Ph.D in CS/ECE/AI + 3–7 Yrs R&D / Industry Experience + Min 3 Yrs relevant experience. Employer NOC mandatory if currently serving.",
+    "experience_rules_hi": "प्रथम श्रेणी B.Tech/M.Tech/Ph.D + 3 से 7 वर्ष का सॉफ्टवेयर/R&D अनुभव व NOC + न्यूनतम 3 वर्ष का कार्य अनुभव। सेवारत कर्मियों हेतु नियोक्ता NOC अनिवार्य।",
+    "experience_rules_hinglish": "First Class B.E./B.Tech/M.Tech/Ph.D in CS/ECE/AI + 3–7 Yrs R&D / Industry Experience + Min 3 yrs experience. Serving staff ke liye Employer NOC zaroori.",
+    "what_if_tag": null,
+    "presetKey": "GEN_PHOTO",
+    "officialApplyUrl": "https://rac.gov.in",
+    "apply_link": "https://rac.gov.in",
+    "source": "Compass Verified Calendar",
+    "status": "Active",
+    "verification": {
+      "official_url": "https://rac.gov.in",
+      "last_verified": "2026-12-13",
+      "status": "open_now"
+    },
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Form Window",
+        "titleHi": "आवेदन अवधि",
+        "titleHinglish": "Form Window",
+        "dateEn": "2026-11-10 to 2027-01-25",
+        "dateHi": "2026-11-10 से 2027-01-25",
+        "dateHinglish": "2026-11-10 - 2027-01-25"
+      },
+      {
+        "stage": "correction",
+        "status": "upcoming",
+        "titleEn": "Correction",
+        "titleHi": "त्रुटि सुधार",
+        "titleHinglish": "Correction",
+        "dateEn": "Check Portal",
+        "dateHi": "Check Portal",
+        "dateHinglish": "Check Portal"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र",
+        "titleHinglish": "Admit Card",
+        "dateEn": "15 Days Before Exam",
+        "dateHi": "15 Days Before Exam",
+        "dateHinglish": "15 Days Before Exam"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Exam / Verification",
+        "titleHi": "परीक्षा / सत्यापन",
+        "titleHinglish": "Exam Date",
+        "dateEn": "Experience Screening + Interview",
+        "dateHi": "Experience Screening + Interview",
+        "dateHinglish": "Experience Screening + Interview"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Result / DBT",
+        "titleHi": "परिणाम / DBT",
+        "titleHinglish": "Result / DBT",
+        "dateEn": "2-3 Months Post Exam",
+        "dateHi": "2-3 Months Post Exam",
+        "dateHinglish": "2-3 Months Post Exam"
+      }
+    ]
+  },
+  {
+    "id": "upsc-lateral-director-deputy-sec-2026",
+    "category": "govt_job",
+    "sector": "general",
+    "tags": [
+      "pg_research",
+      "lateral",
+      "central"
+    ],
+    "stage": [
+      "career_govt_tech",
+      "lateral_exp"
+    ],
+    "stage_label": "Lateral Policy (5+ Yrs Exp)",
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "title": "UPSC Lateral Entry & Deputation (Joint Secretary / Director / Specialist Officer)",
+    "title_hi": "UPSC लेटरल एंट्री व प्रतिनियुक्ति (संयुक्त सचिव / निदेशक / विषय विशेषज्ञ भर्ती)",
+    "title_hinglish": "UPSC Lateral Entry (Director / Dy. Sec / Specialist)",
+    "conducting_body": "Union Public Service Commission (UPSC) / DoPT",
+    "organization": "Union Public Service Commission (UPSC) / DoPT",
+    "org": "Union Public Service Commission (UPSC) / DoPT",
+    "org_hi": "संघ लोक सेवा आयोग (UPSC) / कार्मिक मंत्रालय",
+    "org_hinglish": "Union Public Service Commission (UPSC) / DoPT",
+    "audience_mode": [
+      "student"
+    ],
+    "vacancies": "Central Ministries Domain Leadership Cadres",
+    "vacancies_hi": "केंद्रीय मंत्रालयों में विशेषज्ञ निदेशक व उप-सचिव पद",
+    "vacancies_hinglish": "Central Ministries Domain Leadership Cadres",
+    "posts": "Central Ministries Domain Leadership Cadres",
+    "startDate": "2026-09-15",
+    "start_date": "2026-09-15",
+    "lastDate": "2027-02-15",
+    "last_date": "2027-02-15",
+    "cutoffDate": "2026-07-01",
+    "cutoff_date": "2026-07-01",
+    "minEducation": "PG",
+    "qualification": "Master's/B.Tech/CA/Ph.D in Tech, Finance, Infrastructure, Data/AI + Senior Experience",
+    "minEduLabel": "Master's/B.Tech/CA/Ph.D in Tech, Finance, Infrastructure, Data/AI + Senior Experience",
+    "minEduLabel_hi": "संबंधित क्षेत्र में PG / B.Tech / CA / Ph.D + 5 से 15 वर्ष का उच्च स्तरीय प्रशासनिक/तकनीकी अनुभव",
+    "minEduLabel_hinglish": "Master's/B.Tech/CA/Ph.D in Tech, Finance, Infrastructure, Data/AI + Senior Experience",
+    "minAge": 32,
+    "maxAge": {
+      "GENERAL_MALE": 55,
+      "GENERAL_FEMALE": 57,
+      "EWS_MALE": 55,
+      "EWS_FEMALE": 57,
+      "BC_OBC2_MALE": 58,
+      "BC_OBC2_FEMALE": 58,
+      "EBC_OBC1_MALE": 58,
+      "EBC_OBC1_FEMALE": 58,
+      "SC_MALE": 60,
+      "SC_FEMALE": 60,
+      "ST_MALE": 60,
+      "ST_FEMALE": 60
+    },
+    "fee": "₹0 (Online Detailed Application Scrutiny)",
+    "fee_hi": "₹0 (ऑनलाइन अनुभव व योग्यता मूल्यांकन)",
+    "fee_hinglish": "₹0 (Online Detailed Application Scrutiny)",
+    "timeline": {
+      "doc_prep_alert_days_before": 60,
+      "application_start": "2026-09-15",
+      "application_end": "2027-02-15",
+      "correction_window": "Check Portal",
+      "admit_card_window": "15 Days Before Exam",
+      "exam_date": "Qualification Scrutiny + UPSC Interview",
+      "result_dbt_window": "2-3 Months Post Exam"
+    },
+    "eligibility": {
+      "dob_min": null,
+      "dob_max": null,
+      "qualification_required": "Master's/B.Tech/CA/Ph.D in Tech, Finance, Infrastructure, Data/AI + Senior Experience",
+      "qualification_required_hi": "संबंधित क्षेत्र में PG / B.Tech / CA / Ph.D + 5 से 15 वर्ष का उच्च स्तरीय प्रशासनिक/तकनीकी अनुभव",
+      "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
+      "income_limit": null,
+      "experience_years": 5,
+      "noc_required": true
+    },
+    "required_vault_docs": [
+      "degree_pg",
+      "exp_cert",
+      "noc",
+      "id"
+    ],
+    "downstream_scope": "Direct national policy execution in Finance, FinTech, Digital Gov & Infrastructure Ministries",
+    "downstream_scope_hi": "केंद्रीय मंत्रालयों में डिजिटल इंडिया, वित्त, परिवहन व नीति निर्धारण का शीर्ष नेतृत्व",
+    "downstream_scope_hinglish": "Direct national policy execution in Finance, FinTech, Digital Gov & Infrastructure Ministries",
+    "promotion_path": "Deputy Secretary (Level-12) → Director (Level-13) → Joint Secretary / Advisor",
+    "promotion_path_hi": "उप-सचिव (लेवल-12) → निदेशक (लेवल-13) → संयुक्त सचिव / सलाहकार स्तर",
+    "promotion_path_hinglish": "Dy. Secretary (L-12) → Director (L-13) → Joint Secretary / Advisor",
+    "experience_rules": "Master's/B.Tech/CA/Ph.D in Tech, Finance, Infrastructure, Data/AI + Senior Experience + Min 5 Yrs relevant experience. Employer NOC mandatory if currently serving.",
+    "experience_rules_hi": "संबंधित क्षेत्र में PG / B.Tech / CA / Ph.D + 5 से 15 वर्ष का उच्च स्तरीय प्रशासनिक/तकनीकी अनुभव + न्यूनतम 5 वर्ष का कार्य अनुभव। सेवारत कर्मियों हेतु नियोक्ता NOC अनिवार्य।",
+    "experience_rules_hinglish": "Master's/B.Tech/CA/Ph.D in Tech, Finance, Infrastructure, Data/AI + Senior Experience + Min 5 yrs experience. Serving staff ke liye Employer NOC zaroori.",
+    "what_if_tag": null,
+    "presetKey": "GEN_PHOTO",
+    "officialApplyUrl": "https://upsconline.nic.in",
+    "apply_link": "https://upsconline.nic.in",
+    "source": "Compass Verified Calendar",
+    "status": "Upcoming Cycle",
+    "verification": {
+      "official_url": "https://upsconline.nic.in",
+      "last_verified": "2026-12-13",
+      "status": "upcoming_cycle"
+    },
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "upcoming",
+        "titleEn": "Form Window",
+        "titleHi": "आवेदन अवधि",
+        "titleHinglish": "Form Window",
+        "dateEn": "2026-09-15 to 2027-02-15",
+        "dateHi": "2026-09-15 से 2027-02-15",
+        "dateHinglish": "2026-09-15 - 2027-02-15"
+      },
+      {
+        "stage": "correction",
+        "status": "upcoming",
+        "titleEn": "Correction",
+        "titleHi": "त्रुटि सुधार",
+        "titleHinglish": "Correction",
+        "dateEn": "Check Portal",
+        "dateHi": "Check Portal",
+        "dateHinglish": "Check Portal"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र",
+        "titleHinglish": "Admit Card",
+        "dateEn": "15 Days Before Exam",
+        "dateHi": "15 Days Before Exam",
+        "dateHinglish": "15 Days Before Exam"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Exam / Verification",
+        "titleHi": "परीक्षा / सत्यापन",
+        "titleHinglish": "Exam Date",
+        "dateEn": "Qualification Scrutiny + UPSC Interview",
+        "dateHi": "Qualification Scrutiny + UPSC Interview",
+        "dateHinglish": "Qualification Scrutiny + UPSC Interview"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Result / DBT",
+        "titleHi": "परिणाम / DBT",
+        "titleHinglish": "Result / DBT",
+        "dateEn": "2-3 Months Post Exam",
+        "dateHi": "2-3 Months Post Exam",
+        "dateHinglish": "2-3 Months Post Exam"
+      }
+    ]
+  },
+  {
+    "id": "maharatna-psu-experienced-manager-2026",
+    "category": "tech_role",
+    "sector": "tech",
+    "tags": [
+      "tech",
+      "lateral",
+      "central"
+    ],
+    "stage": [
+      "career_govt_tech",
+      "lateral_exp"
+    ],
+    "stage_label": "PSU Lateral (2+ Yrs Exp)",
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "title": "Maharatna PSU Experienced Manager / Dy. Manager (NTPC, ONGC, IOCL, HAL, BEML)",
+    "title_hi": "महारत्न PSU अनुभवी प्रबंधक व उप-प्रबंधक भर्ती (NTPC, ONGC, HAL, BEML, BHEL)",
+    "title_hinglish": "PSU Experienced Manager / Senior Engineer (Lateral)",
+    "conducting_body": "Maharatna & Navratna PSUs (Ministry of Heavy Industries / Energy)",
+    "organization": "Maharatna & Navratna PSUs (Ministry of Heavy Industries / Energy)",
+    "org": "Maharatna & Navratna PSUs (Ministry of Heavy Industries / Energy)",
+    "org_hi": "महारत्न एवं नवरत्न सार्वजनिक क्षेत्र उपक्रम (PSU)",
+    "org_hinglish": "Maharatna & Navratna PSUs (Ministry of Heavy Industries / Energy)",
+    "audience_mode": [
+      "student"
+    ],
+    "vacancies": "E2–E5 Executive Lateral PSU Scale (₹18–₹32 LPA CTC)",
+    "vacancies_hi": "E2–E5 अनुभवी अधिकारी वेतनमान (₹18–₹32 लाख CTC + आवास/चिकित्सा)",
+    "vacancies_hinglish": "E2–E5 Executive Lateral PSU Scale (₹18–₹32 LPA CTC)",
+    "posts": "E2–E5 Executive Lateral PSU Scale (₹18–₹32 LPA CTC)",
+    "startDate": "2026-10-01",
+    "start_date": "2026-10-01",
+    "lastDate": "2027-01-22",
+    "last_date": "2027-01-22",
+    "cutoffDate": "2026-07-01",
+    "cutoff_date": "2026-07-01",
+    "minEducation": "GRADUATE",
+    "qualification": "B.E./B.Tech / MBA / CA + Min 2–6 Yrs PSU/Corporate Industrial Experience",
+    "minEduLabel": "B.E./B.Tech / MBA / CA + Min 2–6 Yrs PSU/Corporate Industrial Experience",
+    "minEduLabel_hi": "B.E./B.Tech / MBA / CA + संबंधित उद्योग या PSU में न्यूनतम 2–6 वर्ष का कार्य अनुभव",
+    "minEduLabel_hinglish": "B.E./B.Tech / MBA / CA + Min 2–6 Yrs PSU/Corporate Industrial Experience",
+    "minAge": 24,
+    "maxAge": {
+      "GENERAL_MALE": 42,
+      "GENERAL_FEMALE": 44,
+      "EWS_MALE": 42,
+      "EWS_FEMALE": 44,
+      "BC_OBC2_MALE": 45,
+      "BC_OBC2_FEMALE": 45,
+      "EBC_OBC1_MALE": 45,
+      "EBC_OBC1_FEMALE": 45,
+      "SC_MALE": 47,
+      "SC_FEMALE": 47,
+      "ST_MALE": 47,
+      "ST_FEMALE": 47
+    },
+    "fee": "₹500–₹750 (Gen/OBC) / ₹0 (SC/ST/PwBD)",
+    "fee_hi": "₹500–₹750 (सामान्य/OBC) / ₹0 (SC/ST/PwBD)",
+    "fee_hinglish": "₹500–₹750 (Gen/OBC) / ₹0 (SC/ST/PwBD)",
+    "timeline": {
+      "doc_prep_alert_days_before": 60,
+      "application_start": "2026-10-01",
+      "application_end": "2027-01-22",
+      "correction_window": "Check Portal",
+      "admit_card_window": "15 Days Before Exam",
+      "exam_date": "Domain Experience + Interview",
+      "result_dbt_window": "2-3 Months Post Exam"
+    },
+    "eligibility": {
+      "dob_min": null,
+      "dob_max": null,
+      "qualification_required": "B.E./B.Tech / MBA / CA + Min 2–6 Yrs PSU/Corporate Industrial Experience",
+      "qualification_required_hi": "B.E./B.Tech / MBA / CA + संबंधित उद्योग या PSU में न्यूनतम 2–6 वर्ष का कार्य अनुभव",
+      "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
+      "income_limit": null,
+      "experience_years": 2,
+      "noc_required": true
+    },
+    "required_vault_docs": [
+      "degree_pg",
+      "tech",
+      "exp_cert",
+      "noc",
+      "caste",
+      "id"
+    ],
+    "downstream_scope": "Mid-career PSU executive stability with PRP bonus, medical cover & General Manager track",
+    "downstream_scope_hi": "अस्थायी निजी नौकरी से स्थायी महारत्न PSU अधिकारी प्रबंधन (PRP, आवास व चिकित्सा सुरक्षा)",
+    "downstream_scope_hinglish": "Mid-career PSU executive stability with PRP bonus, medical cover & General Manager track",
+    "promotion_path": "Dy. Manager (E3) → Manager (E4) → Senior Manager (E5) → General Manager / Executive Director",
+    "promotion_path_hi": "उप-प्रबंधक (E3) → प्रबंधक (E4) → वरिष्ठ प्रबंधक (E5) → महाप्रबंधक (GM)",
+    "promotion_path_hinglish": "Dy. Manager (E3) → Manager (E4) → Sr. Manager (E5) → General Manager",
+    "experience_rules": "B.E./B.Tech / MBA / CA + Min 2–6 Yrs PSU/Corporate Industrial Experience + Min 2 Yrs relevant experience. Employer NOC mandatory if currently serving.",
+    "experience_rules_hi": "B.E./B.Tech / MBA / CA + संबंधित उद्योग या PSU में न्यूनतम 2–6 वर्ष का कार्य अनुभव + न्यूनतम 2 वर्ष का कार्य अनुभव। सेवारत कर्मियों हेतु नियोक्ता NOC अनिवार्य।",
+    "experience_rules_hinglish": "B.E./B.Tech / MBA / CA + Min 2–6 Yrs PSU/Corporate Industrial Experience + Min 2 yrs experience. Serving staff ke liye Employer NOC zaroori.",
+    "what_if_tag": null,
+    "presetKey": "GEN_PHOTO",
+    "officialApplyUrl": "https://www.ntpc.co.in/careers",
+    "apply_link": "https://www.ntpc.co.in/careers",
+    "source": "Compass Verified Calendar",
+    "status": "Active",
+    "verification": {
+      "official_url": "https://www.ntpc.co.in/careers",
+      "last_verified": "2026-12-13",
+      "status": "open_now"
+    },
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Form Window",
+        "titleHi": "आवेदन अवधि",
+        "titleHinglish": "Form Window",
+        "dateEn": "2026-10-01 to 2027-01-22",
+        "dateHi": "2026-10-01 से 2027-01-22",
+        "dateHinglish": "2026-10-01 - 2027-01-22"
+      },
+      {
+        "stage": "correction",
+        "status": "upcoming",
+        "titleEn": "Correction",
+        "titleHi": "त्रुटि सुधार",
+        "titleHinglish": "Correction",
+        "dateEn": "Check Portal",
+        "dateHi": "Check Portal",
+        "dateHinglish": "Check Portal"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र",
+        "titleHinglish": "Admit Card",
+        "dateEn": "15 Days Before Exam",
+        "dateHi": "15 Days Before Exam",
+        "dateHinglish": "15 Days Before Exam"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Exam / Verification",
+        "titleHi": "परीक्षा / सत्यापन",
+        "titleHinglish": "Exam Date",
+        "dateEn": "Domain Experience + Interview",
+        "dateHi": "Domain Experience + Interview",
+        "dateHinglish": "Domain Experience + Interview"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Result / DBT",
+        "titleHi": "परिणाम / DBT",
+        "titleHinglish": "Result / DBT",
+        "dateEn": "2-3 Months Post Exam",
+        "dateHi": "2-3 Months Post Exam",
+        "dateHinglish": "2-3 Months Post Exam"
+      }
+    ]
+  },
+  {
+    "id": "psb-experienced-specialist-scale2-3-2026",
+    "category": "govt_job",
+    "sector": "tech",
+    "tags": [
+      "tech",
+      "lateral",
+      "central"
+    ],
+    "stage": [
+      "career_govt_tech",
+      "lateral_exp"
+    ],
+    "stage_label": "Bank SO Scale-II/III",
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "title": "PSB & RBI Lateral Specialist Officer Scale-II / Scale-III (IT, Cyber, Credit, Risk)",
+    "title_hi": "सरकारी बैंक व RBI अनुभवी स्केल-II / III विशेषज्ञ अधिकारी (IT, साइबर, रिस्क)",
+    "title_hinglish": "PSB & Bank SO Scale-II/III Experienced Recruitment",
+    "conducting_body": "SBI / Bank of India / Exim Bank / NABARD Lateral Cell",
+    "organization": "SBI / Bank of India / Exim Bank / NABARD Lateral Cell",
+    "org": "SBI / Bank of India / Exim Bank / NABARD Lateral Cell",
+    "org_hi": "SBI / बैंक ऑफ इंडिया / NABARD / Exim Bank",
+    "org_hinglish": "SBI / Bank of India / Exim Bank / NABARD Lateral Cell",
+    "audience_mode": [
+      "student"
+    ],
+    "vacancies": "Scale-II Manager & Scale-III Senior Manager Ranks",
+    "vacancies_hi": "स्केल-II प्रबंधक एवं स्केल-III वरिष्ठ प्रबंधक कैडर",
+    "vacancies_hinglish": "Scale-II Manager & Scale-III Senior Manager Ranks",
+    "posts": "Scale-II Manager & Scale-III Senior Manager Ranks",
+    "startDate": "2026-10-15",
+    "start_date": "2026-10-15",
+    "lastDate": "2027-01-28",
+    "last_date": "2027-01-28",
+    "cutoffDate": "2026-07-01",
+    "cutoff_date": "2026-07-01",
+    "minEducation": "GRADUATE",
+    "qualification": "B.Tech/MCA/MBA Finance/CA + Min 2–5 Yrs Scheduled Bank / IT Experience",
+    "minEduLabel": "B.Tech/MCA/MBA Finance/CA + Min 2–5 Yrs Scheduled Bank / IT Experience",
+    "minEduLabel_hi": "B.Tech/MCA/MBA/CA + कम से कम 2–5 वर्ष का बैंकिंग या एंटरप्राइज IT अनुभव",
+    "minEduLabel_hinglish": "B.Tech/MCA/MBA Finance/CA + Min 2–5 Yrs Scheduled Bank / IT Experience",
+    "minAge": 24,
+    "maxAge": {
+      "GENERAL_MALE": 40,
+      "GENERAL_FEMALE": 42,
+      "EWS_MALE": 40,
+      "EWS_FEMALE": 42,
+      "BC_OBC2_MALE": 43,
+      "BC_OBC2_FEMALE": 43,
+      "EBC_OBC1_MALE": 43,
+      "EBC_OBC1_FEMALE": 43,
+      "SC_MALE": 45,
+      "SC_FEMALE": 45,
+      "ST_MALE": 45,
+      "ST_FEMALE": 45
+    },
+    "fee": "₹750–₹850 (Gen/OBC) / ₹175 (SC/ST/PwD)",
+    "fee_hi": "₹750–₹850 (सामान्य/OBC) / ₹175 (SC/ST)",
+    "fee_hinglish": "₹750–₹850 (Gen/OBC) / ₹175 (SC/ST/PwD)",
+    "timeline": {
+      "doc_prep_alert_days_before": 60,
+      "application_start": "2026-10-15",
+      "application_end": "2027-01-28",
+      "correction_window": "Check Portal",
+      "admit_card_window": "15 Days Before Exam",
+      "exam_date": "Shortlisting / Online Test + Interview",
+      "result_dbt_window": "2-3 Months Post Exam"
+    },
+    "eligibility": {
+      "dob_min": null,
+      "dob_max": null,
+      "qualification_required": "B.Tech/MCA/MBA Finance/CA + Min 2–5 Yrs Scheduled Bank / IT Experience",
+      "qualification_required_hi": "B.Tech/MCA/MBA/CA + कम से कम 2–5 वर्ष का बैंकिंग या एंटरप्राइज IT अनुभव",
+      "quotas": "As per Government reservation norms (SC/ST/OBC-NCL/EWS/PwD)",
+      "income_limit": null,
+      "experience_years": 2,
+      "noc_required": true
+    },
+    "required_vault_docs": [
+      "degree_pg",
+      "tech",
+      "exp_cert",
+      "noc",
+      "caste",
+      "id"
+    ],
+    "downstream_scope": "Skips entry Scale-I entirely; joins directly at Manager/Sr. Manager FinTech/Risk leadership",
+    "downstream_scope_hi": "सीधे स्केल-II/III प्रबंधक पद पर नियुक्ति — उच्च वेतनमान व शीघ्र AGM/GM पदोन्नति",
+    "downstream_scope_hinglish": "Skips entry Scale-I entirely; joins directly at Manager/Sr. Manager FinTech/Risk leadership",
+    "promotion_path": "Scale-II Manager → Scale-III Senior Manager → Chief Manager (Scale-IV) → AGM / GM",
+    "promotion_path_hi": "स्केल-II प्रबंधक → स्केल-III सीनियर मैनेजर → चीफ मैनेजर → AGM / GM",
+    "promotion_path_hinglish": "Scale-II Manager → Scale-III Sr. Manager → Chief Manager → AGM / GM",
+    "experience_rules": "B.Tech/MCA/MBA Finance/CA + Min 2–5 Yrs Scheduled Bank / IT Experience + Min 2 Yrs relevant experience. Employer NOC mandatory if currently serving.",
+    "experience_rules_hi": "B.Tech/MCA/MBA/CA + कम से कम 2–5 वर्ष का बैंकिंग या एंटरप्राइज IT अनुभव + न्यूनतम 2 वर्ष का कार्य अनुभव। सेवारत कर्मियों हेतु नियोक्ता NOC अनिवार्य।",
+    "experience_rules_hinglish": "B.Tech/MCA/MBA Finance/CA + Min 2–5 Yrs Scheduled Bank / IT Experience + Min 2 yrs experience. Serving staff ke liye Employer NOC zaroori.",
+    "what_if_tag": null,
+    "presetKey": "GEN_PHOTO",
+    "officialApplyUrl": "https://sbi.co.in/careers",
+    "apply_link": "https://sbi.co.in/careers",
+    "source": "Compass Verified Calendar",
+    "status": "Active",
+    "verification": {
+      "official_url": "https://sbi.co.in/careers",
+      "last_verified": "2026-12-13",
+      "status": "open_now"
+    },
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Form Window",
+        "titleHi": "आवेदन अवधि",
+        "titleHinglish": "Form Window",
+        "dateEn": "2026-10-15 to 2027-01-28",
+        "dateHi": "2026-10-15 से 2027-01-28",
+        "dateHinglish": "2026-10-15 - 2027-01-28"
+      },
+      {
+        "stage": "correction",
+        "status": "upcoming",
+        "titleEn": "Correction",
+        "titleHi": "त्रुटि सुधार",
+        "titleHinglish": "Correction",
+        "dateEn": "Check Portal",
+        "dateHi": "Check Portal",
+        "dateHinglish": "Check Portal"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र",
+        "titleHinglish": "Admit Card",
+        "dateEn": "15 Days Before Exam",
+        "dateHi": "15 Days Before Exam",
+        "dateHinglish": "15 Days Before Exam"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Exam / Verification",
+        "titleHi": "परीक्षा / सत्यापन",
+        "titleHinglish": "Exam Date",
+        "dateEn": "Shortlisting / Online Test + Interview",
+        "dateHi": "Shortlisting / Online Test + Interview",
+        "dateHinglish": "Shortlisting / Online Test + Interview"
       },
       {
         "stage": "result",

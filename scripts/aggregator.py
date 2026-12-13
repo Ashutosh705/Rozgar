@@ -160,9 +160,18 @@ def infer_qualification(title):
     if re.search(r'\bPOST[\s-]*MATRIC\b|\bJEE\b|\bNEET\s*UG\b|\bCUET\b|\bD\.?EL\.?ED\b|\bDELED\b|\bB\.?\s*PHARM(?:ACY)?\b|\bPHARM\.?\s*D\b|\bD\.?\s*PHARM\b|\bCLAT\b', t) or (re.search(r'\bNEET\b', t) and not re.search(r'\bNEET\s*PG\b', t)):
         return "12th Pass", "12TH"
 
+    # 5B. Explicit Post-Graduate / NET / JRF / Research / Academic Faculty (guard against Station Master / Post Master)
+    t_no_master_role = re.sub(r'\b(?:STATION|POST|HARBOUR)\s*MASTER\b', ' ', t)
+    pg_re = re.compile(
+        r'\b(?:POST[\s-]*GRADUATE|M\.?\s*TECH|M\.?\s*E\.?|M\.?\s*C\.?\s*A|M\.?\s*SC|M\.?\s*A\b|M\.?\s*COM|M\.?\s*ED|M\.?\s*PHARM|MBA|PGDM|NEET\s*PG|MASTER(?:\'?S)?\s*(?:DEGREE|IN)|UGC[\s-]*NET|CSIR[\s-]*NET|SET\s*ELIGIBILITY|\bNET\s*JRF\b|\bJRF\b|\bSRF\b|PH\.?\s*D|DOCTORAL|RESEARCH\s*(?:FELLOW|ASSOCIATE|SCIENTIST)|ASSISTANT\s*PROFESSOR|ASSOCIATE\s*PROFESSOR|PROFESSOR|SCIENTIST[\s-]*[C-G]|PRINCIPAL\s*SCIENTIST)\b',
+        re.I,
+    )
+    if pg_re.search(t_no_master_role):
+        return "Post Graduate / Research", "PG"
+
     # 6. Explicit Graduate / PG / Engineering / Officer / Teacher Exams (BEFORE checking 11th Result editions)
     grad_re = re.compile(
-        r'\b(?:GRADUATE|BACHELOR|DEGREE|NEET\s*PG|POST[\s-]*GRADUATE|B\.?\s*TECH|B\.?\s*E\.?|M\.?\s*TECH|M\.?\s*C\.?\s*A|M\.?\s*SC|B\.?\s*SC|B\.?\s*A\b|B\.?\s*COM|BBA|BCA|MBBS|B\.?\s*ED|LL\.?B|CA/CMA|MBA|PGDM|M\.?\s*PHARM|GATE\s*\d{4}|IIT\s*GATE|NIMCET|CAT\b|UPSC(?!\s*NDA)|BPSC|UPPSC|RPSC|JPSC|MPPSC|CGL|IBPS|SBI|RBI|SEBI|NABARD|NORCET|NURSING\s*OFFICER|ISRO\s*SCIENTIST|DRDO\s*(?:SCIENTIST|RAC)|NIC\s*SCIENTIST|BARC|C-DAC|STET|CTET|\bTET\b|TGT|PGT|ASSISTANT\s*PROFESSOR|PROFESSOR|LECTURER|SCIENTIST|ENGINEER|INSPECTOR|SUB[\s-]*INSPECTOR|DAROGA|MAGISTRATE|CIVIL\s*JUDGE|PROSECUTION\s*OFFICER|STATISTICAL\s*OFFICER|RESEARCH\s*OFFICER|PROBATIONARY\s*OFFICER|SPECIALIST\s*OFFICER|MANAGEMENT\s*TRAINEE|AUDIT(?:OR)?)\b',
+        r'\b(?:GRADUATE|BACHELOR|DEGREE|B\.?\s*TECH|B\.?\s*E\.?|B\.?\s*SC|B\.?\s*A\b|B\.?\s*COM|BBA|BCA|MBBS|B\.?\s*ED|LL\.?B|CA/CMA|GATE\s*\d{4}|IIT\s*GATE|NIMCET|CAT\b|UPSC(?!\s*NDA)|BPSC|UPPSC|RPSC|JPSC|MPPSC|CGL|IBPS|SBI|RBI|SEBI|NABARD|NORCET|NURSING\s*OFFICER|ISRO\s*SCIENTIST|DRDO\s*(?:SCIENTIST|RAC)|NIC\s*SCIENTIST|BARC|C-DAC|STET|CTET|\bTET\b|TGT|PGT|LECTURER|SCIENTIST|ENGINEER|INSPECTOR|SUB[\s-]*INSPECTOR|DAROGA|MAGISTRATE|CIVIL\s*JUDGE|PROSECUTION\s*OFFICER|STATISTICAL\s*OFFICER|RESEARCH\s*OFFICER|PROBATIONARY\s*OFFICER|SPECIALIST\s*OFFICER|MANAGEMENT\s*TRAINEE|AUDIT(?:OR)?|DEPUTY\s*MANAGER|ASSISTANT\s*MANAGER|MANAGER|DIRECTOR|CONSULTANT|EXECUTIVE)\b',
         re.I,
     )
     if grad_re.search(t):
@@ -259,10 +268,22 @@ def slugify(text):
     return slug[:45]
 
 
+LATERAL_EXP_RE = re.compile(
+    r'\b(?:EXPERIENCED|EXPERIENCE|LATERAL|DEPUTATION|DEPUTY\s*MANAGER|ASSISTANT\s*MANAGER|SENIOR\s*(?:MANAGER|ENGINEER|SCIENTIST|EXECUTIVE|OFFICER)|SCIENTIST[\s-]*[C-G]|CONSULTANT|DIRECTOR|SPECIALIST\s*(?:OFFICER|CADRE)|SCALE[\s-]*(?:II|III|IV|V)|JOINT\s*SECRETARY|EXECUTIVE\s*ENGINEER|GENERAL\s*MANAGER|CHIEF\s*MANAGER|PROJECT\s*(?:MANAGER|LEAD|SCIENTIST))\b'
+    r'|\bMANAGER\b(?!\s*TRAINEE)',
+    re.I,
+)
+RESEARCH_PG_RE = re.compile(
+    r'\b(?:M\.?\s*TECH|M\.?\s*SC|M\.?\s*A\b|M\.?\s*COM|M\.?\s*ED|MCA|MBA|PGDM|M\.?\s*PHARM|NEET\s*PG|POST[\s-]*GRADUATE|UGC[\s-]*NET|CSIR[\s-]*NET|\bJRF\b|\bSRF\b|PH\.?\s*D|DOCTORAL|RESEARCH|FELLOWSHIP|FELLOW\b|ASSISTANT\s*PROFESSOR|ASSOCIATE\s*PROFESSOR|PROFESSOR|GATE\s*\d{4}|COAP|CCMT)\b',
+    re.I,
+)
+
 def infer_stage_and_vault_docs(qual_code, title, category, state):
     """Map scraped item to Cradle-to-Career lifecycle stage and required Vault keys."""
     t = title.upper()
     is_school = bool(SCHOOL_EXAM_RE.search(t)) or qual_code in ("CLASS_1", "CLASS_5", "CLASS_8")
+    is_lateral = bool(LATERAL_EXP_RE.search(t))
+    is_pg_res = (qual_code == "PG") or bool(RESEARCH_PG_RE.search(t))
     stages = []
 
     if qual_code == "CLASS_1":
@@ -289,19 +310,33 @@ def infer_stage_and_vault_docs(qual_code, title, category, state):
             stages.append("ug_btech")
         if not is_school and category != "Admission" and not re.search(r'\b(JEE|NEET|CUET|D\.?EL\.?ED|DELED|FREE COACHING|PHARM|CLAT)\b', t):
             stages.append("career_govt_tech")
-    elif qual_code == "GRADUATE" or qual_code == "PG":
+    elif qual_code == "PG":
+        stages.append("pg_research")
+        if not re.search(r'\b(?:SEMESTER\s*RESULT|PH\.?\s*D\s*(?:ADMISSION|ENTRANCE))\b', t):
+            stages.append("career_govt_tech")
+        if is_lateral or re.search(r'\b(?:ASSOCIATE\s*PROFESSOR|PROFESSOR|DIRECTOR|SCIENTIST[\s-]*[C-G])\b', t):
+            stages.append("lateral_exp")
+    elif qual_code == "GRADUATE":
         if re.search(r'\b(B\.?\s*TECH|B\.?\s*E\.?|GATE|NIMCET|INTERN|SEMESTER|APPRENTICE|ISRO|DRDO|NIC|BARC)\b', t):
             stages.append("ug_btech")
+        if is_pg_res:
+            stages.append("pg_research")
         if not re.search(r'\bSEMESTER\s*RESULT\b', t):
             stages.append("career_govt_tech")
+        if is_lateral:
+            stages.append("lateral_exp")
     else:
         # "OTHER" unknown school/generic recruitment or admission
         if is_school:
             stages.append("class_9_10")
         elif category == "Admission":
             stages.append("ug_btech")
+            if is_pg_res:
+                stages.append("pg_research")
         else:
             stages.append("career_govt_tech")
+            if is_lateral:
+                stages.append("lateral_exp")
 
     if not stages:
         stages.append("career_govt_tech")
@@ -318,11 +353,102 @@ def infer_stage_and_vault_docs(qual_code, title, category, state):
     if qual_code in ("ITI", "DIPLOMA_ITI", "GRADUATE", "PG") or re.search(r'\b(I\.?T\.?I|DIPLOMA|B\.?\s*TECH|ENGINEER|GATE)\b', t):
         if "tech" not in docs:
             docs.append("tech")
+    if qual_code in ("GRADUATE", "PG") or "pg_research" in ordered_stages:
+        if "degree_pg" not in docs:
+            docs.append("degree_pg")
+    if "lateral_exp" in ordered_stages:
+        for k in ("exp_cert", "noc"):
+            if k not in docs:
+                docs.append(k)
     if state != "All-India" and "dom" not in docs:
         docs.append("dom")
     if "caste" not in docs:
         docs.append("caste")
     return ordered_stages, docs
+
+def infer_career_progression(qual_code, stages, title, organization, category):
+    """Build concise EN/HI/Hinglish progression, promotion, and experience rules."""
+    t = title.upper()
+    is_lateral = "lateral_exp" in stages
+    is_pg = "pg_research" in stages or qual_code == "PG"
+    exp_years = 0
+    noc_req = False
+
+    if is_lateral:
+        exp_years = 5 if re.search(r'\b(?:DIRECTOR|CHIEF|JOINT\s*SECRETARY|SCIENTIST[\s-]*[D-G]|PROFESSOR|SCALE[\s-]*(?:III|IV))\b', t) else 2
+        noc_req = True
+        ds_en = f"Direct lateral/experienced entry at {organization} leadership & specialist scale."
+        ds_hi = f"{organization} में अनुभवी विशेषज्ञ/प्रबंधक कैडर में सीधी नियुक्ति।"
+        ds_hg = f"{organization} mein experienced specialist / manager level par direct entry."
+        pr_en = "Lateral Manager / Specialist → Senior Manager / Dy. Director → GM / Executive Head"
+        pr_hi = "लेटरल प्रबंधक / विशेषज्ञ → वरिष्ठ प्रबंधक / उप-निदेशक → महाप्रबंधक स्तर"
+        pr_hg = "Lateral Manager / Specialist → Sr. Manager → GM / Executive Head"
+        er_en = f"Min {exp_years}+ yrs relevant experience + Employer NOC (if serving)."
+        er_hi = f"न्यूनतम {exp_years}+ वर्ष कार्य अनुभव + सेवारत कर्मी हेतु NOC अनिवार्य।"
+        er_hg = f"Min {exp_years}+ yrs relevant experience + Employer NOC (agar serving hain)."
+        return ds_en, ds_hi, ds_hg, pr_en, pr_hi, pr_hg, er_en, er_hi, er_hg, exp_years, noc_req
+
+    if is_pg:
+        ds_en = "Unlocks JRF fellowship, funded Ph.D, Assistant Professor, and Group-A Scientific/Specialist cadres."
+        ds_hi = "JRF फेलोशिप, सवेतन Ph.D, असिस्टेंट प्रोफेसर व ग्रुप-A वैज्ञानिक/विशेषज्ञ पदों का मार्ग।"
+        ds_hg = "JRF fellowship, PhD, Assistant Professor aur Group-A Scientist/Specialist tracks."
+        pr_en = "NET/JRF or PG Entry → Ph.D / Asst. Prof (L-10) / Scientist → Senior Faculty / HOD"
+        pr_hi = "NET/JRF या PG एंट्री → Ph.D / असिस्टेंट प्रोफेसर (L-10) → एसोसिएट व सीनियर प्रोफेसर"
+        pr_hg = "NET/JRF ya PG Entry → PhD / Asst Prof (L-10) → Senior Faculty / HOD"
+        er_en = "Fresh PG / Final-yr eligible · NET/GATE/Ph.D rules apply per post."
+        er_hi = "PG उत्तीर्ण / अंतिम वर्ष छात्र पात्र · पद अनुसार NET/GATE/Ph.D नियम लागू।"
+        er_hg = "PG pass / Final year eligible · Post ke hisaab se NET/GATE rules."
+        return ds_en, ds_hi, ds_hg, pr_en, pr_hi, pr_hg, er_en, er_hi, er_hg, 0, False
+
+    if qual_code == "GRADUATE":
+        ds_en = "Group-A/B Gazetted & Executive Govt careers across Central, PSU, Banking & State PSC cadres."
+        ds_hi = "केंद्रीय मंत्रालय, PSU, बैंकिंग व राज्य PSC में ग्रुप-A/B राजपत्रित एवं अधिकारी करियर।"
+        ds_hg = "Central Govt, PSU, Banking aur State PSC ke Group-A/B officer tracks."
+        pr_en = "Group-B / Officer Entry → Senior Time Scale → Class-I Executive / Dept. Promotion"
+        pr_hi = "प्रारंभिक अधिकारी/ग्रुप-B पद → सीनियर टाइम स्केल → राजपत्रित विभागीय पदोन्नति"
+        pr_hg = "Officer / Group-B Entry → Senior Scale → Class-I Departmental Promotion"
+        er_en = "Freshers eligible (Bachelor's Degree) · Verify degree cutoff date in notice."
+        er_hi = "फ्रेशर्स पात्र (स्नातक डिग्री) · विज्ञप्ति में अंतिम उत्तीर्ण तिथि जांचें।"
+        er_hg = "Freshers eligible (Graduate) · Notice mein degree passing date dekhein."
+        return ds_en, ds_hi, ds_hg, pr_en, pr_hi, pr_hg, er_en, er_hi, er_hg, 0, False
+
+    if qual_code in ("10TH", "12TH", "ITI", "DIPLOMA_ITI"):
+        ds_en = "Permanent Govt/Technical foundation with LDCE promotion track to Supervisor & Officer ranks."
+        ds_hi = "स्थायी सरकारी/तकनीकी सेवा तथा विभागीय LDCE परीक्षा से सुपरवाइज़र व अधिकारी पदोन्नति।"
+        ds_hg = "Permanent Govt/Tech job aur LDCE departmental exam se officer promotion."
+        pr_en = "Entry Post → 3–5 Yrs Service + LDCE Exam → JE / Supervisor / Section Officer"
+        pr_hi = "प्रारंभिक पद → 3–5 वर्ष सेवा व LDCE परीक्षा → जूनियर इंजीनियर / अनुभाग अधिकारी"
+        pr_hg = "Initial Post → 3-5 yrs service + LDCE → JE / Supervisor / Officer"
+        er_en = "Freshers eligible · Trade/Skill test or physical standards apply per post."
+        er_hi = "फ्रेशर्स पात्र · पद अनुसार ट्रेड/कौशल परीक्षा या शारीरिक मानक लागू।"
+        er_hg = "Freshers eligible · Post ke hisaab se skill/trade ya physical test."
+        return ds_en, ds_hi, ds_hg, pr_en, pr_hi, pr_hg, er_en, er_hi, er_hg, 0, False
+
+    if qual_code in ("CLASS_1", "CLASS_5", "CLASS_8"):
+        ds_en = "Strong school foundation & scholarship bridge leading to JEE, NEET, NDA & Central Universities."
+        ds_hi = "मजबूत स्कूली आधार व छात्रवृत्ति सहायता जो JEE, NEET, NDA व केंद्रीय विवि तक पहुंचाती है।"
+        ds_hg = "School foundation & scholarships jo aage JEE, NEET, NDA ka rasta kholti hain."
+        pr_en = "School Entrance / Scholarship → Board Merit → National UG Entrance Track"
+        pr_hi = "स्कूल प्रवेश / छात्रवृत्ति → बोर्ड मेरिट → राष्ट्रीय उच्च प्रवेश परीक्षा मार्ग"
+        pr_hg = "School Entry / Scholarship → Board Merit → National Entrance Track"
+        er_en = "Age / DOB window strictly checked · Income & Domicile norms may apply."
+        er_hi = "आयु व जन्मतिथि सीमा सख्ती से लागू · आय व निवास प्रमाण पत्र नियम देखें।"
+        er_hg = "Strict Age / DOB limit · Income aur Domicile rules verify karein."
+        return ds_en, ds_hi, ds_hg, pr_en, pr_hi, pr_hg, er_en, er_hi, er_hg, 0, False
+
+    return (
+        "Check official notification for sector career progression & grade pay matrix.",
+        "वेतनमान, पदोन्नति और करियर प्रगति हेतु आधिकारिक अधिसूचना देखें।",
+        "Pay scale aur career growth details ke liye official notification dekhein.",
+        "Initial Recruitment → Probation Completion → Departmental Promotion Cadre",
+        "प्रारंभिक चयन → परिवीक्षा पूर्ण → विभागीय पदोन्नति संवर्ग",
+        "Initial Selection → Probation → Departmental Promotion Track",
+        "Check official notice for minimum qualification & experience rules.",
+        "न्यूनतम योग्यता व अनुभव नियमों हेतु आधिकारिक विज्ञप्ति देखें।",
+        "Qualification aur experience rules official notice mein check karein.",
+        0,
+        False,
+    )
 
 def infer_audience_modes(stages, category, qual_code, title):
     if qual_code == "CLASS_1":
@@ -510,6 +636,15 @@ def build_aggregated_entry(raw_entry):
     stages, vault_doc_keys = infer_stage_and_vault_docs(qual_code, title, category, state)
     audience_modes = infer_audience_modes(stages, category, qual_code, title)
     sector, tags = infer_sector_and_tags(title, organization, category, is_central)
+    if "pg_research" in stages or qual_code == "PG":
+        if "pg_research" not in tags:
+            tags.append("pg_research")
+    if "lateral_exp" in stages:
+        if "lateral" not in tags:
+            tags.append("lateral")
+    ds_en, ds_hi, ds_hg, pr_en, pr_hi, pr_hg, er_en, er_hi, er_hg, exp_yrs, noc_req = infer_career_progression(
+        qual_code, stages, title, organization, category
+    )
 
     return {
         # Unified Opportunity Schema fields
@@ -528,6 +663,19 @@ def build_aggregated_entry(raw_entry):
         "apply_link": url,
         "source": source,
         "required_vault_docs": vault_doc_keys,
+        "downstream_scope": ds_en,
+        "downstream_scope_hi": ds_hi,
+        "downstream_scope_hinglish": ds_hg,
+        "promotion_path": pr_en,
+        "promotion_path_hi": pr_hi,
+        "promotion_path_hinglish": pr_hg,
+        "experience_rules": er_en,
+        "experience_rules_hi": er_hi,
+        "experience_rules_hinglish": er_hg,
+        "eligibility": {
+            "experience_years": exp_yrs,
+            "noc_required": noc_req,
+        },
         "timeline": {
             "doc_prep_alert_days_before": 45,
             "application_start": start_date,
@@ -789,11 +937,37 @@ def main():
         item["audience_mode"] = infer_audience_modes(stgs, cat_val, qual_code, title_val)
         org_val = item.get("org") or item.get("organization", "")
         is_cent = bool(item.get("isCentral") or item.get("scope") == "Central" or item.get("state") == "All-India")
-        item["sector"], item["tags"] = infer_sector_and_tags(title_val, org_val, cat_val, is_cent)
+        item["sector"], tags_val = infer_sector_and_tags(title_val, org_val, cat_val, is_cent)
+        if "pg_research" in stgs or qual_code == "PG":
+            if "pg_research" not in tags_val:
+                tags_val.append("pg_research")
+        if "lateral_exp" in stgs and "lateral" not in tags_val:
+            tags_val.append("lateral")
+        item["tags"] = tags_val
+        ds_en, ds_hi, ds_hg, pr_en, pr_hi, pr_hg, er_en, er_hi, er_hg, exp_yrs, noc_req = infer_career_progression(
+            qual_code, stgs, title_val, org_val, cat_val
+        )
+        item["downstream_scope"] = ds_en
+        item["downstream_scope_hi"] = ds_hi
+        item["downstream_scope_hinglish"] = ds_hg
+        item["promotion_path"] = pr_en
+        item["promotion_path_hi"] = pr_hi
+        item["promotion_path_hinglish"] = pr_hg
+        item["experience_rules"] = er_en
+        item["experience_rules_hi"] = er_hi
+        item["experience_rules_hinglish"] = er_hg
+        elig_obj = item.get("eligibility") if isinstance(item.get("eligibility"), dict) else {}
+        elig_obj["experience_years"] = exp_yrs
+        elig_obj["noc_required"] = noc_req
+        item["eligibility"] = elig_obj
         if qual_lbl == "Other":
             item["minEduLabel"] = "As per official notification"
             item["minEduLabel_hi"] = "आधिकारिक अधिसूचना के अनुसार"
             item["minEduLabel_hinglish"] = "Official notice ke hisaab se"
+        elif qual_code == "PG":
+            item["minEduLabel"] = "Master's Degree / PG / NET / Research (per notification)"
+            item["minEduLabel_hi"] = "स्नातकोत्तर (PG) / NET / शोध उपाधि (विज्ञप्ति अनुसार)"
+            item["minEduLabel_hinglish"] = "Post Graduate / Master's / NET (notice ke mutabik)"
         else:
             item["minEduLabel"] = f"{qual_lbl} from recognized board/university"
             item["minEduLabel_hi"] = f"मान्यता प्राप्त संस्थान से {qual_lbl}"
