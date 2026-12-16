@@ -476270,6 +476270,11 @@
     "eligibility": {
       "experience_years": 0,
       "noc_required": false
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/articles/c-dit-recruitment-2026-content-developer-digital-media-expert-3091323",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
     }
   },
   {
@@ -720772,6 +720777,3625 @@
       {
         "key": "dom",
         "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "completed",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Closed",
+        "dateHi": "सम्पन्न",
+        "dateHinglish": "Closed"
+      },
+      {
+        "stage": "admit",
+        "status": "completed",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "completed",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "completed",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "active",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Declared",
+        "dateHi": "घोषित",
+        "dateHinglish": "Declared"
+      }
+    ]
+  },
+  {
+    "id": "238NEW_JOBS4_384_RECRUITMENT_238NEW_JOBS4_384_2026",
+    "title": "238New jobs4,384 posts · last 24 hrs",
+    "organization": "238New jobs4,384 Recruitment",
+    "category": "Latest Jobs",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
+    "stage": [
+      "career_govt_tech"
+    ],
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "audience_mode": [
+      "student"
+    ],
+    "qualification": "Other",
+    "posts": "4,384 Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://www.freejobalert.com/new-updates/",
+    "source": "FreeJobAlert",
+    "required_vault_docs": [
+      "m10",
+      "id",
+      "caste"
+    ],
+    "downstream_scope": "Check official notification for sector career progression & grade pay matrix.",
+    "downstream_scope_hi": "वेतनमान, पदोन्नति और करियर प्रगति हेतु आधिकारिक अधिसूचना देखें।",
+    "downstream_scope_hinglish": "Pay scale aur career growth details ke liye official notification dekhein.",
+    "promotion_path": "Initial Recruitment → Probation Completion → Departmental Promotion Cadre",
+    "promotion_path_hi": "प्रारंभिक चयन → परिवीक्षा पूर्ण → विभागीय पदोन्नति संवर्ग",
+    "promotion_path_hinglish": "Initial Selection → Probation → Departmental Promotion Track",
+    "experience_rules": "Check official notice for minimum qualification & experience rules.",
+    "experience_rules_hi": "न्यूनतम योग्यता व अनुभव नियमों हेतु आधिकारिक विज्ञप्ति देखें।",
+    "experience_rules_hinglish": "Qualification aur experience rules official notice mein check karein.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/new-updates/",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
+    },
+    "org": "238New jobs4,384 Recruitment",
+    "org_hi": "238New jobs4,384 Recruitment",
+    "org_hinglish": "238New jobs4,384 Recruitment",
+    "title_hi": "238New jobs4,384 posts · last 24 hrs",
+    "title_hinglish": "238New jobs4,384 posts · last 24 hrs",
+    "categoryTag": "other",
+    "minEducation": "OTHER",
+    "minEduLabel": "As per official notification",
+    "minEduLabel_hi": "आधिकारिक अधिसूचना के अनुसार",
+    "minEduLabel_hinglish": "Official notice ke hisaab se",
+    "posts_count": "4,384 Posts",
+    "vacancies": "4,384 Posts",
+    "vacancies_hi": "4,384 Posts",
+    "vacancies_hinglish": "4,384 Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://www.freejobalert.com/new-updates/",
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Active",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Active",
+        "dateHi": "सक्रिय",
+        "dateHinglish": "Active"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "pending",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      }
+    ]
+  },
+  {
+    "id": "787CLOSING_THIS_RECRUITMENT_787CLOSING_THIS_W_2026",
+    "title": "787Closing this week20,863 posts",
+    "organization": "787Closing this Recruitment",
+    "category": "Latest Jobs",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
+    "stage": [
+      "career_govt_tech"
+    ],
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "audience_mode": [
+      "student"
+    ],
+    "qualification": "Other",
+    "posts": "20,863 Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://www.freejobalert.com/last-date-reminder/",
+    "source": "FreeJobAlert",
+    "required_vault_docs": [
+      "m10",
+      "id",
+      "caste"
+    ],
+    "downstream_scope": "Check official notification for sector career progression & grade pay matrix.",
+    "downstream_scope_hi": "वेतनमान, पदोन्नति और करियर प्रगति हेतु आधिकारिक अधिसूचना देखें।",
+    "downstream_scope_hinglish": "Pay scale aur career growth details ke liye official notification dekhein.",
+    "promotion_path": "Initial Recruitment → Probation Completion → Departmental Promotion Cadre",
+    "promotion_path_hi": "प्रारंभिक चयन → परिवीक्षा पूर्ण → विभागीय पदोन्नति संवर्ग",
+    "promotion_path_hinglish": "Initial Selection → Probation → Departmental Promotion Track",
+    "experience_rules": "Check official notice for minimum qualification & experience rules.",
+    "experience_rules_hi": "न्यूनतम योग्यता व अनुभव नियमों हेतु आधिकारिक विज्ञप्ति देखें।",
+    "experience_rules_hinglish": "Qualification aur experience rules official notice mein check karein.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/last-date-reminder/",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
+    },
+    "org": "787Closing this Recruitment",
+    "org_hi": "787Closing this Recruitment",
+    "org_hinglish": "787Closing this Recruitment",
+    "title_hi": "787Closing this week20,863 posts",
+    "title_hinglish": "787Closing this week20,863 posts",
+    "categoryTag": "other",
+    "minEducation": "OTHER",
+    "minEduLabel": "As per official notification",
+    "minEduLabel_hi": "आधिकारिक अधिसूचना के अनुसार",
+    "minEduLabel_hinglish": "Official notice ke hisaab se",
+    "posts_count": "20,863 Posts",
+    "vacancies": "20,863 Posts",
+    "vacancies_hi": "20,863 Posts",
+    "vacancies_hinglish": "20,863 Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://www.freejobalert.com/last-date-reminder/",
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Active",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Active",
+        "dateHi": "सक्रिय",
+        "dateHinglish": "Active"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "pending",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      }
+    ]
+  },
+  {
+    "id": "2_115OPEN_JOBS_RECRUITMENT_2_115OPEN_JOBS_NOW_2026",
+    "title": "2,115Open jobs now59,995 posts",
+    "organization": "2,115Open jobs Recruitment",
+    "category": "Latest Jobs",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
+    "stage": [
+      "career_govt_tech"
+    ],
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "audience_mode": [
+      "student"
+    ],
+    "qualification": "Other",
+    "posts": "59,995 Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://www.freejobalert.com/latest-notifications/",
+    "source": "FreeJobAlert",
+    "required_vault_docs": [
+      "m10",
+      "id",
+      "caste"
+    ],
+    "downstream_scope": "Check official notification for sector career progression & grade pay matrix.",
+    "downstream_scope_hi": "वेतनमान, पदोन्नति और करियर प्रगति हेतु आधिकारिक अधिसूचना देखें।",
+    "downstream_scope_hinglish": "Pay scale aur career growth details ke liye official notification dekhein.",
+    "promotion_path": "Initial Recruitment → Probation Completion → Departmental Promotion Cadre",
+    "promotion_path_hi": "प्रारंभिक चयन → परिवीक्षा पूर्ण → विभागीय पदोन्नति संवर्ग",
+    "promotion_path_hinglish": "Initial Selection → Probation → Departmental Promotion Track",
+    "experience_rules": "Check official notice for minimum qualification & experience rules.",
+    "experience_rules_hi": "न्यूनतम योग्यता व अनुभव नियमों हेतु आधिकारिक विज्ञप्ति देखें।",
+    "experience_rules_hinglish": "Qualification aur experience rules official notice mein check karein.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/latest-notifications/",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
+    },
+    "org": "2,115Open jobs Recruitment",
+    "org_hi": "2,115Open jobs Recruitment",
+    "org_hinglish": "2,115Open jobs Recruitment",
+    "title_hi": "2,115Open jobs now59,995 posts",
+    "title_hinglish": "2,115Open jobs now59,995 posts",
+    "categoryTag": "other",
+    "minEducation": "OTHER",
+    "minEduLabel": "As per official notification",
+    "minEduLabel_hi": "आधिकारिक अधिसूचना के अनुसार",
+    "minEduLabel_hinglish": "Official notice ke hisaab se",
+    "posts_count": "59,995 Posts",
+    "vacancies": "59,995 Posts",
+    "vacancies_hi": "59,995 Posts",
+    "vacancies_hinglish": "59,995 Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://www.freejobalert.com/latest-notifications/",
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Active",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Active",
+        "dateHi": "सक्रिय",
+        "dateHinglish": "Active"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "pending",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      }
+    ]
+  },
+  {
+    "id": "TODAY_RSSB_RECRUITMENT_TODAY_RSSB_1909_JUNIOR_2026",
+    "title": "TODAY RSSB 1909 Junior Engineer",
+    "organization": "TODAY RSSB Recruitment",
+    "category": "Latest Jobs",
+    "sector": "tech",
+    "tags": [
+      "tech",
+      "central"
+    ],
+    "stage": [
+      "career_govt_tech"
+    ],
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "audience_mode": [
+      "student"
+    ],
+    "qualification": "Graduate",
+    "posts": "Various Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://www.freejobalert.com/articles/rssb-junior-engineer-recruitment-2026-apply-online-for-874-posts-3063198",
+    "source": "FreeJobAlert",
+    "required_vault_docs": [
+      "m10",
+      "id",
+      "m12",
+      "tech",
+      "degree_pg",
+      "caste"
+    ],
+    "downstream_scope": "Group-A/B Gazetted & Executive Govt careers across Central, PSU, Banking & State PSC cadres.",
+    "downstream_scope_hi": "केंद्रीय मंत्रालय, PSU, बैंकिंग व राज्य PSC में ग्रुप-A/B राजपत्रित एवं अधिकारी करियर।",
+    "downstream_scope_hinglish": "Central Govt, PSU, Banking aur State PSC ke Group-A/B officer tracks.",
+    "promotion_path": "Group-B / Officer Entry → Senior Time Scale → Class-I Executive / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक अधिकारी/ग्रुप-B पद → सीनियर टाइम स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Officer / Group-B Entry → Senior Scale → Class-I Departmental Promotion",
+    "experience_rules": "Freshers eligible (Bachelor's Degree) · Verify degree cutoff date in notice.",
+    "experience_rules_hi": "फ्रेशर्स पात्र (स्नातक डिग्री) · विज्ञप्ति में अंतिम उत्तीर्ण तिथि जांचें।",
+    "experience_rules_hinglish": "Freshers eligible (Graduate) · Notice mein degree passing date dekhein.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/articles/rssb-junior-engineer-recruitment-2026-apply-online-for-874-posts-3063198",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
+    },
+    "org": "TODAY RSSB Recruitment",
+    "org_hi": "TODAY RSSB Recruitment",
+    "org_hinglish": "TODAY RSSB Recruitment",
+    "title_hi": "TODAY RSSB 1909 Junior Engineer",
+    "title_hinglish": "TODAY RSSB 1909 Junior Engineer",
+    "categoryTag": "graduate",
+    "minEducation": "GRADUATE",
+    "minEduLabel": "Graduate from recognized board/university",
+    "minEduLabel_hi": "मान्यता प्राप्त संस्थान से Graduate",
+    "minEduLabel_hinglish": "Graduate pass",
+    "posts_count": "Various Posts",
+    "vacancies": "Various Posts",
+    "vacancies_hi": "Various Posts",
+    "vacancies_hinglish": "Various Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://www.freejobalert.com/articles/rssb-junior-engineer-recruitment-2026-apply-online-for-874-posts-3063198",
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Active",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Active",
+        "dateHi": "सक्रिय",
+        "dateHinglish": "Active"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "pending",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      }
+    ]
+  },
+  {
+    "id": "TODAY_ASRB_RECRUITMENT_TODAY_ASRB_ICAR_VARIOU_2026",
+    "title": "TODAY ASRB ICAR Various Technical Assistant Posts (1393 Vacancy)",
+    "organization": "TODAY ASRB Recruitment",
+    "category": "Latest Jobs",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
+    "stage": [
+      "career_govt_tech"
+    ],
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "audience_mode": [
+      "student"
+    ],
+    "qualification": "Other",
+    "posts": "1393 Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://www.freejobalert.com/articles/asrb-recruitment-2026-apply-online-for-1393-posts-3080372",
+    "source": "FreeJobAlert",
+    "required_vault_docs": [
+      "m10",
+      "id",
+      "caste"
+    ],
+    "downstream_scope": "Check official notification for sector career progression & grade pay matrix.",
+    "downstream_scope_hi": "वेतनमान, पदोन्नति और करियर प्रगति हेतु आधिकारिक अधिसूचना देखें।",
+    "downstream_scope_hinglish": "Pay scale aur career growth details ke liye official notification dekhein.",
+    "promotion_path": "Initial Recruitment → Probation Completion → Departmental Promotion Cadre",
+    "promotion_path_hi": "प्रारंभिक चयन → परिवीक्षा पूर्ण → विभागीय पदोन्नति संवर्ग",
+    "promotion_path_hinglish": "Initial Selection → Probation → Departmental Promotion Track",
+    "experience_rules": "Check official notice for minimum qualification & experience rules.",
+    "experience_rules_hi": "न्यूनतम योग्यता व अनुभव नियमों हेतु आधिकारिक विज्ञप्ति देखें।",
+    "experience_rules_hinglish": "Qualification aur experience rules official notice mein check karein.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/articles/asrb-recruitment-2026-apply-online-for-1393-posts-3080372",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
+    },
+    "org": "TODAY ASRB Recruitment",
+    "org_hi": "TODAY ASRB Recruitment",
+    "org_hinglish": "TODAY ASRB Recruitment",
+    "title_hi": "TODAY ASRB ICAR Various Technical Assistant Posts (1393 Vacancy)",
+    "title_hinglish": "TODAY ASRB ICAR Various Technical Assistant Posts (1393 Vacancy)",
+    "categoryTag": "other",
+    "minEducation": "OTHER",
+    "minEduLabel": "As per official notification",
+    "minEduLabel_hi": "आधिकारिक अधिसूचना के अनुसार",
+    "minEduLabel_hinglish": "Official notice ke hisaab se",
+    "posts_count": "1393 Posts",
+    "vacancies": "1393 Posts",
+    "vacancies_hi": "1393 Posts",
+    "vacancies_hinglish": "1393 Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://www.freejobalert.com/articles/asrb-recruitment-2026-apply-online-for-1393-posts-3080372",
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Active",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Active",
+        "dateHi": "सक्रिय",
+        "dateHinglish": "Active"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "pending",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      }
+    ]
+  },
+  {
+    "id": "1_DAY_RECRUITMENT_1_DAY_LEFT_TN_VILLAGE_PANCH_2026",
+    "title": "1 DAY LEFT TN Village Panchayat Secretary",
+    "organization": "1 DAY Recruitment",
+    "category": "Latest Jobs",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
+    "stage": [
+      "career_govt_tech"
+    ],
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "audience_mode": [
+      "student"
+    ],
+    "qualification": "Other",
+    "posts": "Various Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://www.freejobalert.com/articles/tnrd-village-panchayat-secretary-recruitment-2026-3084289",
+    "source": "FreeJobAlert",
+    "required_vault_docs": [
+      "m10",
+      "id",
+      "caste"
+    ],
+    "downstream_scope": "Check official notification for sector career progression & grade pay matrix.",
+    "downstream_scope_hi": "वेतनमान, पदोन्नति और करियर प्रगति हेतु आधिकारिक अधिसूचना देखें।",
+    "downstream_scope_hinglish": "Pay scale aur career growth details ke liye official notification dekhein.",
+    "promotion_path": "Initial Recruitment → Probation Completion → Departmental Promotion Cadre",
+    "promotion_path_hi": "प्रारंभिक चयन → परिवीक्षा पूर्ण → विभागीय पदोन्नति संवर्ग",
+    "promotion_path_hinglish": "Initial Selection → Probation → Departmental Promotion Track",
+    "experience_rules": "Check official notice for minimum qualification & experience rules.",
+    "experience_rules_hi": "न्यूनतम योग्यता व अनुभव नियमों हेतु आधिकारिक विज्ञप्ति देखें।",
+    "experience_rules_hinglish": "Qualification aur experience rules official notice mein check karein.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/articles/tnrd-village-panchayat-secretary-recruitment-2026-3084289",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
+    },
+    "org": "1 DAY Recruitment",
+    "org_hi": "1 DAY Recruitment",
+    "org_hinglish": "1 DAY Recruitment",
+    "title_hi": "1 DAY LEFT TN Village Panchayat Secretary",
+    "title_hinglish": "1 DAY LEFT TN Village Panchayat Secretary",
+    "categoryTag": "other",
+    "minEducation": "OTHER",
+    "minEduLabel": "As per official notification",
+    "minEduLabel_hi": "आधिकारिक अधिसूचना के अनुसार",
+    "minEduLabel_hinglish": "Official notice ke hisaab se",
+    "posts_count": "Various Posts",
+    "vacancies": "Various Posts",
+    "vacancies_hi": "Various Posts",
+    "vacancies_hinglish": "Various Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://www.freejobalert.com/articles/tnrd-village-panchayat-secretary-recruitment-2026-3084289",
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Active",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Active",
+        "dateHi": "सक्रिय",
+        "dateHinglish": "Active"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "pending",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      }
+    ]
+  },
+  {
+    "id": "1_DAY_RECRUITMENT_1_DAY_LEFT_PSPCL_VARIOUS_PO_2026",
+    "title": "1 DAY LEFT PSPCL Various Posts Walk-in 2026",
+    "organization": "1 DAY Recruitment",
+    "category": "Latest Jobs",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
+    "stage": [
+      "career_govt_tech"
+    ],
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "audience_mode": [
+      "student"
+    ],
+    "qualification": "Other",
+    "posts": "Various Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://www.freejobalert.com/articles/pspcl-recruitment-2026-sub-station-attendant-lineman-3090606",
+    "source": "FreeJobAlert",
+    "required_vault_docs": [
+      "m10",
+      "id",
+      "caste"
+    ],
+    "downstream_scope": "Check official notification for sector career progression & grade pay matrix.",
+    "downstream_scope_hi": "वेतनमान, पदोन्नति और करियर प्रगति हेतु आधिकारिक अधिसूचना देखें।",
+    "downstream_scope_hinglish": "Pay scale aur career growth details ke liye official notification dekhein.",
+    "promotion_path": "Initial Recruitment → Probation Completion → Departmental Promotion Cadre",
+    "promotion_path_hi": "प्रारंभिक चयन → परिवीक्षा पूर्ण → विभागीय पदोन्नति संवर्ग",
+    "promotion_path_hinglish": "Initial Selection → Probation → Departmental Promotion Track",
+    "experience_rules": "Check official notice for minimum qualification & experience rules.",
+    "experience_rules_hi": "न्यूनतम योग्यता व अनुभव नियमों हेतु आधिकारिक विज्ञप्ति देखें।",
+    "experience_rules_hinglish": "Qualification aur experience rules official notice mein check karein.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/articles/pspcl-recruitment-2026-sub-station-attendant-lineman-3090606",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
+    },
+    "org": "1 DAY Recruitment",
+    "org_hi": "1 DAY Recruitment",
+    "org_hinglish": "1 DAY Recruitment",
+    "title_hi": "1 DAY LEFT PSPCL Various Posts Walk-in 2026",
+    "title_hinglish": "1 DAY LEFT PSPCL Various Posts Walk-in 2026",
+    "categoryTag": "other",
+    "minEducation": "OTHER",
+    "minEduLabel": "As per official notification",
+    "minEduLabel_hi": "आधिकारिक अधिसूचना के अनुसार",
+    "minEduLabel_hinglish": "Official notice ke hisaab se",
+    "posts_count": "Various Posts",
+    "vacancies": "Various Posts",
+    "vacancies_hi": "Various Posts",
+    "vacancies_hinglish": "Various Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://www.freejobalert.com/articles/pspcl-recruitment-2026-sub-station-attendant-lineman-3090606",
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Active",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Active",
+        "dateHi": "सक्रिय",
+        "dateHinglish": "Active"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "pending",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      }
+    ]
+  },
+  {
+    "id": "10TH_11_600_RECRUITMENT_10TH_11_600_POSTS_2026",
+    "title": "10TH (11,600 posts)",
+    "organization": "10TH (11,600 Recruitment",
+    "category": "Latest Jobs",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
+    "stage": [
+      "class_9_10",
+      "career_govt_tech"
+    ],
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "audience_mode": [
+      "student"
+    ],
+    "qualification": "10th Pass",
+    "posts": "11,600 Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
+    "source": "FreeJobAlert",
+    "required_vault_docs": [
+      "m10",
+      "id",
+      "caste"
+    ],
+    "downstream_scope": "Permanent Govt/Technical foundation with LDCE promotion track to Supervisor & Officer ranks.",
+    "downstream_scope_hi": "स्थायी सरकारी/तकनीकी सेवा तथा विभागीय LDCE परीक्षा से सुपरवाइज़र व अधिकारी पदोन्नति।",
+    "downstream_scope_hinglish": "Permanent Govt/Tech job aur LDCE departmental exam se officer promotion.",
+    "promotion_path": "Entry Post → 3–5 Yrs Service + LDCE Exam → JE / Supervisor / Section Officer",
+    "promotion_path_hi": "प्रारंभिक पद → 3–5 वर्ष सेवा व LDCE परीक्षा → जूनियर इंजीनियर / अनुभाग अधिकारी",
+    "promotion_path_hinglish": "Initial Post → 3-5 yrs service + LDCE → JE / Supervisor / Officer",
+    "experience_rules": "Freshers eligible · Trade/Skill test or physical standards apply per post.",
+    "experience_rules_hi": "फ्रेशर्स पात्र · पद अनुसार ट्रेड/कौशल परीक्षा या शारीरिक मानक लागू।",
+    "experience_rules_hinglish": "Freshers eligible · Post ke hisaab se skill/trade ya physical test.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
+    },
+    "org": "10TH (11,600 Recruitment",
+    "org_hi": "10TH (11,600 Recruitment",
+    "org_hinglish": "10TH (11,600 Recruitment",
+    "title_hi": "10TH (11,600 posts)",
+    "title_hinglish": "10TH (11,600 posts)",
+    "categoryTag": "10thpass",
+    "minEducation": "10TH",
+    "minEduLabel": "10th Pass from recognized board/university",
+    "minEduLabel_hi": "मान्यता प्राप्त संस्थान से 10th Pass",
+    "minEduLabel_hinglish": "10th Pass pass",
+    "posts_count": "11,600 Posts",
+    "vacancies": "11,600 Posts",
+    "vacancies_hi": "11,600 Posts",
+    "vacancies_hinglish": "11,600 Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://www.freejobalert.com/search-jobs/10th-pass-government-jobs/",
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Active",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Active",
+        "dateHi": "सक्रिय",
+        "dateHinglish": "Active"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "pending",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      }
+    ]
+  },
+  {
+    "id": "8TH_850_RECRUITMENT_8TH_850_POSTS_2026",
+    "title": "8TH (850 posts)",
+    "organization": "8TH (850 Recruitment",
+    "category": "Latest Jobs",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
+    "stage": [
+      "class_6_8"
+    ],
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "audience_mode": [
+      "parent",
+      "student"
+    ],
+    "qualification": "Class 6–8",
+    "posts": "850 Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://www.freejobalert.com/search-jobs/8th-pass-government-jobs/",
+    "source": "FreeJobAlert",
+    "required_vault_docs": [
+      "birth",
+      "dom",
+      "bonafide",
+      "caste",
+      "id"
+    ],
+    "downstream_scope": "Strong school foundation & scholarship bridge leading to JEE, NEET, NDA & Central Universities.",
+    "downstream_scope_hi": "मजबूत स्कूली आधार व छात्रवृत्ति सहायता जो JEE, NEET, NDA व केंद्रीय विवि तक पहुंचाती है।",
+    "downstream_scope_hinglish": "School foundation & scholarships jo aage JEE, NEET, NDA ka rasta kholti hain.",
+    "promotion_path": "School Entrance / Scholarship → Board Merit → National UG Entrance Track",
+    "promotion_path_hi": "स्कूल प्रवेश / छात्रवृत्ति → बोर्ड मेरिट → राष्ट्रीय उच्च प्रवेश परीक्षा मार्ग",
+    "promotion_path_hinglish": "School Entry / Scholarship → Board Merit → National Entrance Track",
+    "experience_rules": "Age / DOB window strictly checked · Income & Domicile norms may apply.",
+    "experience_rules_hi": "आयु व जन्मतिथि सीमा सख्ती से लागू · आय व निवास प्रमाण पत्र नियम देखें।",
+    "experience_rules_hinglish": "Strict Age / DOB limit · Income aur Domicile rules verify karein.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/search-jobs/8th-pass-government-jobs/",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
+    },
+    "org": "8TH (850 Recruitment",
+    "org_hi": "8TH (850 Recruitment",
+    "org_hinglish": "8TH (850 Recruitment",
+    "title_hi": "8TH (850 posts)",
+    "title_hinglish": "8TH (850 posts)",
+    "categoryTag": "class6–8",
+    "minEducation": "CLASS_8",
+    "minEduLabel": "Class 6–8 from recognized board/university",
+    "minEduLabel_hi": "मान्यता प्राप्त संस्थान से Class 6–8",
+    "minEduLabel_hinglish": "Class 6–8 pass",
+    "posts_count": "850 Posts",
+    "vacancies": "850 Posts",
+    "vacancies_hi": "850 Posts",
+    "vacancies_hinglish": "850 Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://www.freejobalert.com/search-jobs/8th-pass-government-jobs/",
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Active",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Active",
+        "dateHi": "सक्रिय",
+        "dateHinglish": "Active"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "pending",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      }
+    ]
+  },
+  {
+    "id": "12TH_12_552_RECRUITMENT_12TH_12_552_POSTS_2026",
+    "title": "12TH (12,552 posts)",
+    "organization": "12TH (12,552 Recruitment",
+    "category": "Latest Jobs",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
+    "stage": [
+      "class_11_12",
+      "career_govt_tech"
+    ],
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "audience_mode": [
+      "student"
+    ],
+    "qualification": "12th Pass",
+    "posts": "12,552 Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
+    "source": "FreeJobAlert",
+    "required_vault_docs": [
+      "m10",
+      "id",
+      "m12",
+      "caste"
+    ],
+    "downstream_scope": "Permanent Govt/Technical foundation with LDCE promotion track to Supervisor & Officer ranks.",
+    "downstream_scope_hi": "स्थायी सरकारी/तकनीकी सेवा तथा विभागीय LDCE परीक्षा से सुपरवाइज़र व अधिकारी पदोन्नति।",
+    "downstream_scope_hinglish": "Permanent Govt/Tech job aur LDCE departmental exam se officer promotion.",
+    "promotion_path": "Entry Post → 3–5 Yrs Service + LDCE Exam → JE / Supervisor / Section Officer",
+    "promotion_path_hi": "प्रारंभिक पद → 3–5 वर्ष सेवा व LDCE परीक्षा → जूनियर इंजीनियर / अनुभाग अधिकारी",
+    "promotion_path_hinglish": "Initial Post → 3-5 yrs service + LDCE → JE / Supervisor / Officer",
+    "experience_rules": "Freshers eligible · Trade/Skill test or physical standards apply per post.",
+    "experience_rules_hi": "फ्रेशर्स पात्र · पद अनुसार ट्रेड/कौशल परीक्षा या शारीरिक मानक लागू।",
+    "experience_rules_hinglish": "Freshers eligible · Post ke hisaab se skill/trade ya physical test.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
+    },
+    "org": "12TH (12,552 Recruitment",
+    "org_hi": "12TH (12,552 Recruitment",
+    "org_hinglish": "12TH (12,552 Recruitment",
+    "title_hi": "12TH (12,552 posts)",
+    "title_hinglish": "12TH (12,552 posts)",
+    "categoryTag": "12thpass",
+    "minEducation": "12TH",
+    "minEduLabel": "12th Pass from recognized board/university",
+    "minEduLabel_hi": "मान्यता प्राप्त संस्थान से 12th Pass",
+    "minEduLabel_hinglish": "12th Pass pass",
+    "posts_count": "12,552 Posts",
+    "vacancies": "12,552 Posts",
+    "vacancies_hi": "12,552 Posts",
+    "vacancies_hinglish": "12,552 Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://www.freejobalert.com/search-jobs/12th-pass-government-jobs/",
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Active",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Active",
+        "dateHi": "सक्रिय",
+        "dateHinglish": "Active"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "pending",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      }
+    ]
+  },
+  {
+    "id": "DIPLOMA_13_502_RECRUITMENT_DIPLOMA_13_502_POS_2026",
+    "title": "Diploma (13,502 posts)",
+    "organization": "Diploma (13,502 Recruitment",
+    "category": "Latest Jobs",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
+    "stage": [
+      "class_11_12",
+      "ug_btech",
+      "career_govt_tech"
+    ],
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "audience_mode": [
+      "student"
+    ],
+    "qualification": "Diploma / 12th",
+    "posts": "13,502 Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
+    "source": "FreeJobAlert",
+    "required_vault_docs": [
+      "m10",
+      "id",
+      "m12",
+      "tech",
+      "caste"
+    ],
+    "downstream_scope": "Permanent Govt/Technical foundation with LDCE promotion track to Supervisor & Officer ranks.",
+    "downstream_scope_hi": "स्थायी सरकारी/तकनीकी सेवा तथा विभागीय LDCE परीक्षा से सुपरवाइज़र व अधिकारी पदोन्नति।",
+    "downstream_scope_hinglish": "Permanent Govt/Tech job aur LDCE departmental exam se officer promotion.",
+    "promotion_path": "Entry Post → 3–5 Yrs Service + LDCE Exam → JE / Supervisor / Section Officer",
+    "promotion_path_hi": "प्रारंभिक पद → 3–5 वर्ष सेवा व LDCE परीक्षा → जूनियर इंजीनियर / अनुभाग अधिकारी",
+    "promotion_path_hinglish": "Initial Post → 3-5 yrs service + LDCE → JE / Supervisor / Officer",
+    "experience_rules": "Freshers eligible · Trade/Skill test or physical standards apply per post.",
+    "experience_rules_hi": "फ्रेशर्स पात्र · पद अनुसार ट्रेड/कौशल परीक्षा या शारीरिक मानक लागू।",
+    "experience_rules_hinglish": "Freshers eligible · Post ke hisaab se skill/trade ya physical test.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
+    },
+    "org": "Diploma (13,502 Recruitment",
+    "org_hi": "Diploma (13,502 Recruitment",
+    "org_hinglish": "Diploma (13,502 Recruitment",
+    "title_hi": "Diploma (13,502 posts)",
+    "title_hinglish": "Diploma (13,502 posts)",
+    "categoryTag": "diploma/12th",
+    "minEducation": "DIPLOMA_ITI",
+    "minEduLabel": "Diploma / 12th from recognized board/university",
+    "minEduLabel_hi": "मान्यता प्राप्त संस्थान से Diploma / 12th",
+    "minEduLabel_hinglish": "Diploma / 12th pass",
+    "posts_count": "13,502 Posts",
+    "vacancies": "13,502 Posts",
+    "vacancies_hi": "13,502 Posts",
+    "vacancies_hinglish": "13,502 Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://www.freejobalert.com/search-jobs/diploma-government-jobs/",
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Active",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Active",
+        "dateHi": "सक्रिय",
+        "dateHinglish": "Active"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "pending",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      }
+    ]
+  },
+  {
+    "id": "ITI_11_122_RECRUITMENT_ITI_11_122_POSTS_2026",
+    "title": "ITI (11,122 posts)",
+    "organization": "ITI (11,122 Recruitment",
+    "category": "Latest Jobs",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
+    "stage": [
+      "class_9_10",
+      "career_govt_tech"
+    ],
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "audience_mode": [
+      "student"
+    ],
+    "qualification": "ITI",
+    "posts": "11,122 Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
+    "source": "FreeJobAlert",
+    "required_vault_docs": [
+      "m10",
+      "id",
+      "tech",
+      "caste"
+    ],
+    "downstream_scope": "Permanent Govt/Technical foundation with LDCE promotion track to Supervisor & Officer ranks.",
+    "downstream_scope_hi": "स्थायी सरकारी/तकनीकी सेवा तथा विभागीय LDCE परीक्षा से सुपरवाइज़र व अधिकारी पदोन्नति।",
+    "downstream_scope_hinglish": "Permanent Govt/Tech job aur LDCE departmental exam se officer promotion.",
+    "promotion_path": "Entry Post → 3–5 Yrs Service + LDCE Exam → JE / Supervisor / Section Officer",
+    "promotion_path_hi": "प्रारंभिक पद → 3–5 वर्ष सेवा व LDCE परीक्षा → जूनियर इंजीनियर / अनुभाग अधिकारी",
+    "promotion_path_hinglish": "Initial Post → 3-5 yrs service + LDCE → JE / Supervisor / Officer",
+    "experience_rules": "Freshers eligible · Trade/Skill test or physical standards apply per post.",
+    "experience_rules_hi": "फ्रेशर्स पात्र · पद अनुसार ट्रेड/कौशल परीक्षा या शारीरिक मानक लागू।",
+    "experience_rules_hinglish": "Freshers eligible · Post ke hisaab se skill/trade ya physical test.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
+    },
+    "org": "ITI (11,122 Recruitment",
+    "org_hi": "ITI (11,122 Recruitment",
+    "org_hinglish": "ITI (11,122 Recruitment",
+    "title_hi": "ITI (11,122 posts)",
+    "title_hinglish": "ITI (11,122 posts)",
+    "categoryTag": "iti",
+    "minEducation": "ITI",
+    "minEduLabel": "ITI from recognized board/university",
+    "minEduLabel_hi": "मान्यता प्राप्त संस्थान से ITI",
+    "minEduLabel_hinglish": "ITI pass",
+    "posts_count": "11,122 Posts",
+    "vacancies": "11,122 Posts",
+    "vacancies_hi": "11,122 Posts",
+    "vacancies_hinglish": "11,122 Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://www.freejobalert.com/search-jobs/iti-government-jobs/",
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Active",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Active",
+        "dateHi": "सक्रिय",
+        "dateHinglish": "Active"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "pending",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      }
+    ]
+  },
+  {
+    "id": "B_TECH_B_E_11_800_RECRUITMENT_B_TECH_B_E_11_8_2026",
+    "title": "B.Tech/B.E (11,800 posts)",
+    "organization": "B.Tech/B.E (11,800 Recruitment",
+    "category": "Latest Jobs",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
+    "stage": [
+      "ug_btech",
+      "career_govt_tech"
+    ],
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "audience_mode": [
+      "student"
+    ],
+    "qualification": "Graduate",
+    "posts": "11,800 Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
+    "source": "FreeJobAlert",
+    "required_vault_docs": [
+      "m10",
+      "id",
+      "m12",
+      "tech",
+      "degree_pg",
+      "caste"
+    ],
+    "downstream_scope": "Group-A/B Gazetted & Executive Govt careers across Central, PSU, Banking & State PSC cadres.",
+    "downstream_scope_hi": "केंद्रीय मंत्रालय, PSU, बैंकिंग व राज्य PSC में ग्रुप-A/B राजपत्रित एवं अधिकारी करियर।",
+    "downstream_scope_hinglish": "Central Govt, PSU, Banking aur State PSC ke Group-A/B officer tracks.",
+    "promotion_path": "Group-B / Officer Entry → Senior Time Scale → Class-I Executive / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक अधिकारी/ग्रुप-B पद → सीनियर टाइम स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Officer / Group-B Entry → Senior Scale → Class-I Departmental Promotion",
+    "experience_rules": "Freshers eligible (Bachelor's Degree) · Verify degree cutoff date in notice.",
+    "experience_rules_hi": "फ्रेशर्स पात्र (स्नातक डिग्री) · विज्ञप्ति में अंतिम उत्तीर्ण तिथि जांचें।",
+    "experience_rules_hinglish": "Freshers eligible (Graduate) · Notice mein degree passing date dekhein.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
+    },
+    "org": "B.Tech/B.E (11,800 Recruitment",
+    "org_hi": "B.Tech/B.E (11,800 Recruitment",
+    "org_hinglish": "B.Tech/B.E (11,800 Recruitment",
+    "title_hi": "B.Tech/B.E (11,800 posts)",
+    "title_hinglish": "B.Tech/B.E (11,800 posts)",
+    "categoryTag": "graduate",
+    "minEducation": "GRADUATE",
+    "minEduLabel": "Graduate from recognized board/university",
+    "minEduLabel_hi": "मान्यता प्राप्त संस्थान से Graduate",
+    "minEduLabel_hinglish": "Graduate pass",
+    "posts_count": "11,800 Posts",
+    "vacancies": "11,800 Posts",
+    "vacancies_hi": "11,800 Posts",
+    "vacancies_hinglish": "11,800 Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://www.freejobalert.com/search-jobs/btech-be-government-jobs/",
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Active",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Active",
+        "dateHi": "सक्रिय",
+        "dateHinglish": "Active"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "pending",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      }
+    ]
+  },
+  {
+    "id": "B_COM_3_265_RECRUITMENT_B_COM_3_265_POSTS_2026",
+    "title": "B.com (3,265 posts)",
+    "organization": "B.com (3,265 Recruitment",
+    "category": "Latest Jobs",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
+    "stage": [
+      "career_govt_tech"
+    ],
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "audience_mode": [
+      "student"
+    ],
+    "qualification": "Graduate",
+    "posts": "3,265 Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
+    "source": "FreeJobAlert",
+    "required_vault_docs": [
+      "m10",
+      "id",
+      "m12",
+      "tech",
+      "degree_pg",
+      "caste"
+    ],
+    "downstream_scope": "Group-A/B Gazetted & Executive Govt careers across Central, PSU, Banking & State PSC cadres.",
+    "downstream_scope_hi": "केंद्रीय मंत्रालय, PSU, बैंकिंग व राज्य PSC में ग्रुप-A/B राजपत्रित एवं अधिकारी करियर।",
+    "downstream_scope_hinglish": "Central Govt, PSU, Banking aur State PSC ke Group-A/B officer tracks.",
+    "promotion_path": "Group-B / Officer Entry → Senior Time Scale → Class-I Executive / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक अधिकारी/ग्रुप-B पद → सीनियर टाइम स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Officer / Group-B Entry → Senior Scale → Class-I Departmental Promotion",
+    "experience_rules": "Freshers eligible (Bachelor's Degree) · Verify degree cutoff date in notice.",
+    "experience_rules_hi": "फ्रेशर्स पात्र (स्नातक डिग्री) · विज्ञप्ति में अंतिम उत्तीर्ण तिथि जांचें।",
+    "experience_rules_hinglish": "Freshers eligible (Graduate) · Notice mein degree passing date dekhein.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
+    },
+    "org": "B.com (3,265 Recruitment",
+    "org_hi": "B.com (3,265 Recruitment",
+    "org_hinglish": "B.com (3,265 Recruitment",
+    "title_hi": "B.com (3,265 posts)",
+    "title_hinglish": "B.com (3,265 posts)",
+    "categoryTag": "graduate",
+    "minEducation": "GRADUATE",
+    "minEduLabel": "Graduate from recognized board/university",
+    "minEduLabel_hi": "मान्यता प्राप्त संस्थान से Graduate",
+    "minEduLabel_hinglish": "Graduate pass",
+    "posts_count": "3,265 Posts",
+    "vacancies": "3,265 Posts",
+    "vacancies_hi": "3,265 Posts",
+    "vacancies_hinglish": "3,265 Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://www.freejobalert.com/search-jobs/bcom-government-jobs/",
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Active",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Active",
+        "dateHi": "सक्रिय",
+        "dateHinglish": "Active"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "pending",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      }
+    ]
+  },
+  {
+    "id": "ANY_GRADUATE_RECRUITMENT_ANY_GRADUATE_11_214__2026",
+    "title": "Any Graduate (11,214 posts)",
+    "organization": "Any Graduate Recruitment",
+    "category": "Latest Jobs",
+    "sector": "general",
+    "tags": [
+      "central"
+    ],
+    "stage": [
+      "career_govt_tech"
+    ],
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "audience_mode": [
+      "student"
+    ],
+    "qualification": "Graduate",
+    "posts": "11,214 Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
+    "source": "FreeJobAlert",
+    "required_vault_docs": [
+      "m10",
+      "id",
+      "m12",
+      "tech",
+      "degree_pg",
+      "caste"
+    ],
+    "downstream_scope": "Group-A/B Gazetted & Executive Govt careers across Central, PSU, Banking & State PSC cadres.",
+    "downstream_scope_hi": "केंद्रीय मंत्रालय, PSU, बैंकिंग व राज्य PSC में ग्रुप-A/B राजपत्रित एवं अधिकारी करियर।",
+    "downstream_scope_hinglish": "Central Govt, PSU, Banking aur State PSC ke Group-A/B officer tracks.",
+    "promotion_path": "Group-B / Officer Entry → Senior Time Scale → Class-I Executive / Dept. Promotion",
+    "promotion_path_hi": "प्रारंभिक अधिकारी/ग्रुप-B पद → सीनियर टाइम स्केल → राजपत्रित विभागीय पदोन्नति",
+    "promotion_path_hinglish": "Officer / Group-B Entry → Senior Scale → Class-I Departmental Promotion",
+    "experience_rules": "Freshers eligible (Bachelor's Degree) · Verify degree cutoff date in notice.",
+    "experience_rules_hi": "फ्रेशर्स पात्र (स्नातक डिग्री) · विज्ञप्ति में अंतिम उत्तीर्ण तिथि जांचें।",
+    "experience_rules_hinglish": "Freshers eligible (Graduate) · Notice mein degree passing date dekhein.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
+    },
+    "org": "Any Graduate Recruitment",
+    "org_hi": "Any Graduate Recruitment",
+    "org_hinglish": "Any Graduate Recruitment",
+    "title_hi": "Any Graduate (11,214 posts)",
+    "title_hinglish": "Any Graduate (11,214 posts)",
+    "categoryTag": "graduate",
+    "minEducation": "GRADUATE",
+    "minEduLabel": "Graduate from recognized board/university",
+    "minEduLabel_hi": "मान्यता प्राप्त संस्थान से Graduate",
+    "minEduLabel_hinglish": "Graduate pass",
+    "posts_count": "11,214 Posts",
+    "vacancies": "11,214 Posts",
+    "vacancies_hi": "11,214 Posts",
+    "vacancies_hinglish": "11,214 Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://www.freejobalert.com/search-jobs/any-graduate-government-jobs/",
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Active",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Active",
+        "dateHi": "सक्रिय",
+        "dateHinglish": "Active"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "pending",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      }
+    ]
+  },
+  {
+    "id": "ANY_POST_RECRUITMENT_ANY_POST_GRADUATE_3_130__2026",
+    "title": "Any Post Graduate (3,130 posts)",
+    "organization": "Any Post Recruitment",
+    "category": "Latest Jobs",
+    "sector": "general",
+    "tags": [
+      "central",
+      "pg_research"
+    ],
+    "stage": [
+      "pg_research",
+      "career_govt_tech"
+    ],
+    "state_scope": [
+      "ALL_INDIA"
+    ],
+    "audience_mode": [
+      "student"
+    ],
+    "qualification": "Post Graduate / Research",
+    "posts": "3,130 Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
+    "source": "FreeJobAlert",
+    "required_vault_docs": [
+      "m10",
+      "id",
+      "m12",
+      "tech",
+      "degree_pg",
+      "caste"
+    ],
+    "downstream_scope": "Unlocks JRF fellowship, funded Ph.D, Assistant Professor, and Group-A Scientific/Specialist cadres.",
+    "downstream_scope_hi": "JRF फेलोशिप, सवेतन Ph.D, असिस्टेंट प्रोफेसर व ग्रुप-A वैज्ञानिक/विशेषज्ञ पदों का मार्ग।",
+    "downstream_scope_hinglish": "JRF fellowship, PhD, Assistant Professor aur Group-A Scientist/Specialist tracks.",
+    "promotion_path": "NET/JRF or PG Entry → Ph.D / Asst. Prof (L-10) / Scientist → Senior Faculty / HOD",
+    "promotion_path_hi": "NET/JRF या PG एंट्री → Ph.D / असिस्टेंट प्रोफेसर (L-10) → एसोसिएट व सीनियर प्रोफेसर",
+    "promotion_path_hinglish": "NET/JRF ya PG Entry → PhD / Asst Prof (L-10) → Senior Faculty / HOD",
+    "experience_rules": "Fresh PG / Final-yr eligible · NET/GATE/Ph.D rules apply per post.",
+    "experience_rules_hi": "PG उत्तीर्ण / अंतिम वर्ष छात्र पात्र · पद अनुसार NET/GATE/Ph.D नियम लागू।",
+    "experience_rules_hinglish": "PG pass / Final year eligible · Post ke hisaab se NET/GATE rules.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
+      "last_verified": "2026-12-16",
+      "status": "open_now"
+    },
+    "org": "Any Post Recruitment",
+    "org_hi": "Any Post Recruitment",
+    "org_hinglish": "Any Post Recruitment",
+    "title_hi": "Any Post Graduate (3,130 posts)",
+    "title_hinglish": "Any Post Graduate (3,130 posts)",
+    "categoryTag": "postgraduate/research",
+    "minEducation": "PG",
+    "minEduLabel": "Master's Degree / PG / NET / Research (per notification)",
+    "minEduLabel_hi": "स्नातकोत्तर (PG) / NET / शोध उपाधि (विज्ञप्ति अनुसार)",
+    "minEduLabel_hinglish": "Post Graduate / Master's / NET (notice ke mutabik)",
+    "posts_count": "3,130 Posts",
+    "vacancies": "3,130 Posts",
+    "vacancies_hi": "3,130 Posts",
+    "vacancies_hinglish": "3,130 Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://www.freejobalert.com/search-jobs/any-post-graduate-government-jobs/",
+    "scope": "Central",
+    "state": "All-India",
+    "isCentral": true,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Active",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "Domicile Certificate",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "lifecycle": [
+      {
+        "stage": "apply",
+        "status": "active",
+        "titleEn": "Application Window",
+        "titleHi": "आवेदन प्रक्रिया",
+        "titleHinglish": "Application Window",
+        "dateEn": "Active",
+        "dateHi": "सक्रिय",
+        "dateHinglish": "Active"
+      },
+      {
+        "stage": "admit",
+        "status": "upcoming",
+        "titleEn": "Admit Card",
+        "titleHi": "प्रवेश पत्र जारी",
+        "titleHinglish": "Admit Card",
+        "dateEn": "Upcoming",
+        "dateHi": "आगामी",
+        "dateHinglish": "Upcoming"
+      },
+      {
+        "stage": "exam",
+        "status": "upcoming",
+        "titleEn": "Written Examination",
+        "titleHi": "लिखित परीक्षा",
+        "titleHinglish": "Written Exam",
+        "dateEn": "See Notice",
+        "dateHi": "विज्ञप्ति देखें",
+        "dateHinglish": "See Notice"
+      },
+      {
+        "stage": "anskey",
+        "status": "pending",
+        "titleEn": "Answer Key",
+        "titleHi": "उत्तर कुंजी",
+        "titleHinglish": "Answer Key",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      },
+      {
+        "stage": "result",
+        "status": "pending",
+        "titleEn": "Final Result & Cutoff",
+        "titleHi": "अंतिम परिणाम व कट-ऑफ",
+        "titleHinglish": "Final Result",
+        "dateEn": "Pending",
+        "dateHi": "प्रतीक्षित",
+        "dateHinglish": "Pending"
+      }
+    ]
+  },
+  {
+    "id": "UP_KAMAL_RECRUITMENT_UP_KAMAL_YOJNA_REGISTRAT_2026",
+    "title": "UP Kamal Yojna Registration 2026 Form",
+    "organization": "UP Kamal Recruitment",
+    "category": "Results & Keys",
+    "sector": "general",
+    "tags": [
+      "state"
+    ],
+    "stage": [
+      "career_govt_tech"
+    ],
+    "state_scope": [
+      "UP"
+    ],
+    "audience_mode": [
+      "student"
+    ],
+    "qualification": "Other",
+    "posts": "Various Posts",
+    "last_date": "2027-01-05",
+    "apply_link": "https://rojgarresult.com/up-cm-kamal-yojana/",
+    "source": "RojgarResult",
+    "required_vault_docs": [
+      "m10",
+      "id",
+      "dom",
+      "caste"
+    ],
+    "downstream_scope": "Check official notification for sector career progression & grade pay matrix.",
+    "downstream_scope_hi": "वेतनमान, पदोन्नति और करियर प्रगति हेतु आधिकारिक अधिसूचना देखें।",
+    "downstream_scope_hinglish": "Pay scale aur career growth details ke liye official notification dekhein.",
+    "promotion_path": "Initial Recruitment → Probation Completion → Departmental Promotion Cadre",
+    "promotion_path_hi": "प्रारंभिक चयन → परिवीक्षा पूर्ण → विभागीय पदोन्नति संवर्ग",
+    "promotion_path_hinglish": "Initial Selection → Probation → Departmental Promotion Track",
+    "experience_rules": "Check official notice for minimum qualification & experience rules.",
+    "experience_rules_hi": "न्यूनतम योग्यता व अनुभव नियमों हेतु आधिकारिक विज्ञप्ति देखें।",
+    "experience_rules_hinglish": "Qualification aur experience rules official notice mein check karein.",
+    "eligibility": {
+      "experience_years": 0,
+      "noc_required": false
+    },
+    "timeline": {
+      "doc_prep_alert_days_before": 45,
+      "application_start": "2026-12-06",
+      "application_end": "2027-01-05",
+      "correction_window": "Check Official Notice",
+      "exam_date": "See Notification"
+    },
+    "verification": {
+      "official_url": "https://rojgarresult.com/up-cm-kamal-yojana/",
+      "last_verified": "2026-12-16",
+      "status": "updated"
+    },
+    "org": "UP Kamal Recruitment",
+    "org_hi": "UP Kamal Recruitment",
+    "org_hinglish": "UP Kamal Recruitment",
+    "title_hi": "UP Kamal Yojna Registration 2026 Form",
+    "title_hinglish": "UP Kamal Yojna Registration 2026 Form",
+    "categoryTag": "other",
+    "minEducation": "OTHER",
+    "minEduLabel": "As per official notification",
+    "minEduLabel_hi": "आधिकारिक अधिसूचना के अनुसार",
+    "minEduLabel_hinglish": "Official notice ke hisaab se",
+    "posts_count": "Various Posts",
+    "vacancies": "Various Posts",
+    "vacancies_hi": "Various Posts",
+    "vacancies_hinglish": "Various Posts",
+    "start_date": "2026-12-06",
+    "startDate": "2026-12-06",
+    "lastDate": "2027-01-05",
+    "cutoff_date": "2026-07-01",
+    "cutoffDate": "2026-07-01",
+    "officialApplyUrl": "https://rojgarresult.com/up-cm-kamal-yojana/",
+    "scope": "State",
+    "state": "UP",
+    "isCentral": false,
+    "preset_key": "GEN_PHOTO",
+    "presetKey": "GEN_PHOTO",
+    "status": "Declared",
+    "fee": "₹100–₹500 (As per notification)",
+    "fee_hi": "₹100–₹500 (विज्ञप्ति अनुसार)",
+    "fee_hinglish": "₹100–₹500 (Notice ke hisaab se)",
+    "min_age": 18,
+    "minAge": 18,
+    "max_age": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "maxAge": {
+      "GENERAL_MALE": 35,
+      "GENERAL_FEMALE": 35,
+      "EWS_MALE": 35,
+      "EWS_FEMALE": 35,
+      "BC_OBC2_MALE": 38,
+      "BC_OBC2_FEMALE": 38,
+      "EBC_OBC1_MALE": 38,
+      "EBC_OBC1_FEMALE": 38,
+      "SC_MALE": 40,
+      "SC_FEMALE": 40,
+      "ST_MALE": 40,
+      "ST_FEMALE": 40
+    },
+    "required_docs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "UP Domicile",
+        "name_hi": "निवास प्रमाण पत्र",
+        "name_hinglish": "Domicile",
+        "mandatory": true
+      }
+    ],
+    "requiredDocs": [
+      {
+        "key": "m10",
+        "name": "10th Marksheet",
+        "name_hi": "10वीं अंकतालिका",
+        "name_hinglish": "10th Marksheet",
+        "mandatory": true
+      },
+      {
+        "key": "id",
+        "name": "Aadhaar Card",
+        "name_hi": "आधार कार्ड",
+        "name_hinglish": "Aadhaar Card",
+        "mandatory": true
+      },
+      {
+        "key": "dom",
+        "name": "UP Domicile",
         "name_hi": "निवास प्रमाण पत्र",
         "name_hinglish": "Domicile",
         "mandatory": true
